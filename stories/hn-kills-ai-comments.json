@@ -1,0 +1,99 @@
+{
+ "id": "hn-kills-ai-comments",
+ "title": "Hacker News kills comments it judges written with AI, a user reports",
+ "date": "2026-11-29",
+ "summary": "A Hacker News user wrote that comments they drafted with AI were killed at once, quoting a moderator's tip: write every word by hand. The site's guidelines say not to post generated or AI-edited text. A reader whose English is weak says all of theirs were flagged.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Where people draw the line on AI-written text in public conversation."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Hacker News user nathan_f77, founder of DocSpring, wrote that they used AI to help draft replies to comments on their Show HN post, that dang told them this is completely banned on HN, and that a post or comment classified as genai is killed immediately and no one can see it.",
+   "who": "Hacker News user nathan_f77",
+   "status": "said",
+   "sources": [
+    "tellhn",
+    "user"
+   ]
+  },
+  {
+   "text": "The tip he quotes from the moderators reads: write any text that you post to HN by hand; don't use an LLM to generate any of it, not even to edit or spruce it up.",
+   "who": "Hacker News user nathan_f77, quoting the moderators",
+   "status": "said",
+   "sources": [
+    "tellhn"
+   ]
+  },
+  {
+   "text": "The Hacker News guidelines say: don't post generated text or AI-edited text; HN is for conversation between humans.",
+   "who": "Hacker News guidelines",
+   "status": "read",
+   "sources": [
+    "guidelines"
+   ]
+  },
+  {
+   "text": "A reader, dionnam, replied that because their English is not very good they used AI for comment drafts, and they were all flagged.",
+   "who": "Hacker News reader dionnam",
+   "status": "said",
+   "sources": [
+    "tellhn"
+   ]
+  },
+  {
+   "text": "Another reader wrote that they don't think it is possible to accurately identify AI-generated comments.",
+   "who": "Hacker News reader nellacross",
+   "status": "said",
+   "sources": [
+    "tellhn"
+   ]
+  },
+  {
+   "text": "How Hacker News decides that a comment was written with AI, and how often it is wrong, is not published.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "tellhn",
+   "url": "https://news.ycombinator.com/item?id=50685061",
+   "publisher": "Hacker News",
+   "kind": "post",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "guidelines",
+   "url": "https://news.ycombinator.com/newsguidelines.html",
+   "publisher": "Hacker News guidelines",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  },
+  {
+   "id": "user",
+   "url": "https://news.ycombinator.com/user?id=nathan_f77",
+   "publisher": "nathan_f77, Hacker News profile",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "A statement from the Hacker News moderators on how comments are classified"
+ ],
+ "would_change": [
+  "The moderators publishing how often the check is wrong."
+ ],
+ "trend": {
+  "hn": 34,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

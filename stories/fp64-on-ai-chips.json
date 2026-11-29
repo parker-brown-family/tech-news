@@ -1,0 +1,114 @@
+{
+ "id": "fp64-on-ai-chips",
+ "title": "A paper runs scientific-precision maths on AI chips' low-precision units, up to 83 times faster than the chips' own",
+ "date": "2026-11-29",
+ "summary": "Pratyai Mazumder, Alexandru Calotoiu and Torsten Hoefler show how to build FP64 matrix products, the precision science needs, out of the low-precision maths AI chips are built for; on Nvidia's B300 it ran up to 83 times faster than native FP64. Readers note the native FP64 it beats is weak on these chips.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whether chips built for AI can still do science's arithmetic."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Double-precision floating-point format, sometimes called FP64, usually occupies 64 bits and gives about 16 significant decimal digits; it is chosen when the range or precision of single precision would be insufficient.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wiki"
+   ]
+  },
+  {
+   "text": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo coprime moduli; the paper treats these schemes as one family and searches for the choice with the fewest low-precision matrix products.",
+   "who": "Mazumder, Calotoiu and Hoefler",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "Applied to current GPU formats, the method gives the first FP6 schemes, an FP8 scheme with fewer products than any previous one, and an FP4 scheme; on three Blackwell GPUs the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
+   "who": "Mazumder, Calotoiu and Hoefler",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "The paper is a preliminary 12-page version; an extended version with the proofs, the search details and further measurements will follow.",
+   "who": "Mazumder, Calotoiu and Hoefler",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "A Hacker News reader summarised that modern AI GPUs are fast at low-precision maths used for AI but terrible at the high-precision FP64 needed for scientific computing.",
+   "who": "Hacker News reader lucamark",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "Another reader wrote that on modern Nvidia GPUs any software implementation of FP64 will be much faster than the hardware FP64, because the hardware runs FP64 at 1/64 the rate of FP32.",
+   "who": "Hacker News reader adrian_b",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "A reader wrote that CUDA 13.4's cuBLAS already ships Ozaki-II, which he measured at 29.9 TFLOPS on his own card.",
+   "who": "Hacker News reader MWil",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "Whether the emulated results are accurate enough for every scientific code that relies on FP64 is not shown in the preliminary version.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "arxiv",
+   "url": "https://arxiv.org/abs/2609.37693",
+   "publisher": "arXiv",
+   "kind": "primary",
+   "published": "2026-09-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "hn",
+   "url": "https://news.ycombinator.com/item?id=50685643",
+   "publisher": "Hacker News",
+   "kind": "post",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Double-precision_floating-point_format",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "The extended version with proofs and measurements"
+ ],
+ "would_change": [
+  "A scientific code running on the scheme with its results checked against native FP64."
+ ],
+ "trend": {
+  "hn": 130,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

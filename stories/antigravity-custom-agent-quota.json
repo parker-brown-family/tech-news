@@ -1,0 +1,92 @@
+{
+ "id": "antigravity-custom-agent-quota",
+ "title": "Google's Antigravity coding tool now draws four times the usage for custom agents, and says it is intentional",
+ "date": "2026-11-29",
+ "summary": "A user measured that version 1.5.17 of Google's Antigravity CLI draws exactly four times the weekly and five-hour quota per token when a custom agent runs. A Google engineer closed the report: intentional, not a regression. Paying users in the thread say their limits now drain in minutes.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "How AI coding tools ration what their subscribers can use."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Fabio Mascarenhas reported that from Antigravity CLI 1.5.17, running agy acp with a custom agent consumes exactly 4.00x the Gemini weekly and 5-hour quota per token compared to 1.5.16 on the same agent, model and prompt; the default agent is unchanged.",
+   "who": "Fabio Mascarenhas, in the issue",
+   "status": "said",
+   "sources": [
+    "issue",
+    "profile"
+   ]
+  },
+  {
+   "text": "He wrote that nothing in the 1.5.17 release notes mentions a 4x multiplier for custom agents.",
+   "who": "Fabio Mascarenhas, in the issue",
+   "status": "said",
+   "sources": [
+    "issue"
+   ]
+  },
+  {
+   "text": "Google software engineer Shengzhe Yao replied that this is intentional, not a regression: conversations run by a custom agent, plugin agents and their subagents are billed as custom-agent requests, which draw quota at a higher rate; for the standard rate, run without --agent and put instructions in rules or skills. He closed the issue.",
+   "who": "Shengzhe Yao, Google",
+   "status": "read",
+   "sources": [
+    "issue",
+    "yao"
+   ]
+  },
+  {
+   "text": "Users in the thread wrote that their 5-hour limits drained in 45 minutes, or 10 minutes, against 4 to 5 hours before.",
+   "who": "Antigravity users in the issue",
+   "status": "said",
+   "sources": [
+    "issue"
+   ]
+  },
+  {
+   "text": "Whether Google will document the custom-agent rate, or return quota used before the change was explained, is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "issue",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "publisher": "google-antigravity/antigravity-cli on GitHub",
+   "kind": "primary",
+   "published": "2026-11-26",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "profile",
+   "url": "https://github.com/mascarenhas",
+   "publisher": "Fabio Mascarenhas, GitHub profile",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  },
+  {
+   "id": "yao",
+   "url": "https://github.com/yaoshengzhe",
+   "publisher": "Shengzhe Yao, GitHub profile (Software Engineer at Google)",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "Google's published rate for custom-agent requests"
+ ],
+ "would_change": [
+  "Google documenting the rate or reversing it."
+ ],
+ "trend": {
+  "hn": 130,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

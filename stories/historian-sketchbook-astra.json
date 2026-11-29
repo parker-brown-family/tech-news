@@ -1,0 +1,100 @@
+{
+ "id": "historian-sketchbook-astra",
+ "title": "An AI model named the artist of an anonymous 1808 sketchbook in 22 minutes, and the diary it pointed to proved it",
+ "date": "2026-11-29",
+ "summary": "Historian Mark Humphries gave GPT-6.2 Astra an anonymous 1808 sketchbook; in 22 minutes it named a French aristocrat and pointed to his unknown diary, which matched. Fable 5.2 reached the same name in about 35 minutes but missed the diary. Timothy Burke says finding a document's origin is a precondition for history, not the work itself.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "How far AI models can do original research outside mathematics."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Mark Humphries, a historian at Wilfrid Laurier University in Canada, had spent years trying to identify the artist of an anonymous sketchbook of an 1808 journey from Montreal to Fort William and back, held at Yale's Beinecke Library. He gave it to OpenAI's GPT-6.2 Astra; 22 minutes and 1 second later it named Louis-Guy-Charles-Guillaume de Rohan-Chabot, vicomte de Chabot, a French aristocrat, as the likely artist and suggested ordering a microfilmed diary of his trip to test it.",
+   "who": "Mark Humphries",
+   "status": "read",
+   "sources": [
+    "humphries",
+    "decoder"
+   ]
+  },
+  {
+   "text": "The diary's handwriting matched the sketchbook, its itinerary matched the dated drawings, and on 18 June 1808 Chabot wrote 'I took a sketch' before describing the view of Fort St. Joseph shown in the matching drawing.",
+   "who": "Mark Humphries",
+   "status": "read",
+   "sources": [
+    "humphries"
+   ]
+  },
+  {
+   "text": "Humphries ran the same test with Fable 5.2, which reached the same conclusion in about 35 minutes but did not find Chabot's journal.",
+   "who": "Mark Humphries",
+   "status": "read",
+   "sources": [
+    "humphries"
+   ]
+  },
+  {
+   "text": "Given the diary, GPT-6.2 Astra kept hedging, worrying that because it was unsigned it might not be Chabot's.",
+   "who": "Mark Humphries",
+   "status": "read",
+   "sources": [
+    "humphries"
+   ]
+  },
+  {
+   "text": "Humphries expects historians to face a crisis of confidence next spring or summer, as mathematicians did when models began solving Erdős problems.",
+   "who": "Mark Humphries",
+   "status": "read",
+   "sources": [
+    "humphries"
+   ]
+  },
+  {
+   "text": "Timothy Burke, a history professor at Swarthmore College, argues that establishing authorship is only a prerequisite for the actual work of historical analysis, and that the meaning of documents is still up to people.",
+   "who": "Timothy Burke, in the post's comments, via The Decoder",
+   "status": "said",
+   "sources": [
+    "humphries",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Whether the result holds across other archives and other kinds of historical question is not tested; it is one experiment, run by one historian.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "humphries",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "publisher": "Generative History (Mark Humphries)",
+   "kind": "primary",
+   "published": "2026-11-24",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "publisher": "The Decoder",
+   "kind": "report",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "Yale's Beinecke Library updating the sketchbook's record"
+ ],
+ "would_change": [
+  "Another historian repeating the method on a different archive."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

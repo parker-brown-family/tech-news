@@ -45,6 +45,447 @@
  },
  "items": [
   {
+   "id": "hn-kills-ai-comments",
+   "title": "Hacker News kills comments it judges written with AI, a user reports",
+   "content_text": "A Hacker News user wrote that comments they drafted with AI were killed at once, quoting a moderator's tip: write every word by hand. The site's guidelines say not to post generated or AI-edited text. A reader whose English is weak says all of theirs were flagged.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "hn-kills-ai-comments",
+    "title": "Hacker News kills comments it judges written with AI, a user reports",
+    "date": "2026-11-29",
+    "summary": "A Hacker News user wrote that comments they drafted with AI were killed at once, quoting a moderator's tip: write every word by hand. The site's guidelines say not to post generated or AI-edited text. A reader whose English is weak says all of theirs were flagged.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Where people draw the line on AI-written text in public conversation."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Hacker News user nathan_f77, founder of DocSpring, wrote that they used AI to help draft replies to comments on their Show HN post, that dang told them this is completely banned on HN, and that a post or comment classified as genai is killed immediately and no one can see it.",
+      "who": "Hacker News user nathan_f77",
+      "status": "said",
+      "sources": [
+       "tellhn",
+       "user"
+      ]
+     },
+     {
+      "text": "The tip he quotes from the moderators reads: write any text that you post to HN by hand; don't use an LLM to generate any of it, not even to edit or spruce it up.",
+      "who": "Hacker News user nathan_f77, quoting the moderators",
+      "status": "said",
+      "sources": [
+       "tellhn"
+      ]
+     },
+     {
+      "text": "The Hacker News guidelines say: don't post generated text or AI-edited text; HN is for conversation between humans.",
+      "who": "Hacker News guidelines",
+      "status": "read",
+      "sources": [
+       "guidelines"
+      ]
+     },
+     {
+      "text": "A reader, dionnam, replied that because their English is not very good they used AI for comment drafts, and they were all flagged.",
+      "who": "Hacker News reader dionnam",
+      "status": "said",
+      "sources": [
+       "tellhn"
+      ]
+     },
+     {
+      "text": "Another reader wrote that they don't think it is possible to accurately identify AI-generated comments.",
+      "who": "Hacker News reader nellacross",
+      "status": "said",
+      "sources": [
+       "tellhn"
+      ]
+     },
+     {
+      "text": "How Hacker News decides that a comment was written with AI, and how often it is wrong, is not published.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "tellhn",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "publisher": "Hacker News",
+      "kind": "post",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "guidelines",
+      "url": "https://news.ycombinator.com/newsguidelines.html",
+      "publisher": "Hacker News guidelines",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     },
+     {
+      "id": "user",
+      "url": "https://news.ycombinator.com/user?id=nathan_f77",
+      "publisher": "nathan_f77, Hacker News profile",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "A statement from the Hacker News moderators on how comments are classified"
+    ],
+    "would_change": [
+     "The moderators publishing how often the check is wrong."
+    ],
+    "trend": {
+     "hn": 34,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "historian-sketchbook-astra",
+   "title": "An AI model named the artist of an anonymous 1808 sketchbook in 22 minutes, and the diary it pointed to proved it",
+   "content_text": "Historian Mark Humphries gave GPT-6.2 Astra an anonymous 1808 sketchbook; in 22 minutes it named a French aristocrat and pointed to his unknown diary, which matched. Fable 5.2 reached the same name in about 35 minutes but missed the diary. Timothy Burke says finding a document's origin is a precondition for history, not the work itself.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "historian-sketchbook-astra",
+    "title": "An AI model named the artist of an anonymous 1808 sketchbook in 22 minutes, and the diary it pointed to proved it",
+    "date": "2026-11-29",
+    "summary": "Historian Mark Humphries gave GPT-6.2 Astra an anonymous 1808 sketchbook; in 22 minutes it named a French aristocrat and pointed to his unknown diary, which matched. Fable 5.2 reached the same name in about 35 minutes but missed the diary. Timothy Burke says finding a document's origin is a precondition for history, not the work itself.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "How far AI models can do original research outside mathematics."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Mark Humphries, a historian at Wilfrid Laurier University in Canada, had spent years trying to identify the artist of an anonymous sketchbook of an 1808 journey from Montreal to Fort William and back, held at Yale's Beinecke Library. He gave it to OpenAI's GPT-6.2 Astra; 22 minutes and 1 second later it named Louis-Guy-Charles-Guillaume de Rohan-Chabot, vicomte de Chabot, a French aristocrat, as the likely artist and suggested ordering a microfilmed diary of his trip to test it.",
+      "who": "Mark Humphries",
+      "status": "read",
+      "sources": [
+       "humphries",
+       "decoder"
+      ]
+     },
+     {
+      "text": "The diary's handwriting matched the sketchbook, its itinerary matched the dated drawings, and on 18 June 1808 Chabot wrote 'I took a sketch' before describing the view of Fort St. Joseph shown in the matching drawing.",
+      "who": "Mark Humphries",
+      "status": "read",
+      "sources": [
+       "humphries"
+      ]
+     },
+     {
+      "text": "Humphries ran the same test with Fable 5.2, which reached the same conclusion in about 35 minutes but did not find Chabot's journal.",
+      "who": "Mark Humphries",
+      "status": "read",
+      "sources": [
+       "humphries"
+      ]
+     },
+     {
+      "text": "Given the diary, GPT-6.2 Astra kept hedging, worrying that because it was unsigned it might not be Chabot's.",
+      "who": "Mark Humphries",
+      "status": "read",
+      "sources": [
+       "humphries"
+      ]
+     },
+     {
+      "text": "Humphries expects historians to face a crisis of confidence next spring or summer, as mathematicians did when models began solving Erdős problems.",
+      "who": "Mark Humphries",
+      "status": "read",
+      "sources": [
+       "humphries"
+      ]
+     },
+     {
+      "text": "Timothy Burke, a history professor at Swarthmore College, argues that establishing authorship is only a prerequisite for the actual work of historical analysis, and that the meaning of documents is still up to people.",
+      "who": "Timothy Burke, in the post's comments, via The Decoder",
+      "status": "said",
+      "sources": [
+       "humphries",
+       "decoder"
+      ]
+     },
+     {
+      "text": "Whether the result holds across other archives and other kinds of historical question is not tested; it is one experiment, run by one historian.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "humphries",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "publisher": "Generative History (Mark Humphries)",
+      "kind": "primary",
+      "published": "2026-11-24",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "publisher": "The Decoder",
+      "kind": "report",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "Yale's Beinecke Library updating the sketchbook's record"
+    ],
+    "would_change": [
+     "Another historian repeating the method on a different archive."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "fp64-on-ai-chips",
+   "title": "A paper runs scientific-precision maths on AI chips' low-precision units, up to 83 times faster than the chips' own",
+   "content_text": "Pratyai Mazumder, Alexandru Calotoiu and Torsten Hoefler show how to build FP64 matrix products, the precision science needs, out of the low-precision maths AI chips are built for; on Nvidia's B300 it ran up to 83 times faster than native FP64. Readers note the native FP64 it beats is weak on these chips.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "fp64-on-ai-chips",
+    "title": "A paper runs scientific-precision maths on AI chips' low-precision units, up to 83 times faster than the chips' own",
+    "date": "2026-11-29",
+    "summary": "Pratyai Mazumder, Alexandru Calotoiu and Torsten Hoefler show how to build FP64 matrix products, the precision science needs, out of the low-precision maths AI chips are built for; on Nvidia's B300 it ran up to 83 times faster than native FP64. Readers note the native FP64 it beats is weak on these chips.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whether chips built for AI can still do science's arithmetic."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Double-precision floating-point format, sometimes called FP64, usually occupies 64 bits and gives about 16 significant decimal digits; it is chosen when the range or precision of single precision would be insufficient.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wiki"
+      ]
+     },
+     {
+      "text": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo coprime moduli; the paper treats these schemes as one family and searches for the choice with the fewest low-precision matrix products.",
+      "who": "Mazumder, Calotoiu and Hoefler",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "Applied to current GPU formats, the method gives the first FP6 schemes, an FP8 scheme with fewer products than any previous one, and an FP4 scheme; on three Blackwell GPUs the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
+      "who": "Mazumder, Calotoiu and Hoefler",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "The paper is a preliminary 12-page version; an extended version with the proofs, the search details and further measurements will follow.",
+      "who": "Mazumder, Calotoiu and Hoefler",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "A Hacker News reader summarised that modern AI GPUs are fast at low-precision maths used for AI but terrible at the high-precision FP64 needed for scientific computing.",
+      "who": "Hacker News reader lucamark",
+      "status": "said",
+      "sources": [
+       "hn"
+      ]
+     },
+     {
+      "text": "Another reader wrote that on modern Nvidia GPUs any software implementation of FP64 will be much faster than the hardware FP64, because the hardware runs FP64 at 1/64 the rate of FP32.",
+      "who": "Hacker News reader adrian_b",
+      "status": "said",
+      "sources": [
+       "hn"
+      ]
+     },
+     {
+      "text": "A reader wrote that CUDA 13.4's cuBLAS already ships Ozaki-II, which he measured at 29.9 TFLOPS on his own card.",
+      "who": "Hacker News reader MWil",
+      "status": "said",
+      "sources": [
+       "hn"
+      ]
+     },
+     {
+      "text": "Whether the emulated results are accurate enough for every scientific code that relies on FP64 is not shown in the preliminary version.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "arxiv",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "publisher": "arXiv",
+      "kind": "primary",
+      "published": "2026-09-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "hn",
+      "url": "https://news.ycombinator.com/item?id=50685643",
+      "publisher": "Hacker News",
+      "kind": "post",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Double-precision_floating-point_format",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "The extended version with proofs and measurements"
+    ],
+    "would_change": [
+     "A scientific code running on the scheme with its results checked against native FP64."
+    ],
+    "trend": {
+     "hn": 130,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "antigravity-custom-agent-quota",
+   "title": "Google's Antigravity coding tool now draws four times the usage for custom agents, and says it is intentional",
+   "content_text": "A user measured that version 1.5.17 of Google's Antigravity CLI draws exactly four times the weekly and five-hour quota per token when a custom agent runs. A Google engineer closed the report: intentional, not a regression. Paying users in the thread say their limits now drain in minutes.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "antigravity-custom-agent-quota",
+    "title": "Google's Antigravity coding tool now draws four times the usage for custom agents, and says it is intentional",
+    "date": "2026-11-29",
+    "summary": "A user measured that version 1.5.17 of Google's Antigravity CLI draws exactly four times the weekly and five-hour quota per token when a custom agent runs. A Google engineer closed the report: intentional, not a regression. Paying users in the thread say their limits now drain in minutes.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "How AI coding tools ration what their subscribers can use."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Fabio Mascarenhas reported that from Antigravity CLI 1.5.17, running agy acp with a custom agent consumes exactly 4.00x the Gemini weekly and 5-hour quota per token compared to 1.5.16 on the same agent, model and prompt; the default agent is unchanged.",
+      "who": "Fabio Mascarenhas, in the issue",
+      "status": "said",
+      "sources": [
+       "issue",
+       "profile"
+      ]
+     },
+     {
+      "text": "He wrote that nothing in the 1.5.17 release notes mentions a 4x multiplier for custom agents.",
+      "who": "Fabio Mascarenhas, in the issue",
+      "status": "said",
+      "sources": [
+       "issue"
+      ]
+     },
+     {
+      "text": "Google software engineer Shengzhe Yao replied that this is intentional, not a regression: conversations run by a custom agent, plugin agents and their subagents are billed as custom-agent requests, which draw quota at a higher rate; for the standard rate, run without --agent and put instructions in rules or skills. He closed the issue.",
+      "who": "Shengzhe Yao, Google",
+      "status": "read",
+      "sources": [
+       "issue",
+       "yao"
+      ]
+     },
+     {
+      "text": "Users in the thread wrote that their 5-hour limits drained in 45 minutes, or 10 minutes, against 4 to 5 hours before.",
+      "who": "Antigravity users in the issue",
+      "status": "said",
+      "sources": [
+       "issue"
+      ]
+     },
+     {
+      "text": "Whether Google will document the custom-agent rate, or return quota used before the change was explained, is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "issue",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "publisher": "google-antigravity/antigravity-cli on GitHub",
+      "kind": "primary",
+      "published": "2026-11-26",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "profile",
+      "url": "https://github.com/mascarenhas",
+      "publisher": "Fabio Mascarenhas, GitHub profile",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     },
+     {
+      "id": "yao",
+      "url": "https://github.com/yaoshengzhe",
+      "publisher": "Shengzhe Yao, GitHub profile (Software Engineer at Google)",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "Google's published rate for custom-agent requests"
+    ],
+    "would_change": [
+     "Google documenting the rate or reversing it."
+    ],
+    "trend": {
+     "hn": 130,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "restaurant-booking-bots",
    "title": "UK restaurants turn back to the phone as AI booking assistants arrive, the Guardian reports",
    "content_text": "The Guardian reports UK restaurant owners returning to phone bookings as assistants like Meta's Muse launch there, and Resy banning bots. Meta says Muse makes lives easier; a mid-November report said Muse's calling worked only for US businesses, so the bot that called Bouchon Racine is unnamed.",

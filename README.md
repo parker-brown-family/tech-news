@@ -36,6 +36,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 28 November 2026:** [Anthropic says Claude is not trained to sabotage work](stories/claude-sabotage-denial.json) · [How a monitor's test is built decides its score](stories/monitor-tests-mislead.json) · [MPs ask Anthropic for the evidence it redacted](stories/metr-redactions-parliament.json) · [An AI-designed modem board makes calls](stories/ai-designed-modem-works.json). No local AI story: the window held only routine llama.cpp builds and an Ollama version bump.
 
+**Morning, 29 November 2026:** [Hacker News kills comments it judges written with AI, a user reports](stories/hn-kills-ai-comments.json) · [Science's precision maths, built from AI chips' low-precision units](stories/fp64-on-ai-chips.json) · [Google's Antigravity draws four times the usage for custom agents](stories/antigravity-custom-agent-quota.json) · [An AI model named the artist of an 1808 sketchbook](stories/historian-sketchbook-astra.json). No local AI story: the window held one llama.cpp build that fixed a model-size label.
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

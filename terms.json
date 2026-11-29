@@ -253,6 +253,17 @@
    "source": {"title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (METR)", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"},
    "see": [],
    "used_in": ["metr-redactions-parliament"]
+  },
+  {
+   "id": "double-precision",
+   "term": "Double precision (FP64)",
+   "aka": ["FP64", "float64", "64-bit floating point"],
+   "says": "A way of storing a number in 64 bits that keeps about sixteen significant digits, chosen when the range or precision of 32-bit numbers would not be enough, as in much scientific computing.",
+   "use_when": "A story is about how accurately a computer does its arithmetic, or about chips built for AI and the precision science needs.",
+   "not": "Not the low-precision formats (8 or 4 bits) that AI models mostly run in; those trade digits for speed.",
+   "source": {"title": "Double-precision floating-point format (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Double-precision_floating-point_format"},
+   "see": ["quantization"],
+   "used_in": ["fp64-on-ai-chips"]
   }
  ]
 }
