@@ -1,0 +1,91 @@
+{
+ "id": "metr-redactions-parliament",
+ "title": "A UK Commons committee asks Anthropic for the evidence it redacted from METR's report",
+ "date": "2026-11-28",
+ "summary": "METR wrote that Anthropic redacted most of the evidence it found most informative in its November report on AI speeding up Anthropic's research. Liam Byrne's committee has asked Anthropic for the full copy by 4 December, The Decoder reports.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Who gets to see the evidence behind an outside safety check of an AI company."
+  }
+ ],
+ "claims": [
+  {
+   "text": "From August 12 to October 29, 2026, METR staff performed a high-access evaluation at Anthropic to assess how far AI is accelerating AI research and development.",
+   "who": "METR",
+   "status": "read",
+   "sources": [
+    "metr"
+   ]
+  },
+  {
+   "text": "METR says that if AI systems started to significantly accelerate further AI development, this could lead to a sudden emergence of extreme and risky capabilities.",
+   "who": "METR",
+   "status": "read",
+   "sources": [
+    "metr"
+   ]
+  },
+  {
+   "text": "METR wrote that Anthropic redacted a majority of the evidence it found most informative for its conclusions, so the public has to rely on METR's judgment much more than would be ideal.",
+   "who": "METR",
+   "status": "read",
+   "sources": [
+    "metr"
+   ]
+  },
+  {
+   "text": "Anthropic described the redactions as aimed at removing confidential information that could accelerate other AI developers.",
+   "who": "Anthropic, quoted by METR",
+   "status": "read",
+   "sources": [
+    "metr"
+   ]
+  },
+  {
+   "text": "Liam Byrne, chair of the Commons Business and Trade Committee, wrote to Anthropic on November 27 asking for a complete, unredacted copy by December 4 and an explanation of the redactions.",
+   "who": "The Decoder, from the committee's letter",
+   "status": "said",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "Whether Anthropic will hand over the unredacted report is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "metr",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+   "publisher": "METR (Tom Cunningham, Nate Rush, Parker Whitfill, Hjalmar Wijk)",
+   "kind": "primary",
+   "published": "2026-11-05",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  }
+ ],
+ "to_find": [
+  "The committee's letter itself (committees.parliament.uk refused automated reading)",
+  "Anthropic's reply"
+ ],
+ "would_change": [
+  "Anthropic's reply to the committee, or the evidence published."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

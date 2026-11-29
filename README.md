@@ -34,6 +34,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 28 November 2026:** [Heretic’s author archives it](stories/heretic-archived.json) · [What is known and rumoured about AI and encryption](stories/crypto-break-rumours.json) · [UK restaurants go back to the phone](stories/restaurant-booking-bots.json) · [Malware hidden in five models on Hugging Face](stories/gguf-hidden-malware.json). No corporate story: the window held share-price moves, two stories already told and a funding round whose maker's page did not load.
 
+**Evening, 28 November 2026:** [Anthropic says Claude is not trained to sabotage work](stories/claude-sabotage-denial.json) · [How a monitor's test is built decides its score](stories/monitor-tests-mislead.json) · [MPs ask Anthropic for the evidence it redacted](stories/metr-redactions-parliament.json) · [An AI-designed modem board makes calls](stories/ai-designed-modem-works.json). No local AI story: the window held only routine llama.cpp builds and an Ollama version bump.
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

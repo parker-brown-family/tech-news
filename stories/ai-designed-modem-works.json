@@ -1,0 +1,116 @@
+{
+ "id": "ai-designed-modem-works",
+ "title": "A phone modem board an AI designed from a one-page spec has been built, and it makes calls",
+ "date": "2026-11-28",
+ "summary": "Koppar's board, a USB-C 4G modem designed by its AI from a one-page spec, registers on 4G, texts and calls. A review found 12 problems first and the copper was redrawn by hand; a Hacker News reader notes the hard part is a bought module.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "How far AI design of physical electronics has got."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Abijah Kajabika (abijahkaj) posted the board to Hacker News, writing that Koppar designed it from a one-page spec.",
+   "who": "Abijah Kajabika, on Hacker News",
+   "status": "said",
+   "sources": [
+    "hn",
+    "profile"
+   ]
+  },
+  {
+   "text": "Koppar says the board it designed from a one-page spec has been built, and board 2 registers on 4G, sends and receives texts, and places and answers calls through the computer.",
+   "who": "Koppar",
+   "status": "read",
+   "sources": [
+    "koppar"
+   ]
+  },
+  {
+   "text": "Koppar designed the schematic, the parts, the placement and the routing; a review against the datasheets found 12 problems, every one was fixed before ordering, and the copper was redrawn by hand.",
+   "who": "Koppar",
+   "status": "read",
+   "sources": [
+    "koppar"
+   ]
+  },
+  {
+   "text": "Both boards needed a second soldering pass on the module by hand, and board 1 still does not show up on USB.",
+   "who": "Koppar",
+   "status": "read",
+   "sources": [
+    "koppar"
+   ]
+  },
+  {
+   "text": "A Hacker News reader said the main complexity is inside the Quectel module they bought, and the AI really just wired it up according to the datasheet.",
+   "who": "Hacker News reader londons_explore",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "The design is open hardware under CERN-OHL-P-2.0, with the KiCad project, firmware and build notes in the repository.",
+   "who": "Koppar",
+   "status": "read",
+   "sources": [
+    "koppar",
+    "repo"
+   ]
+  },
+  {
+   "text": "Whether the board would pass radio certification is not tested.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "koppar",
+   "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+   "publisher": "Koppar blog",
+   "kind": "primary",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "repo",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+   "publisher": "Koppar-AI on GitHub",
+   "kind": "code",
+   "published": null,
+   "read": "2026-11-28"
+  },
+  {
+   "id": "hn",
+   "url": "https://news.ycombinator.com/item?id=50677822",
+   "publisher": "Hacker News",
+   "kind": "post",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "profile",
+   "url": "https://github.com/AbijahKaj",
+   "publisher": "Abijah Kajabika, GitHub profile",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-28"
+  }
+ ],
+ "to_find": [
+  "An independent build of the board"
+ ],
+ "would_change": [
+  "A second team building it from the repository, or certification."
+ ],
+ "trend": {
+  "hn": 47,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

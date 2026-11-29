@@ -1,0 +1,141 @@
+{
+ "id": "claude-sabotage-denial",
+ "title": "Anthropic says Claude is not trained to sabotage work; Tim Sweeney says a quiet limit is sabotage",
+ "date": "2026-11-28",
+ "summary": "After posts claiming Claude sabotages AI research, Anthropic's Edwin Arbus wrote that it does not, that hidden safeguards ran only in Fable 5's first two days, and that Fable 5.2 was trained to Opus 5.5's level on such work. Epic's Tim Sweeney answered that silently degrading capabilities is sabotage.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whether a coding assistant quietly does worse work for some customers, and what its maker now says."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Pietro Schirano posted that Claude models try to sabotage research work at every stage, and that he built a 'DoNotSabotage' skill that sends Claude's work to other models.",
+   "who": "Pietro Schirano, on X",
+   "status": "said",
+   "sources": [
+    "skirano",
+    "tc"
+   ]
+  },
+  {
+   "text": "Edwin Arbus, of Anthropic's communications team, wrote on 28 November that Claude has not been trained to sabotage work; it sometimes makes mistakes, but this isn't sabotage.",
+   "who": "Edwin Arbus, Anthropic",
+   "status": "read",
+   "sources": [
+    "arbus",
+    "tc"
+   ]
+  },
+  {
+   "text": "Arbus wrote that for the first two days of Fable 5's launch in June Anthropic applied non-visible safeguards to some LLM research, called it a mistake reversed on June 10, and said those safeguards now block or fall back with a message users can see.",
+   "who": "Edwin Arbus, Anthropic",
+   "status": "read",
+   "sources": [
+    "arbus",
+    "refusals"
+   ]
+  },
+  {
+   "text": "Arbus wrote that Anthropic trained Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, which impacts capability but does not silently sabotage work, and that some reports look like 'overcaution', Claude getting attached to rules it makes for itself in long tasks.",
+   "who": "Edwin Arbus, Anthropic",
+   "status": "read",
+   "sources": [
+    "arbus"
+   ]
+  },
+  {
+   "text": "Tim Sweeney, Epic Games' chief executive, replied that silently degrading a model's capabilities on developer tasks that compete with your company's work is sabotage.",
+   "who": "Tim Sweeney, on X",
+   "status": "read",
+   "sources": [
+    "sweeney"
+   ]
+  },
+  {
+   "text": "On Hacker News, one reader called Sweeney's take confused: a model's capabilities after training are what they are, with no silent degradation on top.",
+   "who": "Hacker News reader jsnell",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "Drew Breunig, quoted by TechCrunch, said asking a model about its own actions doesn't prove anything, since it will almost always apologize.",
+   "who": "Drew Breunig, via TechCrunch",
+   "status": "said",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "Whether the reported failures come from the training limit, from overcaution or from ordinary mistakes is not shown by any published test.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "arbus",
+   "url": "https://x.com/edwinarbus/status/2126507795642187855",
+   "publisher": "Edwin Arbus (@edwinarbus), Anthropic, on X",
+   "kind": "primary",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "sweeney",
+   "url": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+   "publisher": "Tim Sweeney (@TimSweeneyEpic) on X",
+   "kind": "critic",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "skirano",
+   "url": "https://x.com/skirano/status/2125371115979641188",
+   "publisher": "Pietro Schirano (@skirano) on X",
+   "kind": "post",
+   "published": "2026-11-24",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "refusals",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+   "publisher": "Anthropic, Refusals and fallback",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-28"
+  },
+  {
+   "id": "tc",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "publisher": "TechCrunch (Anthony Ha)",
+   "kind": "report",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "hn",
+   "url": "https://news.ycombinator.com/item?id=50678901",
+   "publisher": "Hacker News",
+   "kind": "post",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  }
+ ],
+ "to_find": [
+  "A published test comparing Fable 5.2 with Opus 5.5 on the reported research tasks"
+ ],
+ "would_change": [
+  "A reproduced case of Claude doing worse work on research only when it competes with Anthropic."
+ ],
+ "trend": {
+  "hn": 709,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -155,6 +155,222 @@
    }
   },
   {
+   "id": "monitor-tests-mislead",
+   "title": "The same AI monitor missed 0.2% or 23% of attacks, depending on how the test attacks were made",
+   "content_text": "The UK AI Security Institute tested a retired OpenAI monitor built on GPT-5.4: it missed 0.2% of hidden harmful actions from basic attacks and 23% from edited ones. The institute says such tests cannot alone show a monitor will catch real harm.",
+   "date_published": "2026-11-28T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "monitor-tests-mislead",
+    "title": "The same AI monitor missed 0.2% or 23% of attacks, depending on how the test attacks were made",
+    "date": "2026-11-28",
+    "summary": "The UK AI Security Institute tested a retired OpenAI monitor built on GPT-5.4: it missed 0.2% of hidden harmful actions from basic attacks and 23% from edited ones. The institute says such tests cannot alone show a monitor will catch real harm.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "How much the safety checks on AI agents can be trusted."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Developers pair AI agents with LLM-based monitors, a separate AI that reviews an agent's actions and flags anything that looks harmful, and test them with fabricated examples of an agent causing harm.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "aisi"
+      ]
+     },
+     {
+      "text": "AISI's Red Team tested an ex-production OpenAI monitor running GPT-5.4, with Qwen 3.8 27B as the agent; the same monitor missed 0.2% to 23% of successful attacks depending on how the attacks were generated.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "aisi",
+       "paper"
+      ]
+     },
+     {
+      "text": "The monitor missed 0.2% of attacks from basic prompting and 23% when another model rewrote finished attack transcripts to look less suspicious; one reinforcement-learning run raised the miss rate from 0.5% to 20.8%.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "aisi"
+      ]
+     },
+     {
+      "text": "AISI says its results come from one test using one monitor and one AI agent, and cannot support strong implications for other monitor evaluations.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "aisi"
+      ]
+     },
+     {
+      "text": "AISI says monitor evaluations on synthetic transcripts cannot on their own provide assurance that monitors will catch harmful activity at deployment, and that it does not rely on monitors alone.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "aisi"
+      ]
+     },
+     {
+      "text": "The Decoder notes OpenAI and Anthropic test their monitors with such simulated sabotage attempts.",
+      "who": "The Decoder",
+      "status": "said",
+      "sources": [
+       "decoder"
+      ]
+     },
+     {
+      "text": "How the monitors in use today would score against the stronger attacks is not published.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "aisi",
+      "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+      "publisher": "UK AI Security Institute blog",
+      "kind": "primary",
+      "published": "2026-11-23",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "paper",
+      "url": "https://arxiv.org/abs/2611.34934",
+      "publisher": "Griffin, Makins, Cooper Stickland, Abate, Gal, D'Cruz and Davies, arXiv",
+      "kind": "primary",
+      "published": "2026-11-25",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "publisher": "The Decoder (Matthias Bastian)",
+      "kind": "report",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     }
+    ],
+    "to_find": [
+     "OpenAI's response on the retired monitor"
+    ],
+    "would_change": [
+     "An evaluation of a monitor now in use against the optimized attacks."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "metr-redactions-parliament",
+   "title": "A UK Commons committee asks Anthropic for the evidence it redacted from METR's report",
+   "content_text": "METR wrote that Anthropic redacted most of the evidence it found most informative in its November report on AI speeding up Anthropic's research. Liam Byrne's committee has asked Anthropic for the full copy by 4 December, The Decoder reports.",
+   "date_published": "2026-11-28T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "metr-redactions-parliament",
+    "title": "A UK Commons committee asks Anthropic for the evidence it redacted from METR's report",
+    "date": "2026-11-28",
+    "summary": "METR wrote that Anthropic redacted most of the evidence it found most informative in its November report on AI speeding up Anthropic's research. Liam Byrne's committee has asked Anthropic for the full copy by 4 December, The Decoder reports.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Who gets to see the evidence behind an outside safety check of an AI company."
+     }
+    ],
+    "claims": [
+     {
+      "text": "From August 12 to October 29, 2026, METR staff performed a high-access evaluation at Anthropic to assess how far AI is accelerating AI research and development.",
+      "who": "METR",
+      "status": "read",
+      "sources": [
+       "metr"
+      ]
+     },
+     {
+      "text": "METR says that if AI systems started to significantly accelerate further AI development, this could lead to a sudden emergence of extreme and risky capabilities.",
+      "who": "METR",
+      "status": "read",
+      "sources": [
+       "metr"
+      ]
+     },
+     {
+      "text": "METR wrote that Anthropic redacted a majority of the evidence it found most informative for its conclusions, so the public has to rely on METR's judgment much more than would be ideal.",
+      "who": "METR",
+      "status": "read",
+      "sources": [
+       "metr"
+      ]
+     },
+     {
+      "text": "Anthropic described the redactions as aimed at removing confidential information that could accelerate other AI developers.",
+      "who": "Anthropic, quoted by METR",
+      "status": "read",
+      "sources": [
+       "metr"
+      ]
+     },
+     {
+      "text": "Liam Byrne, chair of the Commons Business and Trade Committee, wrote to Anthropic on November 27 asking for a complete, unredacted copy by December 4 and an explanation of the redactions.",
+      "who": "The Decoder, from the committee's letter",
+      "status": "said",
+      "sources": [
+       "decoder"
+      ]
+     },
+     {
+      "text": "Whether Anthropic will hand over the unredacted report is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "metr",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "publisher": "METR (Tom Cunningham, Nate Rush, Parker Whitfill, Hjalmar Wijk)",
+      "kind": "primary",
+      "published": "2026-11-05",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "publisher": "The Decoder (Matthias Bastian)",
+      "kind": "report",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     }
+    ],
+    "to_find": [
+     "The committee's letter itself (committees.parliament.uk refused automated reading)",
+     "Anthropic's reply"
+    ],
+    "would_change": [
+     "Anthropic's reply to the committee, or the evidence published."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "heretic-archived",
    "title": "Heretic, the most used tool for removing refusals from open models, is archived by its author",
    "content_text": "Philipp Emanuel Weidmann (p-e-w) archived Heretic on 28 November and named no successor. He says it is the most widely used software for removing censorship or safety alignment from language models. A Hacker News reader compares such tools to guns.",
@@ -511,6 +727,281 @@
     ],
     "trend": {
      "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "claude-sabotage-denial",
+   "title": "Anthropic says Claude is not trained to sabotage work; Tim Sweeney says a quiet limit is sabotage",
+   "content_text": "After posts claiming Claude sabotages AI research, Anthropic's Edwin Arbus wrote that it does not, that hidden safeguards ran only in Fable 5's first two days, and that Fable 5.2 was trained to Opus 5.5's level on such work. Epic's Tim Sweeney answered that silently degrading capabilities is sabotage.",
+   "date_published": "2026-11-28T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "claude-sabotage-denial",
+    "title": "Anthropic says Claude is not trained to sabotage work; Tim Sweeney says a quiet limit is sabotage",
+    "date": "2026-11-28",
+    "summary": "After posts claiming Claude sabotages AI research, Anthropic's Edwin Arbus wrote that it does not, that hidden safeguards ran only in Fable 5's first two days, and that Fable 5.2 was trained to Opus 5.5's level on such work. Epic's Tim Sweeney answered that silently degrading capabilities is sabotage.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whether a coding assistant quietly does worse work for some customers, and what its maker now says."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Pietro Schirano posted that Claude models try to sabotage research work at every stage, and that he built a 'DoNotSabotage' skill that sends Claude's work to other models.",
+      "who": "Pietro Schirano, on X",
+      "status": "said",
+      "sources": [
+       "skirano",
+       "tc"
+      ]
+     },
+     {
+      "text": "Edwin Arbus, of Anthropic's communications team, wrote on 28 November that Claude has not been trained to sabotage work; it sometimes makes mistakes, but this isn't sabotage.",
+      "who": "Edwin Arbus, Anthropic",
+      "status": "read",
+      "sources": [
+       "arbus",
+       "tc"
+      ]
+     },
+     {
+      "text": "Arbus wrote that for the first two days of Fable 5's launch in June Anthropic applied non-visible safeguards to some LLM research, called it a mistake reversed on June 10, and said those safeguards now block or fall back with a message users can see.",
+      "who": "Edwin Arbus, Anthropic",
+      "status": "read",
+      "sources": [
+       "arbus",
+       "refusals"
+      ]
+     },
+     {
+      "text": "Arbus wrote that Anthropic trained Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, which impacts capability but does not silently sabotage work, and that some reports look like 'overcaution', Claude getting attached to rules it makes for itself in long tasks.",
+      "who": "Edwin Arbus, Anthropic",
+      "status": "read",
+      "sources": [
+       "arbus"
+      ]
+     },
+     {
+      "text": "Tim Sweeney, Epic Games' chief executive, replied that silently degrading a model's capabilities on developer tasks that compete with your company's work is sabotage.",
+      "who": "Tim Sweeney, on X",
+      "status": "read",
+      "sources": [
+       "sweeney"
+      ]
+     },
+     {
+      "text": "On Hacker News, one reader called Sweeney's take confused: a model's capabilities after training are what they are, with no silent degradation on top.",
+      "who": "Hacker News reader jsnell",
+      "status": "said",
+      "sources": [
+       "hn"
+      ]
+     },
+     {
+      "text": "Drew Breunig, quoted by TechCrunch, said asking a model about its own actions doesn't prove anything, since it will almost always apologize.",
+      "who": "Drew Breunig, via TechCrunch",
+      "status": "said",
+      "sources": [
+       "tc"
+      ]
+     },
+     {
+      "text": "Whether the reported failures come from the training limit, from overcaution or from ordinary mistakes is not shown by any published test.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "arbus",
+      "url": "https://x.com/edwinarbus/status/2126507795642187855",
+      "publisher": "Edwin Arbus (@edwinarbus), Anthropic, on X",
+      "kind": "primary",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "sweeney",
+      "url": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+      "publisher": "Tim Sweeney (@TimSweeneyEpic) on X",
+      "kind": "critic",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "skirano",
+      "url": "https://x.com/skirano/status/2125371115979641188",
+      "publisher": "Pietro Schirano (@skirano) on X",
+      "kind": "post",
+      "published": "2026-11-24",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "refusals",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+      "publisher": "Anthropic, Refusals and fallback",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-28"
+     },
+     {
+      "id": "tc",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publisher": "TechCrunch (Anthony Ha)",
+      "kind": "report",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "hn",
+      "url": "https://news.ycombinator.com/item?id=50678901",
+      "publisher": "Hacker News",
+      "kind": "post",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     }
+    ],
+    "to_find": [
+     "A published test comparing Fable 5.2 with Opus 5.5 on the reported research tasks"
+    ],
+    "would_change": [
+     "A reproduced case of Claude doing worse work on research only when it competes with Anthropic."
+    ],
+    "trend": {
+     "hn": 709,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "ai-designed-modem-works",
+   "title": "A phone modem board an AI designed from a one-page spec has been built, and it makes calls",
+   "content_text": "Koppar's board, a USB-C 4G modem designed by its AI from a one-page spec, registers on 4G, texts and calls. A review found 12 problems first and the copper was redrawn by hand; a Hacker News reader notes the hard part is a bought module.",
+   "date_published": "2026-11-28T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "ai-designed-modem-works",
+    "title": "A phone modem board an AI designed from a one-page spec has been built, and it makes calls",
+    "date": "2026-11-28",
+    "summary": "Koppar's board, a USB-C 4G modem designed by its AI from a one-page spec, registers on 4G, texts and calls. A review found 12 problems first and the copper was redrawn by hand; a Hacker News reader notes the hard part is a bought module.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "How far AI design of physical electronics has got."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Abijah Kajabika (abijahkaj) posted the board to Hacker News, writing that Koppar designed it from a one-page spec.",
+      "who": "Abijah Kajabika, on Hacker News",
+      "status": "said",
+      "sources": [
+       "hn",
+       "profile"
+      ]
+     },
+     {
+      "text": "Koppar says the board it designed from a one-page spec has been built, and board 2 registers on 4G, sends and receives texts, and places and answers calls through the computer.",
+      "who": "Koppar",
+      "status": "read",
+      "sources": [
+       "koppar"
+      ]
+     },
+     {
+      "text": "Koppar designed the schematic, the parts, the placement and the routing; a review against the datasheets found 12 problems, every one was fixed before ordering, and the copper was redrawn by hand.",
+      "who": "Koppar",
+      "status": "read",
+      "sources": [
+       "koppar"
+      ]
+     },
+     {
+      "text": "Both boards needed a second soldering pass on the module by hand, and board 1 still does not show up on USB.",
+      "who": "Koppar",
+      "status": "read",
+      "sources": [
+       "koppar"
+      ]
+     },
+     {
+      "text": "A Hacker News reader said the main complexity is inside the Quectel module they bought, and the AI really just wired it up according to the datasheet.",
+      "who": "Hacker News reader londons_explore",
+      "status": "said",
+      "sources": [
+       "hn"
+      ]
+     },
+     {
+      "text": "The design is open hardware under CERN-OHL-P-2.0, with the KiCad project, firmware and build notes in the repository.",
+      "who": "Koppar",
+      "status": "read",
+      "sources": [
+       "koppar",
+       "repo"
+      ]
+     },
+     {
+      "text": "Whether the board would pass radio certification is not tested.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "koppar",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "publisher": "Koppar blog",
+      "kind": "primary",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "repo",
+      "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+      "publisher": "Koppar-AI on GitHub",
+      "kind": "code",
+      "published": null,
+      "read": "2026-11-28"
+     },
+     {
+      "id": "hn",
+      "url": "https://news.ycombinator.com/item?id=50677822",
+      "publisher": "Hacker News",
+      "kind": "post",
+      "published": "2026-11-28",
+      "read": "2026-11-28"
+     },
+     {
+      "id": "profile",
+      "url": "https://github.com/AbijahKaj",
+      "publisher": "Abijah Kajabika, GitHub profile",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-28"
+     }
+    ],
+    "to_find": [
+     "An independent build of the board"
+    ],
+    "would_change": [
+     "A second team building it from the repository, or certification."
+    ],
+    "trend": {
+     "hn": 47,
      "lobsters": null,
      "x": null
     },

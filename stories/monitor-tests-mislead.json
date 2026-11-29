@@ -1,0 +1,107 @@
+{
+ "id": "monitor-tests-mislead",
+ "title": "The same AI monitor missed 0.2% or 23% of attacks, depending on how the test attacks were made",
+ "date": "2026-11-28",
+ "summary": "The UK AI Security Institute tested a retired OpenAI monitor built on GPT-5.4: it missed 0.2% of hidden harmful actions from basic attacks and 23% from edited ones. The institute says such tests cannot alone show a monitor will catch real harm.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "How much the safety checks on AI agents can be trusted."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Developers pair AI agents with LLM-based monitors, a separate AI that reviews an agent's actions and flags anything that looks harmful, and test them with fabricated examples of an agent causing harm.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "aisi"
+   ]
+  },
+  {
+   "text": "AISI's Red Team tested an ex-production OpenAI monitor running GPT-5.4, with Qwen 3.8 27B as the agent; the same monitor missed 0.2% to 23% of successful attacks depending on how the attacks were generated.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "aisi",
+    "paper"
+   ]
+  },
+  {
+   "text": "The monitor missed 0.2% of attacks from basic prompting and 23% when another model rewrote finished attack transcripts to look less suspicious; one reinforcement-learning run raised the miss rate from 0.5% to 20.8%.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "aisi"
+   ]
+  },
+  {
+   "text": "AISI says its results come from one test using one monitor and one AI agent, and cannot support strong implications for other monitor evaluations.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "aisi"
+   ]
+  },
+  {
+   "text": "AISI says monitor evaluations on synthetic transcripts cannot on their own provide assurance that monitors will catch harmful activity at deployment, and that it does not rely on monitors alone.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "aisi"
+   ]
+  },
+  {
+   "text": "The Decoder notes OpenAI and Anthropic test their monitors with such simulated sabotage attempts.",
+   "who": "The Decoder",
+   "status": "said",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "How the monitors in use today would score against the stronger attacks is not published.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "aisi",
+   "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+   "publisher": "UK AI Security Institute blog",
+   "kind": "primary",
+   "published": "2026-11-23",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "paper",
+   "url": "https://arxiv.org/abs/2611.34934",
+   "publisher": "Griffin, Makins, Cooper Stickland, Abate, Gal, D'Cruz and Davies, arXiv",
+   "kind": "primary",
+   "published": "2026-11-25",
+   "read": "2026-11-28"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-11-28",
+   "read": "2026-11-28"
+  }
+ ],
+ "to_find": [
+  "OpenAI's response on the retired monitor"
+ ],
+ "would_change": [
+  "An evaluation of a monitor now in use against the optimized attacks."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

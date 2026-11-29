@@ -142,7 +142,7 @@
    "not": "Not an independent audit. It says what the maker tested and intends, not what happens in every use.",
    "source": {"title": "System Card: Claude Fable 5 & Claude Mythos 5 (Anthropic)", "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"},
    "see": [],
-   "used_in": ["claude-ml-limits-claim"]
+   "used_in": ["claude-ml-limits-claim", "claude-sabotage-denial"]
   },
   {
    "id": "cwe",
@@ -231,6 +231,28 @@
    "source": {"title": "GGUF LLM Models with Hidden Malware on Hugging Face (Malspark)", "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"},
    "see": [],
    "used_in": ["gguf-hidden-malware"]
+  },
+  {
+   "id": "agent-monitor",
+   "term": "AI monitor",
+   "aka": ["LLM-based monitor", "monitor model"],
+   "says": "A second AI that reads what an AI agent did, and its reasoning, and flags anything that looks harmful for a person to check.",
+   "use_when": "A story is about how AI agents are watched or stopped while they work.",
+   "not": "Not a filter on what a user types: it reviews the agent's own actions after or while they happen.",
+   "source": {"title": "Attack policy selection can make monitor evaluations misleading (UK AI Security Institute)", "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"},
+   "see": [],
+   "used_in": ["monitor-tests-mislead"]
+  },
+  {
+   "id": "ai-rnd-acceleration",
+   "term": "AI R&D acceleration",
+   "aka": ["AI speeding up AI research", "recursive self-improvement"],
+   "says": "AI systems speeding up the work of building the next AI systems, which could bring sudden, risky new abilities.",
+   "use_when": "A story is about how much an AI company's own models are helping it build its next models.",
+   "not": "Not general productivity: it is about the research that makes better AI, not every task AI helps with.",
+   "source": {"title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (METR)", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"},
+   "see": [],
+   "used_in": ["metr-redactions-parliament"]
   }
  ]
 }
