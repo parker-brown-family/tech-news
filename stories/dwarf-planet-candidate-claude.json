@@ -1,0 +1,134 @@
+{
+ "id": "dwarf-planet-candidate-claude",
+ "title": "Three engineers and Claude find a possible dwarf planet in public telescope archives",
+ "date": "2026-11-29",
+ "summary": "Joshua Wolk, Will DePue and Luke Farritor, software engineers rather than astronomers, found an object about 590 km wide in early Rubin Observatory data, then in 13 older archive images, after Claude found a bug in their orbit code. A Rubin astronomer checked it. It is not yet named or recognised, and Matthew Holman says it is unclear how the AI search worked.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "What AI lets people outside a field find in its public data."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Joshua Wolk wrote that he and Claude found a dwarf planet candidate in the Rubin Observatory's 2025 data, in a crowded strip of the Milky Way.",
+   "who": "Joshua Wolk",
+   "status": "read",
+   "sources": [
+    "wolk"
+   ]
+  },
+  {
+   "text": "Wolk names Will DePue and Luke Farritor as his collaborators; Scientific American describes Wolk and Farritor as software engineers and DePue as an AI researcher.",
+   "who": "Joshua Wolk; Scientific American",
+   "status": "read",
+   "sources": [
+    "wolk",
+    "sciam"
+   ]
+  },
+  {
+   "text": "Wolk writes that Fable 5.2, a Claude model, spotted a bug in the orbit code; with it fixed, the team tested about 50 billion orbits against old public images and found the object in 13 archive images from 2013 to 2019, with one orbit fitting every position to within 0.08 arcseconds.",
+   "who": "Joshua Wolk",
+   "status": "read",
+   "sources": [
+    "wolk"
+   ]
+  },
+  {
+   "text": "Wolk puts its width at about 590 km, likely between 462 and 707 km, which makes it a borderline candidate for dwarf planet status; it is filed with the Minor Planet Center and has no name yet.",
+   "who": "Joshua Wolk",
+   "status": "read",
+   "sources": [
+    "wolk"
+   ]
+  },
+  {
+   "text": "Mario Jurić, who leads the Rubin Observatory's Solar System Operations Team, inspected the images and ran the data through Rubin's verification systems, confirming the object is probably real, Scientific American reports.",
+   "who": "Scientific American",
+   "status": "read",
+   "sources": [
+    "sciam"
+   ]
+  },
+  {
+   "text": "Harvard astronomer Matthew Holman cautions that it is not clear how the AI-assisted search was achieved, and says Claude likely used open-source tools he built.",
+   "who": "Matthew Holman, via Scientific American",
+   "status": "read",
+   "sources": [
+    "sciam"
+   ]
+  },
+  {
+   "text": "The candidate has yet to be formally recognised by the International Astronomical Union.",
+   "who": "Scientific American",
+   "status": "read",
+   "sources": [
+    "sciam"
+   ]
+  },
+  {
+   "text": "Jurić says half a dozen amateur researchers contacted him in one week about potential discoveries pulled from Rubin data with AI.",
+   "who": "Mario Jurić, via Scientific American",
+   "status": "read",
+   "sources": [
+    "sciam"
+   ]
+  },
+  {
+   "text": "A dwarf planet orbits the Sun and is massive enough to be pulled round by its own gravity, but has not cleared its orbit as the eight planets have.",
+   "who": "Wikipedia, Dwarf planet",
+   "status": "read",
+   "sources": [
+    "wdp"
+   ]
+  },
+  {
+   "text": "Whether the object is round enough to be a dwarf planet has not been measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "wolk"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wolk",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "publisher": "Joshua Wolk",
+   "kind": "primary",
+   "published": "2026-11-11",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "sciam",
+   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+   "publisher": "Scientific American",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-29"
+  },
+  {
+   "id": "wdp",
+   "url": "https://en.wikipedia.org/wiki/Dwarf_planet",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "An official designation from the Minor Planet Center",
+  "A measurement of size and shape"
+ ],
+ "would_change": [
+  "A stellar occultation or ALMA measurement of its size and shape."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

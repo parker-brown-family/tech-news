@@ -1,0 +1,139 @@
+{
+ "id": "nvidia-books-seeding",
+ "title": "Authors say Nvidia shared pirated books over BitTorrent and with Adobe",
+ "date": "2026-11-29",
+ "summary": "Authors suing Nvidia over AI training filed an amended complaint on 24 November. It alleges Nvidia downloaded pirated books from shadow libraries, did not stop its software uploading them to others, and gave books to Adobe. Some of it is alleged on information and belief. Nvidia opposed the amendment; its answer is due in December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whether AI companies that took pirated books also passed them on."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Authors including Abdi Nazemian and Susan Orlean, who are suing Nvidia for training its AI models on pirated books, filed a second amended complaint on 24 November, after Judge Jon Tigar granted them leave to amend on 23 November.",
+   "who": "The authors' complaint and the court's order",
+   "status": "read",
+   "sources": [
+    "sac",
+    "order",
+    "tf"
+   ]
+  },
+  {
+   "text": "The complaint alleges that Nvidia downloaded pirated books from shadow libraries including Anna's Archive and LibGen, using aria2c and put.io, and that while Nvidia took some steps to limit seeding, it did not prevent seeding altogether.",
+   "who": "The authors' complaint",
+   "status": "read",
+   "sources": [
+    "sac",
+    "tf"
+   ]
+  },
+  {
+   "text": "The authors say they learned Nvidia did not disable uploading from the torrenting code Nvidia produced in June 2026; the court's order says both sides agree that whether those tools upload depends on the settings used.",
+   "who": "The court's order",
+   "status": "read",
+   "sources": [
+    "order"
+   ]
+  },
+  {
+   "text": "The complaint alleges Nvidia shared pirated books with Adobe in a PDF Extraction Project involving 250 million pages, and that Adobe in return committed to using Nvidia's language models in its products; it also names Cohere and Imbue.",
+   "who": "The authors' complaint",
+   "status": "read",
+   "sources": [
+    "sac",
+    "tf"
+   ]
+  },
+  {
+   "text": "The claims that the authors' own books were uploaded to others, and shared with Adobe, Cohere and Imbue, are made on information and belief, which means the authors do not have direct knowledge of them.",
+   "who": "TorrentFreak, reading the complaint",
+   "status": "read",
+   "sources": [
+    "tf",
+    "sac"
+   ]
+  },
+  {
+   "text": "Nvidia opposed the amendment; the judge found Nvidia had not shown it would be futile, even if the documents only show that Nvidia planned or offered to distribute the works.",
+   "who": "The court's order",
+   "status": "read",
+   "sources": [
+    "order"
+   ]
+  },
+  {
+   "text": "Judge Tigar has noted, citing an earlier ruling, that distributing the works for commercial purposes could affect Nvidia's fair use defence, TorrentFreak reports.",
+   "who": "TorrentFreak",
+   "status": "read",
+   "sources": [
+    "tf"
+   ]
+  },
+  {
+   "text": "In the authors' case against Meta, Judge Vince Chhabria ruled that Meta's AI training was fair use, but the BitTorrent claims outlived that ruling, TorrentFreak reports.",
+   "who": "TorrentFreak",
+   "status": "read",
+   "sources": [
+    "tf"
+   ]
+  },
+  {
+   "text": "Nvidia's response to the amended complaint is due in December, TorrentFreak reports.",
+   "who": "TorrentFreak",
+   "status": "read",
+   "sources": [
+    "tf"
+   ]
+  },
+  {
+   "text": "Whether Nvidia uploaded the authors' books to anyone, or passed them to partners, has not been decided by the court.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "sac",
+    "order"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tf",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "publisher": "TorrentFreak (Ernesto Van der Sar)",
+   "kind": "report",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "sac",
+   "url": "https://torrentfreak.com/images/nazemian-nvidia-sac.pdf",
+   "publisher": "Second amended complaint, Nazemian v. NVIDIA, N.D. Cal.",
+   "kind": "primary",
+   "published": "2026-11-24",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "order",
+   "url": "https://torrentfreak.com/images/nazemian-nvidia-leave.pdf",
+   "publisher": "Order granting leave to amend, Judge Jon Tigar",
+   "kind": "primary",
+   "published": "2026-11-23",
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "Nvidia's answer to the amended complaint",
+  "Any statement from Adobe, Cohere or Imbue"
+ ],
+ "would_change": [
+  "Nvidia showing its settings disabled uploading, or the court dismissing the distribution claims."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,167 @@
+{
+ "id": "anthropic-lattice-workshop",
+ "title": "A closed MIT workshop listed a panel on 'the Anthropic results', then renamed it",
+ "date": "2026-11-29",
+ "summary": "An invitation-only MIT workshop on lattice cryptography, held 16 and 17 November, listed a panel called 'Understanding the Anthropic results'; a later change renamed it 'Discussion'. A new group of 21 cryptographers says it advises on disclosing breaks and lists a forthcoming statement. Anthropic has published nothing; Scott Aaronson says the result he knows of endangers no deployed system.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "What is known, and what is rumoured, about AI and the codes that protect the internet."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Andrew Curran wrote on X on 29 November that Anthropic has made a major breakthrough in theoretical cryptanalysis, presented on 17 November at an invitation-only gathering called the Lattice Frontier Workshop at MIT CSAIL.",
+   "who": "Andrew Curran, on X",
+   "status": "said",
+   "sources": [
+    "curran"
+   ]
+  },
+  {
+   "text": "The Lattice Frontier page describes an invitation-only MIT CSAIL workshop on 16 and 17 November; its first day lists a panel on public perception and responsible (non)disclosure that includes two NIST researchers.",
+   "who": "Lattice Frontier workshop page",
+   "status": "read",
+   "sources": [
+    "lfw"
+   ]
+  },
+  {
+   "text": "A change to the workshop page renamed the panel at noon on 17 November from 'Understanding the Anthropic results' to 'Discussion'.",
+   "who": "The workshop page's GitHub history",
+   "status": "read",
+   "sources": [
+    "commit"
+   ]
+  },
+  {
+   "text": "A new Cryptography Incident Review Group of 21 cryptographers says it advises on how to disclose a break, communicate with those affected and plan for cryptographic resilience, and lists a forthcoming statement.",
+   "who": "Cryptography Incident Review Group",
+   "status": "read",
+   "sources": [
+    "cirg"
+   ]
+  },
+  {
+   "text": "Anthropic engineer Steve Weis, who shared the group's site, wrote that his post should not be taken as any sort of announcement, The Decoder reports.",
+   "who": "Steve Weis, via The Decoder",
+   "status": "said",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "Scott Aaronson wrote that he has specific information the labs will soon release a major breakthrough in theoretical cryptanalysis that will not lead to imminent danger for any currently deployed cryptosystems.",
+   "who": "Scott Aaronson, Shtetl-Optimized",
+   "status": "read",
+   "sources": [
+    "aar"
+   ]
+  },
+  {
+   "text": "Vinod Vaikuntanathan, an MIT professor who hosted the workshop, wrote that the speculation about AI labs breaking cryptography includes claims that are blown up and others that are flat out wrong.",
+   "who": "Vinod Vaikuntanathan, on X; host named on the workshop page",
+   "status": "read",
+   "sources": [
+    "vinod",
+    "lfw"
+   ]
+  },
+  {
+   "text": "Lattice-based constructions support important standards of post-quantum cryptography, and some appear to resist attack by both classical and quantum computers.",
+   "who": "Wikipedia, Lattice-based cryptography",
+   "status": "read",
+   "sources": [
+    "wlat"
+   ]
+  },
+  {
+   "text": "What Anthropic found, and whether it weakens any lattice-based standard, has not been published.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "curran",
+    "cirg"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "curran",
+   "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+   "publisher": "Andrew Curran, on X",
+   "kind": "post",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "lfw",
+   "url": "https://zkpstandard.github.io/latticefrontier/",
+   "publisher": "Lattice Frontier, MIT CSAIL and ZKProof.org",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  },
+  {
+   "id": "commit",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "publisher": "zkpstandard/latticefrontier on GitHub",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  },
+  {
+   "id": "cirg",
+   "url": "https://cirg.org/",
+   "publisher": "Cryptography Incident Review Group",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-29"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "aar",
+   "url": "https://scottaaronson.blog/?p=10387",
+   "publisher": "Scott Aaronson, Shtetl-Optimized",
+   "kind": "primary",
+   "published": "2026-11-27",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "vinod",
+   "url": "https://x.com/Vinod_MIT/status/2127039884200468856",
+   "publisher": "Vinod Vaikuntanathan, on X",
+   "kind": "post",
+   "published": "2026-11-29",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "wlat",
+   "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "Anthropic's own account of the result",
+  "The review group's statement"
+ ],
+ "would_change": [
+  "A published paper from Anthropic, or the review group's statement saying what was found."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

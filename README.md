@@ -38,6 +38,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 29 November 2026:** [Hacker News kills comments it judges written with AI, a user reports](stories/hn-kills-ai-comments.json) · [Science's precision maths, built from AI chips' low-precision units](stories/fp64-on-ai-chips.json) · [Google's Antigravity draws four times the usage for custom agents](stories/antigravity-custom-agent-quota.json) · [An AI model named the artist of an 1808 sketchbook](stories/historian-sketchbook-astra.json). No local AI story: the window held one llama.cpp build that fixed a model-size label.
 
+**Evening, 29 November 2026:** [Authors say Nvidia shared pirated books over BitTorrent and with Adobe](stories/nvidia-books-seeding.json) · [A closed MIT workshop listed a panel on the Anthropic results, then renamed it](stories/anthropic-lattice-workshop.json) · [The US lists Megaspeed’s companies, and Malaysia turns them away](stories/megaspeed-entity-list.json) · [Three engineers and Claude find a possible dwarf planet](stories/dwarf-planet-candidate-claude.json) · [China Telecom’s open model trained only on Huawei chips](stories/xing-4-1-ascend.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

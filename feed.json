@@ -45,6 +45,422 @@
  },
  "items": [
   {
+   "id": "xing-4-1-ascend",
+   "title": "China Telecom releases an open model trained only on Huawei chips",
+   "content_text": "China Telecom's Xing4.1-Preview is a 285-billion-parameter open-weight model trained on 8,192 Huawei Ascend chips with Huawei's MindSpore. The Register calls it the most capable open model built entirely with Chinese technology. Its own page says the weights need about eight 80 GB graphics cards and llama.cpp does not yet run it.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "xing-4-1-ascend",
+    "title": "China Telecom releases an open model trained only on Huawei chips",
+    "date": "2026-11-29",
+    "summary": "China Telecom's Xing4.1-Preview is a 285-billion-parameter open-weight model trained on 8,192 Huawei Ascend chips with Huawei's MindSpore. The Register calls it the most capable open model built entirely with Chinese technology. Its own page says the weights need about eight 80 GB graphics cards and llama.cpp does not yet run it.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Open models a person can download, and what it takes to run them."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Xing4.1-Preview, developed by China Telecom Artificial Intelligence Technology (Beijing), is a sparse mixture-of-experts model with 285 billion parameters, 17 billion active per token, released under the Apache 2.0 licence and trained on 8,192 Ascend 910C chips with the MindSpore framework.",
+      "who": "The model's Hugging Face page",
+      "status": "read",
+      "sources": [
+       "card"
+      ]
+     },
+     {
+      "text": "The Register reports that China Mobile says it used Huawei's MindSpore training framework and 8,192 Ascend 910C chips, without western hardware.",
+      "who": "The Register (Simon Sharwood)",
+      "status": "read",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "The Register calls it the most capable open-weight model created entirely with Chinese technology, and attributes it to China Mobile; the model's own page names China Telecom as its developer.",
+      "who": "The Register; the model's page",
+      "status": "read",
+      "sources": [
+       "reg",
+       "card"
+      ]
+     },
+     {
+      "text": "The Register writes that at its size the model won't terrify other AI labs.",
+      "who": "The Register (Simon Sharwood)",
+      "status": "read",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "The model's page says the weights alone need about eight 80 GB GPUs, and that llama.cpp and KTransformers apply only to the Xing4.0 series, not to Xing4.1-Preview.",
+      "who": "The model's Hugging Face page",
+      "status": "read",
+      "sources": [
+       "card"
+      ]
+     },
+     {
+      "text": "On the maker's own table it scores 92 on the AIME 2026 maths test, against 100 for DeepSeek-V4.1-Flash-1017.",
+      "who": "The model's Hugging Face page",
+      "status": "read",
+      "sources": [
+       "card"
+      ]
+     },
+     {
+      "text": "Nick Patience of Futurum Group told CNBC that smaller, efficient open-weight models will be hit far less by US chip curbs than frontier training runs, since Chinese labs likely have enough capacity at home to train them.",
+      "who": "Nick Patience, via CNBC",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Open weights are the publicly released learned parameters of a trained model, which others can download and use under its licence.",
+      "who": "Wikipedia, Open-weight model",
+      "status": "read",
+      "sources": [
+       "wow"
+      ]
+     },
+     {
+      "text": "When, and in what form, the model will run on ordinary home hardware is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "card"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "card",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "publisher": "XingChen-AGI on Hugging Face (China Telecom)",
+      "kind": "primary",
+      "published": "2026-11-25",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "reg",
+      "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "publisher": "The Register (Simon Sharwood)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "cnbc",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "publisher": "CNBC (Arjun Kharpal)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "wow",
+      "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "A llama.cpp or quantized build small enough for home hardware",
+     "Independent benchmark results"
+    ],
+    "would_change": [
+     "A quantized build that runs on one or two consumer cards."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "nvidia-books-seeding",
+   "title": "Authors say Nvidia shared pirated books over BitTorrent and with Adobe",
+   "content_text": "Authors suing Nvidia over AI training filed an amended complaint on 24 November. It alleges Nvidia downloaded pirated books from shadow libraries, did not stop its software uploading them to others, and gave books to Adobe. Some of it is alleged on information and belief. Nvidia opposed the amendment; its answer is due in December.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "nvidia-books-seeding",
+    "title": "Authors say Nvidia shared pirated books over BitTorrent and with Adobe",
+    "date": "2026-11-29",
+    "summary": "Authors suing Nvidia over AI training filed an amended complaint on 24 November. It alleges Nvidia downloaded pirated books from shadow libraries, did not stop its software uploading them to others, and gave books to Adobe. Some of it is alleged on information and belief. Nvidia opposed the amendment; its answer is due in December.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whether AI companies that took pirated books also passed them on."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Authors including Abdi Nazemian and Susan Orlean, who are suing Nvidia for training its AI models on pirated books, filed a second amended complaint on 24 November, after Judge Jon Tigar granted them leave to amend on 23 November.",
+      "who": "The authors' complaint and the court's order",
+      "status": "read",
+      "sources": [
+       "sac",
+       "order",
+       "tf"
+      ]
+     },
+     {
+      "text": "The complaint alleges that Nvidia downloaded pirated books from shadow libraries including Anna's Archive and LibGen, using aria2c and put.io, and that while Nvidia took some steps to limit seeding, it did not prevent seeding altogether.",
+      "who": "The authors' complaint",
+      "status": "read",
+      "sources": [
+       "sac",
+       "tf"
+      ]
+     },
+     {
+      "text": "The authors say they learned Nvidia did not disable uploading from the torrenting code Nvidia produced in June 2026; the court's order says both sides agree that whether those tools upload depends on the settings used.",
+      "who": "The court's order",
+      "status": "read",
+      "sources": [
+       "order"
+      ]
+     },
+     {
+      "text": "The complaint alleges Nvidia shared pirated books with Adobe in a PDF Extraction Project involving 250 million pages, and that Adobe in return committed to using Nvidia's language models in its products; it also names Cohere and Imbue.",
+      "who": "The authors' complaint",
+      "status": "read",
+      "sources": [
+       "sac",
+       "tf"
+      ]
+     },
+     {
+      "text": "The claims that the authors' own books were uploaded to others, and shared with Adobe, Cohere and Imbue, are made on information and belief, which means the authors do not have direct knowledge of them.",
+      "who": "TorrentFreak, reading the complaint",
+      "status": "read",
+      "sources": [
+       "tf",
+       "sac"
+      ]
+     },
+     {
+      "text": "Nvidia opposed the amendment; the judge found Nvidia had not shown it would be futile, even if the documents only show that Nvidia planned or offered to distribute the works.",
+      "who": "The court's order",
+      "status": "read",
+      "sources": [
+       "order"
+      ]
+     },
+     {
+      "text": "Judge Tigar has noted, citing an earlier ruling, that distributing the works for commercial purposes could affect Nvidia's fair use defence, TorrentFreak reports.",
+      "who": "TorrentFreak",
+      "status": "read",
+      "sources": [
+       "tf"
+      ]
+     },
+     {
+      "text": "In the authors' case against Meta, Judge Vince Chhabria ruled that Meta's AI training was fair use, but the BitTorrent claims outlived that ruling, TorrentFreak reports.",
+      "who": "TorrentFreak",
+      "status": "read",
+      "sources": [
+       "tf"
+      ]
+     },
+     {
+      "text": "Nvidia's response to the amended complaint is due in December, TorrentFreak reports.",
+      "who": "TorrentFreak",
+      "status": "read",
+      "sources": [
+       "tf"
+      ]
+     },
+     {
+      "text": "Whether Nvidia uploaded the authors' books to anyone, or passed them to partners, has not been decided by the court.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "sac",
+       "order"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "tf",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "publisher": "TorrentFreak (Ernesto Van der Sar)",
+      "kind": "report",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "sac",
+      "url": "https://torrentfreak.com/images/nazemian-nvidia-sac.pdf",
+      "publisher": "Second amended complaint, Nazemian v. NVIDIA, N.D. Cal.",
+      "kind": "primary",
+      "published": "2026-11-24",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "order",
+      "url": "https://torrentfreak.com/images/nazemian-nvidia-leave.pdf",
+      "publisher": "Order granting leave to amend, Judge Jon Tigar",
+      "kind": "primary",
+      "published": "2026-11-23",
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "Nvidia's answer to the amended complaint",
+     "Any statement from Adobe, Cohere or Imbue"
+    ],
+    "would_change": [
+     "Nvidia showing its settings disabled uploading, or the court dismissing the distribution claims."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "megaspeed-entity-list",
+   "title": "The US lists Megaspeed's companies, and Malaysia tells its data centres to turn them away",
+   "content_text": "On 25 November the US Commerce Department added seven companies in Malaysia, Singapore and Thailand, Megaspeed's among them, to its Entity List over the risk of diverting advanced chips. Malaysia told its data centres not to host or serve them. Analysts told CNBC the rules target Chinese labs' main workaround; Megaspeed denies wrongdoing.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "megaspeed-entity-list",
+    "title": "The US lists Megaspeed's companies, and Malaysia tells its data centres to turn them away",
+    "date": "2026-11-29",
+    "summary": "On 25 November the US Commerce Department added seven companies in Malaysia, Singapore and Thailand, Megaspeed's among them, to its Entity List over the risk of diverting advanced chips. Malaysia told its data centres not to host or serve them. Analysts told CNBC the rules target Chinese labs' main workaround; Megaspeed denies wrongdoing.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "How the rules on renting AI chips abroad are tightening."
+     }
+    ],
+    "claims": [
+     {
+      "text": "The Commerce Department's Bureau of Industry and Security added seven entities in Malaysia, Singapore and Thailand to the Entity List, including Megaspeed International Pte. Ltd, because of the significant risk of their being involved in the diversion of advanced computing commodities; licences for them will be reviewed under a presumption of denial.",
+      "who": "US Bureau of Industry and Security, final rule",
+      "status": "read",
+      "sources": [
+       "fr"
+      ]
+     },
+     {
+      "text": "The Entity List names parties where there is reasonable cause to believe they pose a significant risk of acting against US national security or foreign policy interests, and exports to them need extra licences.",
+      "who": "US Bureau of Industry and Security, final rule",
+      "status": "read",
+      "sources": [
+       "fr"
+      ]
+     },
+     {
+      "text": "Malaysia's trade ministry said on 24 November that MIDA will notify all data centre operators in Malaysia not to host, lease space to or provide services to the seven listed entities.",
+      "who": "Malaysia's Ministry of Investment, Trade and Industry",
+      "status": "read",
+      "sources": [
+       "miti"
+      ]
+     },
+     {
+      "text": "Nick Patience of Futurum Group told CNBC these rules matter more than earlier rounds because they target the main workaround Chinese labs have relied on: renting Nvidia capacity in data centres outside China, particularly in Southeast Asia.",
+      "who": "Nick Patience, via CNBC",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Neil Shah of Counterpoint Research told CNBC that running models won't be a problem for Chinese firms, but training more advanced models would be.",
+      "who": "Neil Shah, via CNBC",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Megaspeed denies any wrongdoing; the Justice Department is investigating whether it broke US export rules, Engadget reports.",
+      "who": "Engadget",
+      "status": "read",
+      "sources": [
+       "engadget"
+      ]
+     },
+     {
+      "text": "Whether the listing stops Chinese firms renting advanced chips through other companies is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "cnbc"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "fr",
+      "url": "https://public-inspection.federalregister.gov/2026-23999.pdf",
+      "publisher": "US Bureau of Industry and Security, Federal Register",
+      "kind": "primary",
+      "published": "2026-11-25",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "miti",
+      "url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf",
+      "publisher": "Malaysia's Ministry of Investment, Trade and Industry",
+      "kind": "primary",
+      "published": "2026-11-24",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "cnbc",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "publisher": "CNBC (Arjun Kharpal)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "engadget",
+      "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+      "publisher": "Engadget (Igor Bonifacic), reading Bloomberg",
+      "kind": "report",
+      "published": "2026-11-27",
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "Megaspeed's own response to the listing"
+    ],
+    "would_change": [
+     "Evidence that Chinese labs have moved their rented capacity elsewhere."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "hn-kills-ai-comments",
    "title": "Hacker News kills comments it judges written with AI, a user reports",
    "content_text": "A Hacker News user wrote that comments they drafted with AI were killed at once, quoting a moderator's tip: write every word by hand. The site's guidelines say not to post generated or AI-edited text. A reader whose English is weak says all of theirs were flagged.",
@@ -385,6 +801,149 @@
    }
   },
   {
+   "id": "dwarf-planet-candidate-claude",
+   "title": "Three engineers and Claude find a possible dwarf planet in public telescope archives",
+   "content_text": "Joshua Wolk, Will DePue and Luke Farritor, software engineers rather than astronomers, found an object about 590 km wide in early Rubin Observatory data, then in 13 older archive images, after Claude found a bug in their orbit code. A Rubin astronomer checked it. It is not yet named or recognised, and Matthew Holman says it is unclear how the AI search worked.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "dwarf-planet-candidate-claude",
+    "title": "Three engineers and Claude find a possible dwarf planet in public telescope archives",
+    "date": "2026-11-29",
+    "summary": "Joshua Wolk, Will DePue and Luke Farritor, software engineers rather than astronomers, found an object about 590 km wide in early Rubin Observatory data, then in 13 older archive images, after Claude found a bug in their orbit code. A Rubin astronomer checked it. It is not yet named or recognised, and Matthew Holman says it is unclear how the AI search worked.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "What AI lets people outside a field find in its public data."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Joshua Wolk wrote that he and Claude found a dwarf planet candidate in the Rubin Observatory's 2025 data, in a crowded strip of the Milky Way.",
+      "who": "Joshua Wolk",
+      "status": "read",
+      "sources": [
+       "wolk"
+      ]
+     },
+     {
+      "text": "Wolk names Will DePue and Luke Farritor as his collaborators; Scientific American describes Wolk and Farritor as software engineers and DePue as an AI researcher.",
+      "who": "Joshua Wolk; Scientific American",
+      "status": "read",
+      "sources": [
+       "wolk",
+       "sciam"
+      ]
+     },
+     {
+      "text": "Wolk writes that Fable 5.2, a Claude model, spotted a bug in the orbit code; with it fixed, the team tested about 50 billion orbits against old public images and found the object in 13 archive images from 2013 to 2019, with one orbit fitting every position to within 0.08 arcseconds.",
+      "who": "Joshua Wolk",
+      "status": "read",
+      "sources": [
+       "wolk"
+      ]
+     },
+     {
+      "text": "Wolk puts its width at about 590 km, likely between 462 and 707 km, which makes it a borderline candidate for dwarf planet status; it is filed with the Minor Planet Center and has no name yet.",
+      "who": "Joshua Wolk",
+      "status": "read",
+      "sources": [
+       "wolk"
+      ]
+     },
+     {
+      "text": "Mario Jurić, who leads the Rubin Observatory's Solar System Operations Team, inspected the images and ran the data through Rubin's verification systems, confirming the object is probably real, Scientific American reports.",
+      "who": "Scientific American",
+      "status": "read",
+      "sources": [
+       "sciam"
+      ]
+     },
+     {
+      "text": "Harvard astronomer Matthew Holman cautions that it is not clear how the AI-assisted search was achieved, and says Claude likely used open-source tools he built.",
+      "who": "Matthew Holman, via Scientific American",
+      "status": "read",
+      "sources": [
+       "sciam"
+      ]
+     },
+     {
+      "text": "The candidate has yet to be formally recognised by the International Astronomical Union.",
+      "who": "Scientific American",
+      "status": "read",
+      "sources": [
+       "sciam"
+      ]
+     },
+     {
+      "text": "Jurić says half a dozen amateur researchers contacted him in one week about potential discoveries pulled from Rubin data with AI.",
+      "who": "Mario Jurić, via Scientific American",
+      "status": "read",
+      "sources": [
+       "sciam"
+      ]
+     },
+     {
+      "text": "A dwarf planet orbits the Sun and is massive enough to be pulled round by its own gravity, but has not cleared its orbit as the eight planets have.",
+      "who": "Wikipedia, Dwarf planet",
+      "status": "read",
+      "sources": [
+       "wdp"
+      ]
+     },
+     {
+      "text": "Whether the object is round enough to be a dwarf planet has not been measured.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "wolk"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "wolk",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "publisher": "Joshua Wolk",
+      "kind": "primary",
+      "published": "2026-11-11",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "sciam",
+      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "publisher": "Scientific American",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-29"
+     },
+     {
+      "id": "wdp",
+      "url": "https://en.wikipedia.org/wiki/Dwarf_planet",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "An official designation from the Minor Planet Center",
+     "A measurement of size and shape"
+    ],
+    "would_change": [
+     "A stellar occultation or ALMA measurement of its size and shape."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "antigravity-custom-agent-quota",
    "title": "Google's Antigravity coding tool now draws four times the usage for custom agents, and says it is intentional",
    "content_text": "A user measured that version 1.5.17 of Google's Antigravity CLI draws exactly four times the weekly and five-hour quota per token when a custom agent runs. A Google engineer closed the report: intentional, not a regression. Paying users in the thread say their limits now drain in minutes.",
@@ -479,6 +1038,182 @@
     ],
     "trend": {
      "hn": 130,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "anthropic-lattice-workshop",
+   "title": "A closed MIT workshop listed a panel on 'the Anthropic results', then renamed it",
+   "content_text": "An invitation-only MIT workshop on lattice cryptography, held 16 and 17 November, listed a panel called 'Understanding the Anthropic results'; a later change renamed it 'Discussion'. A new group of 21 cryptographers says it advises on disclosing breaks and lists a forthcoming statement. Anthropic has published nothing; Scott Aaronson says the result he knows of endangers no deployed system.",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "anthropic-lattice-workshop",
+    "title": "A closed MIT workshop listed a panel on 'the Anthropic results', then renamed it",
+    "date": "2026-11-29",
+    "summary": "An invitation-only MIT workshop on lattice cryptography, held 16 and 17 November, listed a panel called 'Understanding the Anthropic results'; a later change renamed it 'Discussion'. A new group of 21 cryptographers says it advises on disclosing breaks and lists a forthcoming statement. Anthropic has published nothing; Scott Aaronson says the result he knows of endangers no deployed system.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "What is known, and what is rumoured, about AI and the codes that protect the internet."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Andrew Curran wrote on X on 29 November that Anthropic has made a major breakthrough in theoretical cryptanalysis, presented on 17 November at an invitation-only gathering called the Lattice Frontier Workshop at MIT CSAIL.",
+      "who": "Andrew Curran, on X",
+      "status": "said",
+      "sources": [
+       "curran"
+      ]
+     },
+     {
+      "text": "The Lattice Frontier page describes an invitation-only MIT CSAIL workshop on 16 and 17 November; its first day lists a panel on public perception and responsible (non)disclosure that includes two NIST researchers.",
+      "who": "Lattice Frontier workshop page",
+      "status": "read",
+      "sources": [
+       "lfw"
+      ]
+     },
+     {
+      "text": "A change to the workshop page renamed the panel at noon on 17 November from 'Understanding the Anthropic results' to 'Discussion'.",
+      "who": "The workshop page's GitHub history",
+      "status": "read",
+      "sources": [
+       "commit"
+      ]
+     },
+     {
+      "text": "A new Cryptography Incident Review Group of 21 cryptographers says it advises on how to disclose a break, communicate with those affected and plan for cryptographic resilience, and lists a forthcoming statement.",
+      "who": "Cryptography Incident Review Group",
+      "status": "read",
+      "sources": [
+       "cirg"
+      ]
+     },
+     {
+      "text": "Anthropic engineer Steve Weis, who shared the group's site, wrote that his post should not be taken as any sort of announcement, The Decoder reports.",
+      "who": "Steve Weis, via The Decoder",
+      "status": "said",
+      "sources": [
+       "decoder"
+      ]
+     },
+     {
+      "text": "Scott Aaronson wrote that he has specific information the labs will soon release a major breakthrough in theoretical cryptanalysis that will not lead to imminent danger for any currently deployed cryptosystems.",
+      "who": "Scott Aaronson, Shtetl-Optimized",
+      "status": "read",
+      "sources": [
+       "aar"
+      ]
+     },
+     {
+      "text": "Vinod Vaikuntanathan, an MIT professor who hosted the workshop, wrote that the speculation about AI labs breaking cryptography includes claims that are blown up and others that are flat out wrong.",
+      "who": "Vinod Vaikuntanathan, on X; host named on the workshop page",
+      "status": "read",
+      "sources": [
+       "vinod",
+       "lfw"
+      ]
+     },
+     {
+      "text": "Lattice-based constructions support important standards of post-quantum cryptography, and some appear to resist attack by both classical and quantum computers.",
+      "who": "Wikipedia, Lattice-based cryptography",
+      "status": "read",
+      "sources": [
+       "wlat"
+      ]
+     },
+     {
+      "text": "What Anthropic found, and whether it weakens any lattice-based standard, has not been published.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "curran",
+       "cirg"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "curran",
+      "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+      "publisher": "Andrew Curran, on X",
+      "kind": "post",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "lfw",
+      "url": "https://zkpstandard.github.io/latticefrontier/",
+      "publisher": "Lattice Frontier, MIT CSAIL and ZKProof.org",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     },
+     {
+      "id": "commit",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "publisher": "zkpstandard/latticefrontier on GitHub",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     },
+     {
+      "id": "cirg",
+      "url": "https://cirg.org/",
+      "publisher": "Cryptography Incident Review Group",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-29"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "publisher": "The Decoder (Matthias Bastian)",
+      "kind": "report",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "aar",
+      "url": "https://scottaaronson.blog/?p=10387",
+      "publisher": "Scott Aaronson, Shtetl-Optimized",
+      "kind": "primary",
+      "published": "2026-11-27",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "vinod",
+      "url": "https://x.com/Vinod_MIT/status/2127039884200468856",
+      "publisher": "Vinod Vaikuntanathan, on X",
+      "kind": "post",
+      "published": "2026-11-29",
+      "read": "2026-11-29"
+     },
+     {
+      "id": "wlat",
+      "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-29"
+     }
+    ],
+    "to_find": [
+     "Anthropic's own account of the result",
+     "The review group's statement"
+    ],
+    "would_change": [
+     "A published paper from Anthropic, or the review group's statement saying what was found."
+    ],
+    "trend": {
+     "hn": null,
      "lobsters": null,
      "x": null
     },

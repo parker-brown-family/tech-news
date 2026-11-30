@@ -1,0 +1,116 @@
+{
+ "id": "megaspeed-entity-list",
+ "title": "The US lists Megaspeed's companies, and Malaysia tells its data centres to turn them away",
+ "date": "2026-11-29",
+ "summary": "On 25 November the US Commerce Department added seven companies in Malaysia, Singapore and Thailand, Megaspeed's among them, to its Entity List over the risk of diverting advanced chips. Malaysia told its data centres not to host or serve them. Analysts told CNBC the rules target Chinese labs' main workaround; Megaspeed denies wrongdoing.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "How the rules on renting AI chips abroad are tightening."
+  }
+ ],
+ "claims": [
+  {
+   "text": "The Commerce Department's Bureau of Industry and Security added seven entities in Malaysia, Singapore and Thailand to the Entity List, including Megaspeed International Pte. Ltd, because of the significant risk of their being involved in the diversion of advanced computing commodities; licences for them will be reviewed under a presumption of denial.",
+   "who": "US Bureau of Industry and Security, final rule",
+   "status": "read",
+   "sources": [
+    "fr"
+   ]
+  },
+  {
+   "text": "The Entity List names parties where there is reasonable cause to believe they pose a significant risk of acting against US national security or foreign policy interests, and exports to them need extra licences.",
+   "who": "US Bureau of Industry and Security, final rule",
+   "status": "read",
+   "sources": [
+    "fr"
+   ]
+  },
+  {
+   "text": "Malaysia's trade ministry said on 24 November that MIDA will notify all data centre operators in Malaysia not to host, lease space to or provide services to the seven listed entities.",
+   "who": "Malaysia's Ministry of Investment, Trade and Industry",
+   "status": "read",
+   "sources": [
+    "miti"
+   ]
+  },
+  {
+   "text": "Nick Patience of Futurum Group told CNBC these rules matter more than earlier rounds because they target the main workaround Chinese labs have relied on: renting Nvidia capacity in data centres outside China, particularly in Southeast Asia.",
+   "who": "Nick Patience, via CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Neil Shah of Counterpoint Research told CNBC that running models won't be a problem for Chinese firms, but training more advanced models would be.",
+   "who": "Neil Shah, via CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Megaspeed denies any wrongdoing; the Justice Department is investigating whether it broke US export rules, Engadget reports.",
+   "who": "Engadget",
+   "status": "read",
+   "sources": [
+    "engadget"
+   ]
+  },
+  {
+   "text": "Whether the listing stops Chinese firms renting advanced chips through other companies is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "cnbc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "fr",
+   "url": "https://public-inspection.federalregister.gov/2026-23999.pdf",
+   "publisher": "US Bureau of Industry and Security, Federal Register",
+   "kind": "primary",
+   "published": "2026-11-25",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "miti",
+   "url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf",
+   "publisher": "Malaysia's Ministry of Investment, Trade and Industry",
+   "kind": "primary",
+   "published": "2026-11-24",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+   "publisher": "CNBC (Arjun Kharpal)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-29"
+  },
+  {
+   "id": "engadget",
+   "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+   "publisher": "Engadget (Igor Bonifacic), reading Bloomberg",
+   "kind": "report",
+   "published": "2026-11-27",
+   "read": "2026-11-29"
+  }
+ ],
+ "to_find": [
+  "Megaspeed's own response to the listing"
+ ],
+ "would_change": [
+  "Evidence that Chinese labs have moved their rented capacity elsewhere."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

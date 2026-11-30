@@ -264,6 +264,61 @@
    "source": {"title": "Double-precision floating-point format (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Double-precision_floating-point_format"},
    "see": ["quantization"],
    "used_in": ["fp64-on-ai-chips"]
+  },
+  {
+   "id": "seeding",
+   "term": "Seeding (BitTorrent)",
+   "aka": ["seed", "seeder"],
+   "says": "In BitTorrent file sharing, leaving a copy available so that other people can download it from you. A computer usually uploads pieces to others while it is still downloading, and a seed is one that has the whole file and keeps sharing it.",
+   "use_when": "A story turns on whether someone who downloaded files by BitTorrent also passed them on to others.",
+   "not": "Not the same as downloading. Taking a copy and handing out copies can be treated differently in law.",
+   "source": {"title": "Glossary of BitTorrent terms (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Glossary_of_BitTorrent_terms"},
+   "see": [],
+   "used_in": ["nvidia-books-seeding"]
+  },
+  {
+   "id": "lattice-based-cryptography",
+   "term": "Lattice-based cryptography",
+   "aka": ["lattice cryptography", "lattices"],
+   "says": "Codes whose safety rests on how hard certain problems about grids of points in many dimensions are to solve. They underpin important post-quantum standards, chosen because they appear to resist attack by quantum computers as well as ordinary ones.",
+   "use_when": "A story is about attacks on, or confidence in, the newer codes meant to replace those a quantum computer could break.",
+   "not": "Not the codes most of the internet uses today, such as RSA and elliptic curves; a result against lattices is not by itself a break of those.",
+   "source": {"title": "Lattice-based cryptography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography"},
+   "see": ["public-key-cryptography"],
+   "used_in": ["anthropic-lattice-workshop"]
+  },
+  {
+   "id": "entity-list",
+   "term": "Entity List",
+   "aka": ["US Entity List", "blacklist"],
+   "says": "A list kept by the US Commerce Department of companies and people it judges a risk to US security or foreign policy. Sending them goods covered by US export rules needs a licence, often reviewed under a presumption of denial.",
+   "use_when": "A story is about US export controls on chips, and who may buy or rent them.",
+   "not": "Not a criminal charge. A listing restricts trade; it does not find anyone guilty.",
+   "source": {"title": "Additions to the Entity List, Bureau of Industry and Security, 25 November 2026", "url": "https://public-inspection.federalregister.gov/2026-23999.pdf"},
+   "see": [],
+   "used_in": ["megaspeed-entity-list"]
+  },
+  {
+   "id": "dwarf-planet",
+   "term": "Dwarf planet",
+   "aka": [],
+   "says": "A body that orbits the Sun and is heavy enough for its own gravity to pull it round, but has not cleared its path of other objects as the eight planets have. Pluto is the best known.",
+   "use_when": "A story reports a new object in the outer solar system and whether it counts as a dwarf planet.",
+   "not": "Not a moon, and not any small rock: being round is part of the test, and size alone does not settle it.",
+   "source": {"title": "Dwarf planet (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dwarf_planet"},
+   "see": [],
+   "used_in": ["dwarf-planet-candidate-claude"]
+  },
+  {
+   "id": "open-weights",
+   "term": "Open weights",
+   "aka": ["open-weight model", "open model"],
+   "says": "A model whose learned numbers, its weights, are published so anyone can download and run it. What you may change or share depends on its licence.",
+   "use_when": "A story is about a model people can download and run themselves, rather than use only through a company's service.",
+   "not": "Not the same as open source: the training data and code are often not released.",
+   "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
+   "see": ["quantization"],
+   "used_in": ["xing-4-1-ascend"]
   }
  ]
 }
