@@ -1,0 +1,119 @@
+{
+ "id": "bel-0-encrypted-llm",
+ "title": "Belfort releases Bel-0, a chatbot that answers prompts it cannot read, slowly",
+ "date": "2026-11-30",
+ "summary": "Belfort, a KU Leuven spin-off, released a research preview of Bel-0, which runs Llama 3.1 8B under fully homomorphic encryption so the provider never sees the prompt or answer. WIRED found it about 70 times slower and over 600 times costlier to run, and its demo uses one key kept on Belfort's server.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whether an AI service can answer without being able to read you."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Belfort, a company spun off from KU Leuven's Computer Security and Industrial Cryptography group, released Bel-0 on 30 November, a research preview of a large language model that runs entirely on encrypted data, so the provider never sees the prompt or the answer.",
+   "who": "Belfort; WIRED",
+   "status": "read",
+   "sources": [
+    "bel",
+    "wired"
+   ]
+  },
+  {
+   "text": "Fully homomorphic encryption lets a computer work on encrypted data without first decrypting it; the result stays encrypted until the key holder decrypts it.",
+   "who": "Wikipedia, Homomorphic encryption",
+   "status": "read",
+   "sources": [
+    "whe"
+   ]
+  },
+  {
+   "text": "Belfort writes that AI providers promise not to store or train on customer data, but the data is still readable on their servers; with Bel-0 it stays encrypted at all times, Belfort says.",
+   "who": "Belfort",
+   "status": "said",
+   "sources": [
+    "bel"
+   ]
+  },
+  {
+   "text": "Bel-0 runs Llama 3.1 8B, an open model, on eight NVIDIA B200 GPUs, and generates about two tokens a second, Belfort says.",
+   "who": "Belfort",
+   "status": "said",
+   "sources": [
+    "bel"
+   ]
+  },
+  {
+   "text": "WIRED reports that Bel-0 costs Belfort more than 600 times as much to run as a typical LLM, is about 70 times slower than the unencrypted equivalent at about two words a second, and gave incorrect answers in its tests.",
+   "who": "WIRED (Andy Greenberg)",
+   "status": "read",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "The demo uses only a single key stored on Belfort's server and shared for all users, which would allow the company to decrypt conversations, WIRED reports.",
+   "who": "WIRED (Andy Greenberg)",
+   "status": "read",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "The cryptographer Matthew Green of Johns Hopkins told WIRED it is a huge technical achievement and a pathway to something really cool, though not practical yet.",
+   "who": "Matthew Green, through WIRED",
+   "status": "said",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "Whether encrypted models can become cheap and fast enough for everyday use, as Belfort plans by 2029, is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "bel",
+    "wired"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "bel",
+   "url": "https://belfortlabs.com/blog/bel-0",
+   "publisher": "Belfort",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wired",
+   "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "publisher": "WIRED (Andy Greenberg)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "whe",
+   "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "Belfort's whitepaper",
+  "An independent test of the demo's speed"
+ ],
+ "would_change": [
+  "A version where each user holds their own key, or a large speed-up."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

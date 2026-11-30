@@ -1,0 +1,119 @@
+{
+ "id": "react2keys-ai-keys",
+ "title": "CloudSEK says an AI-assisted campaign stole 50,000 keys, AI keys among them, through a year-old web flaw",
+ "date": "2026-11-30",
+ "summary": "CloudSEK reports an attacker who used the React2Shell flaw to take more than 50,000 credentials from 19,000 hosts at about 400 organisations between 9 and 19 November, testing stolen AI keys and running Claude Code logins billed to victims. The flaw was disclosed in December 2025; how much AI did is CloudSEK's reading.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "AI keys as loot, and what the owners of servers should do."
+  }
+ ],
+ "claims": [
+  {
+   "text": "CloudSEK says an attacker stole more than 50,000 credentials from over 19,000 hosts at about 400 organisations between 9 and 19 November, through the React2Shell flaw in web servers built with Next.js.",
+   "who": "CloudSEK; BleepingComputer",
+   "status": "said",
+   "sources": [
+    "csek",
+    "bc"
+   ]
+  },
+  {
+   "text": "CloudSEK says the operation was fully automated, with assistance from AI, from finding targets to sorting the stolen credentials.",
+   "who": "CloudSEK",
+   "status": "said",
+   "sources": [
+    "csek"
+   ]
+  },
+  {
+   "text": "An API key is a secret code that lets a program prove who it is when it uses an online service.",
+   "who": "Wikipedia, API key",
+   "status": "read",
+   "sources": [
+    "wapi"
+   ]
+  },
+  {
+   "text": "CloudSEK says the attacker took keys for AI providers including Anthropic, OpenAI and Google Gemini, tested them, and used victims' stolen Claude Code login tokens to run AI requests billed to the victims.",
+   "who": "CloudSEK",
+   "status": "said",
+   "sources": [
+    "csek",
+    "bc"
+   ]
+  },
+  {
+   "text": "React2Shell was disclosed in December 2025, and attackers began exploiting it within hours, BleepingComputer reports.",
+   "who": "BleepingComputer (Bill Toulas)",
+   "status": "read",
+   "sources": [
+    "bc"
+   ]
+  },
+  {
+   "text": "CloudSEK's evidence that an AI agent framework ran the tools is a code path that hints at one.",
+   "who": "CloudSEK",
+   "status": "read",
+   "sources": [
+    "csek"
+   ]
+  },
+  {
+   "text": "CloudSEK advises patching, then replacing every key and password on an affected server, because stolen credentials keep working after the flaw is patched.",
+   "who": "CloudSEK",
+   "status": "read",
+   "sources": [
+    "csek"
+   ]
+  },
+  {
+   "text": "How much of the campaign an AI system ran, rather than ordinary scripts, has not been shown outside CloudSEK's report.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "csek"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "csek",
+   "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+   "publisher": "CloudSEK Global Threat Intelligence",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "bc",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "publisher": "BleepingComputer (Bill Toulas)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wapi",
+   "url": "https://en.wikipedia.org/wiki/API_key",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "A second firm's analysis of the same campaign",
+  "A response from Anthropic, OpenAI or Google on the stolen keys"
+ ],
+ "would_change": [
+  "Another researcher showing the tooling was ordinary scripts, or an AI provider confirming the abuse."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

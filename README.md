@@ -40,6 +40,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 29 November 2026:** [Authors say Nvidia shared pirated books over BitTorrent and with Adobe](stories/nvidia-books-seeding.json) · [A closed MIT workshop listed a panel on the Anthropic results, then renamed it](stories/anthropic-lattice-workshop.json) · [The US lists Megaspeed’s companies, and Malaysia turns them away](stories/megaspeed-entity-list.json) · [Three engineers and Claude find a possible dwarf planet](stories/dwarf-planet-candidate-claude.json) · [China Telecom’s open model trained only on Huawei chips](stories/xing-4-1-ascend.json)
 
+**Morning, 30 November 2026:** [OpenAI asks an Indian court to keep training done abroad out of Indian copyright law](stories/openai-india-overseas-training.json) · [A chatbot that answers prompts it cannot read](stories/bel-0-encrypted-llm.json) · [Amazon takes on Microsoft Office](stories/aws-quick-office.json) · [An attacker collects AI keys among 50,000 stolen secrets](stories/react2keys-ai-keys.json) · [Reinforcement learning for a 7B model on one graphics card](stories/pocketrl-one-gpu.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

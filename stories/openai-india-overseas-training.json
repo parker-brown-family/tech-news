@@ -1,0 +1,129 @@
+{
+ "id": "openai-india-overseas-training",
+ "title": "OpenAI asks an Indian court to rule that India's copyright law cannot reach AI training done abroad",
+ "date": "2026-11-30",
+ "summary": "In a 21 November filing at the Delhi High Court, Reuters reports, OpenAI challenges the part of a July ruling that held Indian copyright law applied to its training on ANI's stories because they were accessed from India. ANI says the training starts in India. The court has not ruled.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whose law decides what an AI company may train on."
+  }
+ ],
+ "claims": [
+  {
+   "text": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot cover AI training done on servers abroad, in a filing dated 21 November, Reuters reports.",
+   "who": "Reuters (Aditya Kalra and Munsif Vengattil)",
+   "status": "read",
+   "sources": [
+    "reuters",
+    "tnw"
+   ]
+  },
+  {
+   "text": "The filing challenges part of a July ruling in a lawsuit brought by the Indian news agency ANI, which sued OpenAI in November 2024.",
+   "who": "Reuters; The Next Web",
+   "status": "read",
+   "sources": [
+    "reuters",
+    "tnw"
+   ]
+  },
+  {
+   "text": "In July the judge held that OpenAI's use of ANI's content to train ChatGPT was protected by a fair-dealing exemption for research, but that Indian copyright law applied because the content was accessed from India; OpenAI wants that second finding overturned.",
+   "who": "Reuters; The Next Web",
+   "status": "read",
+   "sources": [
+    "reuters",
+    "tnw"
+   ]
+  },
+  {
+   "text": "Fair dealing is a set of exceptions in copyright law, found in many Commonwealth countries, that allows some copying without permission for listed purposes such as research.",
+   "who": "Wikipedia, Fair dealing",
+   "status": "read",
+   "sources": [
+    "wfd"
+   ]
+  },
+  {
+   "text": "OpenAI said in the filing that the training claim admittedly concerns acts occurring entirely outside the territory of India, Reuters reports.",
+   "who": "OpenAI, through Reuters",
+   "status": "said",
+   "sources": [
+    "reuters"
+   ]
+  },
+  {
+   "text": "ANI told Reuters that OpenAI's training starts with taking content from ANI's website in India, so Indian law applies.",
+   "who": "ANI, through Reuters",
+   "status": "said",
+   "sources": [
+    "reuters"
+   ]
+  },
+  {
+   "text": "A win for OpenAI would leave Indian publishers with little room to challenge offshore training in their own courts; India is one of ChatGPT's biggest markets by user numbers.",
+   "who": "Reuters; The Next Web",
+   "status": "read",
+   "sources": [
+    "reuters",
+    "tnw"
+   ]
+  },
+  {
+   "text": "Reuters holds a 26% interest in ANI and says it is not involved in ANI's business practices or operations.",
+   "who": "Reuters",
+   "status": "read",
+   "sources": [
+    "reuters"
+   ]
+  },
+  {
+   "text": "Whether the Delhi High Court will accept that Indian copyright law does not reach training done abroad has not been decided.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "reuters"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "reuters",
+   "url": "https://whbl.com/2026/11/30/openai-asks-indian-court-to-rule-copyright-law-cannot-cover-overseas-ai-training/",
+   "publisher": "Reuters (Aditya Kalra and Munsif Vengattil), as carried by WHBL",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "tnw",
+   "url": "https://thenextweb.com/news/openai-india-copyright-overseas-ai-training",
+   "publisher": "The Next Web",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wfd",
+   "url": "https://en.wikipedia.org/wiki/Fair_dealing",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "OpenAI's filing itself, which we have not read",
+  "The July ruling's text on jurisdiction"
+ ],
+ "would_change": [
+  "The court's ruling on the challenge."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

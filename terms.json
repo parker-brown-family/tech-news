@@ -319,6 +319,50 @@
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
    "used_in": ["xing-4-1-ascend"]
+  },
+  {
+   "id": "fair-dealing",
+   "term": "Fair dealing",
+   "aka": ["fair dealing exception"],
+   "says": "A set of exceptions in copyright law, used in Britain, India and other Commonwealth countries, that lets some copying go without permission when it is for a listed purpose, such as research, criticism or news.",
+   "use_when": "A story turns on whether copying, such as using articles to train an AI model, is allowed under a Commonwealth country's copyright law.",
+   "not": "Not the same as American fair use: fair dealing covers only its listed purposes, while fair use weighs any use case by case.",
+   "source": {"title": "Fair dealing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fair_dealing"},
+   "see": [],
+   "used_in": ["openai-india-overseas-training"]
+  },
+  {
+   "id": "fully-homomorphic-encryption",
+   "term": "Fully homomorphic encryption",
+   "aka": ["FHE", "homomorphic encryption"],
+   "says": "A kind of encryption that lets a computer work on data while it stays scrambled. The answer comes out scrambled too, and only the person with the key can read it.",
+   "use_when": "A story is about a service that computes on data, such as a chatbot answering a prompt, without being able to read that data.",
+   "not": "Not ordinary end-to-end encryption, where the server only passes the data along; and not a secure enclave, where the data is unscrambled inside a protected part of a chip.",
+   "source": {"title": "Homomorphic encryption (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption"},
+   "see": ["public-key-cryptography"],
+   "used_in": ["bel-0-encrypted-llm"]
+  },
+  {
+   "id": "api-key",
+   "term": "API key",
+   "aka": ["API token", "access key"],
+   "says": "A secret code that a program sends to an online service to prove who it is, so the service knows whom to let in and whom to bill.",
+   "use_when": "A story is about keys being stolen, leaked or misused, and what that lets someone else do in the owner's name.",
+   "not": "Not an encryption key: it opens an account, it does not scramble data. Anyone who copies it can use it until it is replaced.",
+   "source": {"title": "API key (Wikipedia)", "url": "https://en.wikipedia.org/wiki/API_key"},
+   "see": ["least-privilege"],
+   "used_in": ["react2keys-ai-keys"]
+  },
+  {
+   "id": "reinforcement-learning",
+   "term": "Reinforcement learning",
+   "aka": ["RL", "RLVR"],
+   "says": "A way of training a model by letting it try, and rewarding what works. With a language model, it answers a question, the answer is checked, and right answers are rewarded.",
+   "use_when": "A story is about training that improves a model through rewards for its own attempts, rather than by showing it more text.",
+   "not": "Not training from scratch: it usually improves a model that already exists.",
+   "source": {"title": "Reinforcement learning (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reinforcement_learning"},
+   "see": [],
+   "used_in": ["pocketrl-one-gpu"]
   }
  ]
 }

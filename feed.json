@@ -45,6 +45,634 @@
  },
  "items": [
   {
+   "id": "react2keys-ai-keys",
+   "title": "CloudSEK says an AI-assisted campaign stole 50,000 keys, AI keys among them, through a year-old web flaw",
+   "content_text": "CloudSEK reports an attacker who used the React2Shell flaw to take more than 50,000 credentials from 19,000 hosts at about 400 organisations between 9 and 19 November, testing stolen AI keys and running Claude Code logins billed to victims. The flaw was disclosed in December 2025; how much AI did is CloudSEK's reading.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "react2keys-ai-keys",
+    "title": "CloudSEK says an AI-assisted campaign stole 50,000 keys, AI keys among them, through a year-old web flaw",
+    "date": "2026-11-30",
+    "summary": "CloudSEK reports an attacker who used the React2Shell flaw to take more than 50,000 credentials from 19,000 hosts at about 400 organisations between 9 and 19 November, testing stolen AI keys and running Claude Code logins billed to victims. The flaw was disclosed in December 2025; how much AI did is CloudSEK's reading.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "AI keys as loot, and what the owners of servers should do."
+     }
+    ],
+    "claims": [
+     {
+      "text": "CloudSEK says an attacker stole more than 50,000 credentials from over 19,000 hosts at about 400 organisations between 9 and 19 November, through the React2Shell flaw in web servers built with Next.js.",
+      "who": "CloudSEK; BleepingComputer",
+      "status": "said",
+      "sources": [
+       "csek",
+       "bc"
+      ]
+     },
+     {
+      "text": "CloudSEK says the operation was fully automated, with assistance from AI, from finding targets to sorting the stolen credentials.",
+      "who": "CloudSEK",
+      "status": "said",
+      "sources": [
+       "csek"
+      ]
+     },
+     {
+      "text": "An API key is a secret code that lets a program prove who it is when it uses an online service.",
+      "who": "Wikipedia, API key",
+      "status": "read",
+      "sources": [
+       "wapi"
+      ]
+     },
+     {
+      "text": "CloudSEK says the attacker took keys for AI providers including Anthropic, OpenAI and Google Gemini, tested them, and used victims' stolen Claude Code login tokens to run AI requests billed to the victims.",
+      "who": "CloudSEK",
+      "status": "said",
+      "sources": [
+       "csek",
+       "bc"
+      ]
+     },
+     {
+      "text": "React2Shell was disclosed in December 2025, and attackers began exploiting it within hours, BleepingComputer reports.",
+      "who": "BleepingComputer (Bill Toulas)",
+      "status": "read",
+      "sources": [
+       "bc"
+      ]
+     },
+     {
+      "text": "CloudSEK's evidence that an AI agent framework ran the tools is a code path that hints at one.",
+      "who": "CloudSEK",
+      "status": "read",
+      "sources": [
+       "csek"
+      ]
+     },
+     {
+      "text": "CloudSEK advises patching, then replacing every key and password on an affected server, because stolen credentials keep working after the flaw is patched.",
+      "who": "CloudSEK",
+      "status": "read",
+      "sources": [
+       "csek"
+      ]
+     },
+     {
+      "text": "How much of the campaign an AI system ran, rather than ordinary scripts, has not been shown outside CloudSEK's report.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "csek"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "csek",
+      "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+      "publisher": "CloudSEK Global Threat Intelligence",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "bc",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "publisher": "BleepingComputer (Bill Toulas)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "wapi",
+      "url": "https://en.wikipedia.org/wiki/API_key",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "A second firm's analysis of the same campaign",
+     "A response from Anthropic, OpenAI or Google on the stolen keys"
+    ],
+    "would_change": [
+     "Another researcher showing the tooling was ordinary scripts, or an AI provider confirming the abuse."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "pocketrl-one-gpu",
+   "title": "PocketRL trains a 7B model with reinforcement learning on one RTX 5090, its authors say",
+   "content_text": "Stephen Chung and Wenyu Du released PocketRL, open code that cuts the memory of reinforcement learning on a 7B model by 84%, so it fits one RTX 5090 for an estimated $4.71. They say an AI agent found the method first. Their evidence is six maths tests on one model family.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "pocketrl-one-gpu",
+    "title": "PocketRL trains a 7B model with reinforcement learning on one RTX 5090, its authors say",
+    "date": "2026-11-30",
+    "summary": "Stephen Chung and Wenyu Du released PocketRL, open code that cuts the memory of reinforcement learning on a 7B model by 84%, so it fits one RTX 5090 for an estimated $4.71. They say an AI agent found the method first. Their evidence is six maths tests on one model family.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "AI training a person can run at home."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Stephen Chung and Wenyu Du released PocketRL, an open-source code base that trains a 7B model with reinforcement learning on a single RTX 5090 graphics card, and a 27B model on four, starting from an existing model.",
+      "who": "The PocketRL paper and project page",
+      "status": "read",
+      "sources": [
+       "arxiv",
+       "page"
+      ]
+     },
+     {
+      "text": "Reinforcement learning trains a model by letting it act and rewarding the actions that work, so that it learns to maximise the reward.",
+      "who": "Wikipedia, Reinforcement learning",
+      "status": "read",
+      "sources": [
+       "wrl"
+      ]
+     },
+     {
+      "text": "The authors say PocketRL cuts the memory needed to train a 7B model by 84%, and trained theirs in under eight hours for an estimated $4.71 in rented time, against $54 to $1,077 for comparable released models.",
+      "who": "The PocketRL authors",
+      "status": "said",
+      "sources": [
+       "arxiv",
+       "page"
+      ]
+     },
+     {
+      "text": "The authors say an AI agent on their research platform found the method first, and they verified, extended and released it.",
+      "who": "The PocketRL authors",
+      "status": "said",
+      "sources": [
+       "page"
+      ]
+     },
+     {
+      "text": "The authors write that their evidence is limited to six mathematics test sets on one model family, and that the savings depend on rental prices.",
+      "who": "The PocketRL paper",
+      "status": "read",
+      "sources": [
+       "html"
+      ]
+     },
+     {
+      "text": "Whether others can repeat the results on other kinds of tasks has not been shown.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "html"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37942",
+      "publisher": "Stephen Chung and Wenyu Du, arXiv",
+      "kind": "primary",
+      "published": "2026-11-27",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "page",
+      "url": "https://dualverse-ai.github.io/pocketrl/",
+      "publisher": "PocketRL project page (DualverseAI)",
+      "kind": "primary",
+      "published": "2026-11-27",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "html",
+      "url": "https://arxiv.org/html/2611.37942",
+      "publisher": "The PocketRL paper, full text",
+      "kind": "primary",
+      "published": "2026-11-27",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "wrl",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "An independent reproduction",
+     "Results outside mathematics"
+    ],
+    "would_change": [
+     "Someone else reproducing the cost and score on their own card."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "openai-india-overseas-training",
+   "title": "OpenAI asks an Indian court to rule that India's copyright law cannot reach AI training done abroad",
+   "content_text": "In a 21 November filing at the Delhi High Court, Reuters reports, OpenAI challenges the part of a July ruling that held Indian copyright law applied to its training on ANI's stories because they were accessed from India. ANI says the training starts in India. The court has not ruled.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "openai-india-overseas-training",
+    "title": "OpenAI asks an Indian court to rule that India's copyright law cannot reach AI training done abroad",
+    "date": "2026-11-30",
+    "summary": "In a 21 November filing at the Delhi High Court, Reuters reports, OpenAI challenges the part of a July ruling that held Indian copyright law applied to its training on ANI's stories because they were accessed from India. ANI says the training starts in India. The court has not ruled.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whose law decides what an AI company may train on."
+     }
+    ],
+    "claims": [
+     {
+      "text": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot cover AI training done on servers abroad, in a filing dated 21 November, Reuters reports.",
+      "who": "Reuters (Aditya Kalra and Munsif Vengattil)",
+      "status": "read",
+      "sources": [
+       "reuters",
+       "tnw"
+      ]
+     },
+     {
+      "text": "The filing challenges part of a July ruling in a lawsuit brought by the Indian news agency ANI, which sued OpenAI in November 2024.",
+      "who": "Reuters; The Next Web",
+      "status": "read",
+      "sources": [
+       "reuters",
+       "tnw"
+      ]
+     },
+     {
+      "text": "In July the judge held that OpenAI's use of ANI's content to train ChatGPT was protected by a fair-dealing exemption for research, but that Indian copyright law applied because the content was accessed from India; OpenAI wants that second finding overturned.",
+      "who": "Reuters; The Next Web",
+      "status": "read",
+      "sources": [
+       "reuters",
+       "tnw"
+      ]
+     },
+     {
+      "text": "Fair dealing is a set of exceptions in copyright law, found in many Commonwealth countries, that allows some copying without permission for listed purposes such as research.",
+      "who": "Wikipedia, Fair dealing",
+      "status": "read",
+      "sources": [
+       "wfd"
+      ]
+     },
+     {
+      "text": "OpenAI said in the filing that the training claim admittedly concerns acts occurring entirely outside the territory of India, Reuters reports.",
+      "who": "OpenAI, through Reuters",
+      "status": "said",
+      "sources": [
+       "reuters"
+      ]
+     },
+     {
+      "text": "ANI told Reuters that OpenAI's training starts with taking content from ANI's website in India, so Indian law applies.",
+      "who": "ANI, through Reuters",
+      "status": "said",
+      "sources": [
+       "reuters"
+      ]
+     },
+     {
+      "text": "A win for OpenAI would leave Indian publishers with little room to challenge offshore training in their own courts; India is one of ChatGPT's biggest markets by user numbers.",
+      "who": "Reuters; The Next Web",
+      "status": "read",
+      "sources": [
+       "reuters",
+       "tnw"
+      ]
+     },
+     {
+      "text": "Reuters holds a 26% interest in ANI and says it is not involved in ANI's business practices or operations.",
+      "who": "Reuters",
+      "status": "read",
+      "sources": [
+       "reuters"
+      ]
+     },
+     {
+      "text": "Whether the Delhi High Court will accept that Indian copyright law does not reach training done abroad has not been decided.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "reuters"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "reuters",
+      "url": "https://whbl.com/2026/11/30/openai-asks-indian-court-to-rule-copyright-law-cannot-cover-overseas-ai-training/",
+      "publisher": "Reuters (Aditya Kalra and Munsif Vengattil), as carried by WHBL",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "tnw",
+      "url": "https://thenextweb.com/news/openai-india-copyright-overseas-ai-training",
+      "publisher": "The Next Web",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "wfd",
+      "url": "https://en.wikipedia.org/wiki/Fair_dealing",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "OpenAI's filing itself, which we have not read",
+     "The July ruling's text on jurisdiction"
+    ],
+    "would_change": [
+     "The court's ruling on the challenge."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "bel-0-encrypted-llm",
+   "title": "Belfort releases Bel-0, a chatbot that answers prompts it cannot read, slowly",
+   "content_text": "Belfort, a KU Leuven spin-off, released a research preview of Bel-0, which runs Llama 3.1 8B under fully homomorphic encryption so the provider never sees the prompt or answer. WIRED found it about 70 times slower and over 600 times costlier to run, and its demo uses one key kept on Belfort's server.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "bel-0-encrypted-llm",
+    "title": "Belfort releases Bel-0, a chatbot that answers prompts it cannot read, slowly",
+    "date": "2026-11-30",
+    "summary": "Belfort, a KU Leuven spin-off, released a research preview of Bel-0, which runs Llama 3.1 8B under fully homomorphic encryption so the provider never sees the prompt or answer. WIRED found it about 70 times slower and over 600 times costlier to run, and its demo uses one key kept on Belfort's server.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whether an AI service can answer without being able to read you."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Belfort, a company spun off from KU Leuven's Computer Security and Industrial Cryptography group, released Bel-0 on 30 November, a research preview of a large language model that runs entirely on encrypted data, so the provider never sees the prompt or the answer.",
+      "who": "Belfort; WIRED",
+      "status": "read",
+      "sources": [
+       "bel",
+       "wired"
+      ]
+     },
+     {
+      "text": "Fully homomorphic encryption lets a computer work on encrypted data without first decrypting it; the result stays encrypted until the key holder decrypts it.",
+      "who": "Wikipedia, Homomorphic encryption",
+      "status": "read",
+      "sources": [
+       "whe"
+      ]
+     },
+     {
+      "text": "Belfort writes that AI providers promise not to store or train on customer data, but the data is still readable on their servers; with Bel-0 it stays encrypted at all times, Belfort says.",
+      "who": "Belfort",
+      "status": "said",
+      "sources": [
+       "bel"
+      ]
+     },
+     {
+      "text": "Bel-0 runs Llama 3.1 8B, an open model, on eight NVIDIA B200 GPUs, and generates about two tokens a second, Belfort says.",
+      "who": "Belfort",
+      "status": "said",
+      "sources": [
+       "bel"
+      ]
+     },
+     {
+      "text": "WIRED reports that Bel-0 costs Belfort more than 600 times as much to run as a typical LLM, is about 70 times slower than the unencrypted equivalent at about two words a second, and gave incorrect answers in its tests.",
+      "who": "WIRED (Andy Greenberg)",
+      "status": "read",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "The demo uses only a single key stored on Belfort's server and shared for all users, which would allow the company to decrypt conversations, WIRED reports.",
+      "who": "WIRED (Andy Greenberg)",
+      "status": "read",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "The cryptographer Matthew Green of Johns Hopkins told WIRED it is a huge technical achievement and a pathway to something really cool, though not practical yet.",
+      "who": "Matthew Green, through WIRED",
+      "status": "said",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "Whether encrypted models can become cheap and fast enough for everyday use, as Belfort plans by 2029, is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "bel",
+       "wired"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "bel",
+      "url": "https://belfortlabs.com/blog/bel-0",
+      "publisher": "Belfort",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "wired",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "publisher": "WIRED (Andy Greenberg)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "whe",
+      "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "Belfort's whitepaper",
+     "An independent test of the demo's speed"
+    ],
+    "would_change": [
+     "A version where each user holds their own key, or a large speed-up."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "aws-quick-office",
+   "title": "Amazon launches Quick Docs, Sheets and Slides to take on Microsoft Office",
+   "content_text": "AWS announced a word processor, spreadsheet and slides apps built for people working with AI agents, which open and export Microsoft's formats. Previews start in December. CNBC notes no rival has displaced Office, and Amazon still uses Outlook.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "aws-quick-office",
+    "title": "Amazon launches Quick Docs, Sheets and Slides to take on Microsoft Office",
+    "date": "2026-11-30",
+    "summary": "AWS announced a word processor, spreadsheet and slides apps built for people working with AI agents, which open and export Microsoft's formats. Previews start in December. CNBC notes no rival has displaced Office, and Amazon still uses Outlook.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Who owns the office software that AI agents will work in."
+     }
+    ],
+    "claims": [
+     {
+      "text": "AWS announced Quick Docs, Quick Sheets and Quick Slides, documents, spreadsheets and presentations built for people and AI agents to work together, as alternatives to Microsoft's Word, Excel and PowerPoint.",
+      "who": "Amazon; CNBC",
+      "status": "read",
+      "sources": [
+       "aws",
+       "cnbc"
+      ]
+     },
+     {
+      "text": "People will be able to import Word, Excel and PowerPoint files into the Amazon apps and export them in Microsoft file formats, AWS's Swami Sivasubramanian told CNBC.",
+      "who": "Swami Sivasubramanian, through CNBC",
+      "status": "said",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Amazon says the technology behind Quick Docs is already used by more than 150,000 Amazon employees each month.",
+      "who": "Amazon",
+      "status": "said",
+      "sources": [
+       "aws"
+      ]
+     },
+     {
+      "text": "Companies can give the apps to workers without paying extra, but each employee needs an AWS Quick subscription.",
+      "who": "CNBC",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Google and other companies have built rival office suites, and none has displaced Microsoft's Office apps, CNBC notes; Amazon itself still uses Microsoft's Outlook.",
+      "who": "CNBC (Jordan Novet)",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Quick Docs opens in preview in December, and Quick Sheets and Quick Slides in January 2027.",
+      "who": "Amazon",
+      "status": "read",
+      "sources": [
+       "aws"
+      ]
+     },
+     {
+      "text": "Whether companies will move from Microsoft's Office to Amazon's apps is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "cnbc"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "aws",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "publisher": "Amazon",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "cnbc",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "publisher": "CNBC (Jordan Novet)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "Pricing of an AWS Quick subscription",
+     "Microsoft's response"
+    ],
+    "would_change": [
+     "A large company announcing a move off Office to Quick."
+    ],
+    "trend": {
+     "hn": {
+      "points": 38,
+      "read": "2026-11-30"
+     },
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "xing-4-1-ascend",
    "title": "China Telecom releases an open model trained only on Huawei chips",
    "content_text": "China Telecom's Xing4.1-Preview is a 285-billion-parameter open-weight model trained on 8,192 Huawei Ascend chips with Huawei's MindSpore. The Register calls it the most capable open model built entirely with Chinese technology. Its own page says the weights need about eight 80 GB graphics cards and llama.cpp does not yet run it.",

@@ -1,0 +1,111 @@
+{
+ "id": "pocketrl-one-gpu",
+ "title": "PocketRL trains a 7B model with reinforcement learning on one RTX 5090, its authors say",
+ "date": "2026-11-30",
+ "summary": "Stephen Chung and Wenyu Du released PocketRL, open code that cuts the memory of reinforcement learning on a 7B model by 84%, so it fits one RTX 5090 for an estimated $4.71. They say an AI agent found the method first. Their evidence is six maths tests on one model family.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "AI training a person can run at home."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Stephen Chung and Wenyu Du released PocketRL, an open-source code base that trains a 7B model with reinforcement learning on a single RTX 5090 graphics card, and a 27B model on four, starting from an existing model.",
+   "who": "The PocketRL paper and project page",
+   "status": "read",
+   "sources": [
+    "arxiv",
+    "page"
+   ]
+  },
+  {
+   "text": "Reinforcement learning trains a model by letting it act and rewarding the actions that work, so that it learns to maximise the reward.",
+   "who": "Wikipedia, Reinforcement learning",
+   "status": "read",
+   "sources": [
+    "wrl"
+   ]
+  },
+  {
+   "text": "The authors say PocketRL cuts the memory needed to train a 7B model by 84%, and trained theirs in under eight hours for an estimated $4.71 in rented time, against $54 to $1,077 for comparable released models.",
+   "who": "The PocketRL authors",
+   "status": "said",
+   "sources": [
+    "arxiv",
+    "page"
+   ]
+  },
+  {
+   "text": "The authors say an AI agent on their research platform found the method first, and they verified, extended and released it.",
+   "who": "The PocketRL authors",
+   "status": "said",
+   "sources": [
+    "page"
+   ]
+  },
+  {
+   "text": "The authors write that their evidence is limited to six mathematics test sets on one model family, and that the savings depend on rental prices.",
+   "who": "The PocketRL paper",
+   "status": "read",
+   "sources": [
+    "html"
+   ]
+  },
+  {
+   "text": "Whether others can repeat the results on other kinds of tasks has not been shown.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "html"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37942",
+   "publisher": "Stephen Chung and Wenyu Du, arXiv",
+   "kind": "primary",
+   "published": "2026-11-27",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "page",
+   "url": "https://dualverse-ai.github.io/pocketrl/",
+   "publisher": "PocketRL project page (DualverseAI)",
+   "kind": "primary",
+   "published": "2026-11-27",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "html",
+   "url": "https://arxiv.org/html/2611.37942",
+   "publisher": "The PocketRL paper, full text",
+   "kind": "primary",
+   "published": "2026-11-27",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wrl",
+   "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "An independent reproduction",
+  "Results outside mathematics"
+ ],
+ "would_change": [
+  "Someone else reproducing the cost and score on their own card."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,105 @@
+{
+ "id": "aws-quick-office",
+ "title": "Amazon launches Quick Docs, Sheets and Slides to take on Microsoft Office",
+ "date": "2026-11-30",
+ "summary": "AWS announced a word processor, spreadsheet and slides apps built for people working with AI agents, which open and export Microsoft's formats. Previews start in December. CNBC notes no rival has displaced Office, and Amazon still uses Outlook.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Who owns the office software that AI agents will work in."
+  }
+ ],
+ "claims": [
+  {
+   "text": "AWS announced Quick Docs, Quick Sheets and Quick Slides, documents, spreadsheets and presentations built for people and AI agents to work together, as alternatives to Microsoft's Word, Excel and PowerPoint.",
+   "who": "Amazon; CNBC",
+   "status": "read",
+   "sources": [
+    "aws",
+    "cnbc"
+   ]
+  },
+  {
+   "text": "People will be able to import Word, Excel and PowerPoint files into the Amazon apps and export them in Microsoft file formats, AWS's Swami Sivasubramanian told CNBC.",
+   "who": "Swami Sivasubramanian, through CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Amazon says the technology behind Quick Docs is already used by more than 150,000 Amazon employees each month.",
+   "who": "Amazon",
+   "status": "said",
+   "sources": [
+    "aws"
+   ]
+  },
+  {
+   "text": "Companies can give the apps to workers without paying extra, but each employee needs an AWS Quick subscription.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Google and other companies have built rival office suites, and none has displaced Microsoft's Office apps, CNBC notes; Amazon itself still uses Microsoft's Outlook.",
+   "who": "CNBC (Jordan Novet)",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Quick Docs opens in preview in December, and Quick Sheets and Quick Slides in January 2027.",
+   "who": "Amazon",
+   "status": "read",
+   "sources": [
+    "aws"
+   ]
+  },
+  {
+   "text": "Whether companies will move from Microsoft's Office to Amazon's apps is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "cnbc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aws",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "publisher": "Amazon",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "publisher": "CNBC (Jordan Novet)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "Pricing of an AWS Quick subscription",
+  "Microsoft's response"
+ ],
+ "would_change": [
+  "A large company announcing a move off Office to Quick."
+ ],
+ "trend": {
+  "hn": {
+   "points": 38,
+   "read": "2026-11-30"
+  },
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
