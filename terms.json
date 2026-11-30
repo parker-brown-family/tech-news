@@ -252,7 +252,7 @@
    "not": "Not general productivity: it is about the research that makes better AI, not every task AI helps with.",
    "source": {"title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (METR)", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"},
    "see": [],
-   "used_in": ["metr-redactions-parliament"]
+   "used_in": ["metr-redactions-parliament", "anthropic-pace-frontier-two"]
   },
   {
    "id": "double-precision",
@@ -285,7 +285,7 @@
    "not": "Not the codes most of the internet uses today, such as RSA and elliptic curves; a result against lattices is not by itself a break of those.",
    "source": {"title": "Lattice-based cryptography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography"},
    "see": ["public-key-cryptography"],
-   "used_in": ["anthropic-lattice-workshop"]
+   "used_in": ["anthropic-lattice-workshop", "anthropic-lattice-title"]
   },
   {
    "id": "entity-list",

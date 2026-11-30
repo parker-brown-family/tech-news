@@ -42,6 +42,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 30 November 2026:** [OpenAI asks an Indian court to keep training done abroad out of Indian copyright law](stories/openai-india-overseas-training.json) · [A chatbot that answers prompts it cannot read](stories/bel-0-encrypted-llm.json) · [Amazon takes on Microsoft Office](stories/aws-quick-office.json) · [An attacker collects AI keys among 50,000 stolen secrets](stories/react2keys-ai-keys.json) · [Reinforcement learning for a 7B model on one graphics card](stories/pocketrl-one-gpu.json)
 
+**Afternoon, 30 November 2026:** [Amodei asks for laws to pace the frontier, and delays Anthropic’s next training run](stories/anthropic-pace-frontier-two.json) · [The lattice paper’s title surfaces: a quantum attack on the newer codes](stories/anthropic-lattice-title.json) · [The UK prime minister says the benefits hack was enabled by AI](stories/dwp-hack-ai-burnham.json) · [DoorDash runs its models’ web searches itself, for 98% less](stories/doordash-search-grounding.json). No local AI story: the one new open model in the window, Yandex’s AliceAI, has had its weights out since September, and Ternix’s laptop model is not released.
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

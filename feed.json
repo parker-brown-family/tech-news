@@ -431,6 +431,211 @@
    }
   },
   {
+   "id": "dwp-hack-ai-burnham",
+   "title": "Prime Minister Andy Burnham tells MPs the hack on the UK benefits system was enabled by AI",
+   "content_text": "Andy Burnham told the Commons liaison committee that last week's attack on the Department for Work and Pensions, which has kept claimants out of online services for days, was AI-enabled, citing the speed and nature of the activity. He said there was no evidence personal data was taken, ordered a review of all departments' defences, and called for guardrails on AI. Who was behind it has not been said; MP Chi Onwurah says government IT is shockingly vulnerable.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "dwp-hack-ai-burnham",
+    "title": "Prime Minister Andy Burnham tells MPs the hack on the UK benefits system was enabled by AI",
+    "date": "2026-11-30",
+    "summary": "Andy Burnham told the Commons liaison committee that last week's attack on the Department for Work and Pensions, which has kept claimants out of online services for days, was AI-enabled, citing the speed and nature of the activity. He said there was no evidence personal data was taken, ordered a review of all departments' defences, and called for guardrails on AI. Who was behind it has not been said; MP Chi Onwurah says government IT is shockingly vulnerable.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A government blames AI for a hack on its benefits system."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Prime Minister Andy Burnham told the House of Commons liaison committee that the attack on the Department for Work and Pensions was enabled by AI, citing the speed and nature of the activity observed.",
+      "who": "Andy Burnham, via the Guardian and the BBC",
+      "status": "said",
+      "sources": [
+       "dwp",
+       "bbc"
+      ]
+     },
+     {
+      "text": "Claimants of universal credit, pensions and personal independence payments were locked out of online services for a fourth day, the Guardian reports; regular payments continue, the department says.",
+      "who": "The Guardian",
+      "status": "said",
+      "sources": [
+       "dwp"
+      ]
+     },
+     {
+      "text": "Burnham said there was no evidence at this point that personal data had been taken, and he has ordered a rapid review of all departments' cyber defences.",
+      "who": "Andy Burnham, via the Guardian",
+      "status": "said",
+      "sources": [
+       "dwp"
+      ]
+     },
+     {
+      "text": "Burnham told the committee more AI-assisted cyber attacks were reported to the National Cyber Security Centre this month than in the last six combined.",
+      "who": "Andy Burnham, via the BBC",
+      "status": "said",
+      "sources": [
+       "bbc"
+      ]
+     },
+     {
+      "text": "Investigators have not said who was behind the attack.",
+      "who": "The Guardian; the BBC",
+      "status": "read",
+      "sources": [
+       "dwp",
+       "bbc"
+      ]
+     },
+     {
+      "text": "Chi Onwurah, who chairs the Commons science and technology committee, said public IT infrastructure was shockingly vulnerable, with no one responsible for consistent standards across departments.",
+      "who": "Chi Onwurah, via the Guardian",
+      "status": "said",
+      "sources": [
+       "dwp"
+      ]
+     },
+     {
+      "text": "How much of the attack AI did, and who did it, has not been shown in public.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "dwp",
+       "bbc"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "dwp",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+      "publisher": "The Guardian (Robert Booth, Rachel Hall)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+      "publisher": "BBC News (Hafsa Khalil)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "The National Cyber Security Centre's account of the attack"
+    ],
+    "would_change": [
+     "Investigators naming the attacker, or finding the attack used no AI."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "doordash-search-grounding",
+   "title": "DoorDash says running web searches for its models itself cut search costs by over 98% with the same accuracy",
+   "content_text": "DoorDash engineers write that instead of letting AI providers run their own built-in web search, they run searches through one shared layer that picks the search company and reuses past results. On their shop-search workload they report matching accuracy at over 98% lower search cost. Their own limits: costs exclude the model itself, and built-in search did better on questions about recent events.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "doordash-search-grounding",
+    "title": "DoorDash says running web searches for its models itself cut search costs by over 98% with the same accuracy",
+    "date": "2026-11-30",
+    "summary": "DoorDash engineers write that instead of letting AI providers run their own built-in web search, they run searches through one shared layer that picks the search company and reuses past results. On their shop-search workload they report matching accuracy at over 98% lower search cost. Their own limits: costs exclude the model itself, and built-in search did better on questions about recent events.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Taking the web search back from the AI provider, and what it saves."
+     }
+    ],
+    "claims": [
+     {
+      "text": "DoorDash engineers write that their Decoupled Search Grounding layer matched or slightly exceeded the accuracy of the model provider's built-in search on their query-understanding workload while cutting search costs by more than 98%.",
+      "who": "DoorDash Engineering",
+      "status": "said",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash gives the example of the search '450 north', which a model without search took for a restaurant, and which catalog and web evidence showed was a craft brewery.",
+      "who": "DoorDash Engineering",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash writes that the layer checks saved results before searching, and that a warm cache served 99.4% of queries.",
+      "who": "DoorDash Engineering",
+      "status": "said",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash writes that its reported costs cover search charges and exclude model inference.",
+      "who": "DoorDash Engineering",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash writes that on FreshQA, a test of recent events, the providers' built-in search outperformed its layer with all five models tested.",
+      "who": "DoorDash Engineering",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "Whether other companies see the same savings has not been shown.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "dd"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "dd",
+      "url": "https://web.archive.org/web/20261130182315/https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "publisher": "DoorDash Engineering (Amardeep Kumar, Emmanuel Aboah Boateng, Siddarth Kodwani, Kyle MacDonald), via the Wayback Machine",
+      "kind": "primary",
+      "published": "2026-10-29",
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "A second company's measurement of the same approach"
+    ],
+    "would_change": [
+     "Another team finding the savings vanish once model costs are counted."
+    ],
+    "trend": {
+     "hn": 143,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "bel-0-encrypted-llm",
    "title": "Belfort releases Bel-0, a chatbot that answers prompts it cannot read, slowly",
    "content_text": "Belfort, a KU Leuven spin-off, released a research preview of Bel-0, which runs Llama 3.1 8B under fully homomorphic encryption so the provider never sees the prompt or answer. WIRED found it about 70 times slower and over 600 times costlier to run, and its demo uses one key kept on Belfort's server.",
@@ -666,6 +871,275 @@
       "points": 38,
       "read": "2026-11-30"
      },
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "anthropic-pace-frontier-two",
+   "title": "Amodei proposes five rules for frontier AI law, and says Anthropic has delayed its next model's training by at least six weeks",
+   "content_text": "In We Must Pace the Frontier, Part 2, Dario Amodei outlines frontier AI legislation on five principles, among them a waiting period of perhaps 60 to 90 days before a much more capable model may help build the next. He says Anthropic delayed the pretraining of its next model by at least six weeks, from November to January, is moving over 100 more staff to safety work, and will hold each new frontier model back from capabilities research for 14 days. He calls most of these steps experiments, not permanent commitments. OpenAI, the same day, proposed shared limits measured by perplexity and said it paused training of its most capable models in September.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "anthropic-pace-frontier-two",
+    "title": "Amodei proposes five rules for frontier AI law, and says Anthropic has delayed its next model's training by at least six weeks",
+    "date": "2026-11-30",
+    "summary": "In We Must Pace the Frontier, Part 2, Dario Amodei outlines frontier AI legislation on five principles, among them a waiting period of perhaps 60 to 90 days before a much more capable model may help build the next. He says Anthropic delayed the pretraining of its next model by at least six weeks, from November to January, is moving over 100 more staff to safety work, and will hold each new frontier model back from capabilities research for 14 days. He calls most of these steps experiments, not permanent commitments. OpenAI, the same day, proposed shared limits measured by perplexity and said it paused training of its most capable models in September.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "An AI company asking to be slowed by law, and what it says it is doing meanwhile."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Dario Amodei outlines possible frontier AI legislation on five principles: risk assessment requirements, testing and auditing, embedded evaluators, a speed limit to prevent full recursive self-improvement, and pacing the frontier.",
+      "who": "Dario Amodei",
+      "status": "read",
+      "sources": [
+       "dario"
+      ]
+     },
+     {
+      "text": "Amodei proposes a waiting period, perhaps 60 to 90 days at first, during which a frontier model with significantly greater capabilities may not be used to improve the capabilities of future frontier models.",
+      "who": "Dario Amodei",
+      "status": "read",
+      "sources": [
+       "dario"
+      ]
+     },
+     {
+      "text": "Amodei writes that Anthropic delayed the pretraining of its next model by at least six weeks, from November to January, mainly to improve the security of its model weights and its alignment, and that the delay followed no incident.",
+      "who": "Dario Amodei",
+      "status": "said",
+      "sources": [
+       "dario"
+      ]
+     },
+     {
+      "text": "Amodei writes that Anthropic is moving over 100 more technical staff from capabilities teams to alignment, security, monitoring and safeguards work.",
+      "who": "Dario Amodei",
+      "status": "said",
+      "sources": [
+       "dario"
+      ]
+     },
+     {
+      "text": "Amodei writes that for the first 14 days after training each frontier model, Anthropic will not use it for research aimed at improving future models' capabilities.",
+      "who": "Dario Amodei",
+      "status": "said",
+      "sources": [
+       "dario"
+      ]
+     },
+     {
+      "text": "Amodei writes that most of these steps are experiments or individual actions rather than permanent commitments.",
+      "who": "Dario Amodei",
+      "status": "read",
+      "sources": [
+       "dario"
+      ]
+     },
+     {
+      "text": "OpenAI, in a post by Sam Altman and Greg Brockman the same day, proposes evolving limits on how capable superintelligence becomes, measured by perplexity, which it calls its closest approximation of model IQ, and says it paused training and evaluation of its most capable models in September.",
+      "who": "OpenAI",
+      "status": "read",
+      "sources": [
+       "oai"
+      ]
+     },
+     {
+      "text": "Whether any government will write these principles into law has not been decided.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "dario"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "dario",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "publisher": "Dario Amodei",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "oai",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "publisher": "OpenAI (Sam Altman, Greg Brockman)",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "guard",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "publisher": "The Guardian (Aisha Down, Dan Milmo)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "A lawmaker's response to the five principles",
+     "An outside check that the delay happened as described"
+    ],
+    "would_change": [
+     "A bill that carries the waiting period, or an evaluator's report on Anthropic's delay."
+    ],
+    "trend": {
+     "hn": 255,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "anthropic-lattice-title",
+   "title": "The title of Anthropic's lattice paper surfaces: a quantum attack on the codes behind ML-KEM, impractical for now",
+   "content_text": "A paper title said to be Anthropic's, 'Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings', was recovered from a hash a briefed cryptographer posted. Scott Aaronson reads it as meaning the structured lattice problems behind standards such as ML-KEM are no longer hard for a quantum computer, though the method is impractical and needs a quantum computer that does not yet exist. The Guardian reports Anthropic will announce it; Anthropic has published nothing yet.",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "anthropic-lattice-title",
+    "title": "The title of Anthropic's lattice paper surfaces: a quantum attack on the codes behind ML-KEM, impractical for now",
+    "date": "2026-11-30",
+    "summary": "A paper title said to be Anthropic's, 'Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings', was recovered from a hash a briefed cryptographer posted. Scott Aaronson reads it as meaning the structured lattice problems behind standards such as ML-KEM are no longer hard for a quantum computer, though the method is impractical and needs a quantum computer that does not yet exist. The Guardian reports Anthropic will announce it; Anthropic has published nothing yet.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "What changed since the rumours: the target is now named, and it is the newer codes, not today's."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Scott Aaronson writes that Anthropic appears about to release a paper titled 'Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings', a title recovered from a hash posted by a briefed cryptographer.",
+      "who": "Scott Aaronson, Shtetl-Optimized",
+      "status": "said",
+      "sources": [
+       "aar"
+      ]
+     },
+     {
+      "text": "Aaronson writes that, if the result is correct, the structured lattice problems Ring-LWE and Module-LWE can no longer be considered hard for quantum computers.",
+      "who": "Scott Aaronson",
+      "status": "said",
+      "sources": [
+       "aar"
+      ]
+     },
+     {
+      "text": "The Guardian reports that the algorithm affects ML-KEM, an encryption standard promoted by the US National Institute of Standards and Technology and now widely used, which was meant to keep information safe once quantum computers can break older codes.",
+      "who": "The Guardian",
+      "status": "said",
+      "sources": [
+       "guard"
+      ]
+     },
+     {
+      "text": "The Guardian reports the finding will mean time and cost for the cloud providers, VPNs and messaging apps that use the standard, from Signal to Amazon.",
+      "who": "The Guardian",
+      "status": "said",
+      "sources": [
+       "guard"
+      ]
+     },
+     {
+      "text": "Aaronson writes that the method's costs appear bad enough to make it impractical even with a large quantum computer, and that it is not an imminent danger to current encryption.",
+      "who": "Scott Aaronson",
+      "status": "said",
+      "sources": [
+       "aar"
+      ]
+     },
+     {
+      "text": "Cryptographer Nadim Kobeissi wrote that he had a copy, called it very significant, and said it seems to have been discovered entirely by prompting Claude, the Guardian reports.",
+      "who": "Nadim Kobeissi, via the Guardian",
+      "status": "said",
+      "sources": [
+       "guard"
+      ]
+     },
+     {
+      "text": "Martin Albrecht of King's College London told WIRED there is nothing a lay person needs to worry about immediately, because the attack needs a code-breaking quantum computer, and for all anyone knows none exists yet.",
+      "who": "Martin Albrecht, via WIRED",
+      "status": "said",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "Lattice-based cryptography builds codes on hard problems about lattices, grids of points in many dimensions, and supports important standards of post-quantum cryptography.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wlat"
+      ]
+     },
+     {
+      "text": "Anthropic has not published the paper, and whether the attack can be made practical is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "aar",
+       "guard"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "aar",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "publisher": "Scott Aaronson, Shtetl-Optimized",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "guard",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "publisher": "The Guardian (Aisha Down, Dan Milmo)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "wired",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "publisher": "WIRED (Andy Greenberg, Lily Hay Newman)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-11-30"
+     },
+     {
+      "id": "wlat",
+      "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-11-30"
+     }
+    ],
+    "to_find": [
+     "Anthropic's paper",
+     "The Cryptography Incident Review Group's statement"
+    ],
+    "would_change": [
+     "The published paper showing a different target, or a practical version of the attack."
+    ],
+    "trend": {
+     "hn": 402,
      "lobsters": null,
      "x": null
     },

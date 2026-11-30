@@ -1,0 +1,134 @@
+{
+ "id": "anthropic-lattice-title",
+ "title": "The title of Anthropic's lattice paper surfaces: a quantum attack on the codes behind ML-KEM, impractical for now",
+ "date": "2026-11-30",
+ "summary": "A paper title said to be Anthropic's, 'Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings', was recovered from a hash a briefed cryptographer posted. Scott Aaronson reads it as meaning the structured lattice problems behind standards such as ML-KEM are no longer hard for a quantum computer, though the method is impractical and needs a quantum computer that does not yet exist. The Guardian reports Anthropic will announce it; Anthropic has published nothing yet.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "What changed since the rumours: the target is now named, and it is the newer codes, not today's."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Scott Aaronson writes that Anthropic appears about to release a paper titled 'Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cyclotomic Rings', a title recovered from a hash posted by a briefed cryptographer.",
+   "who": "Scott Aaronson, Shtetl-Optimized",
+   "status": "said",
+   "sources": [
+    "aar"
+   ]
+  },
+  {
+   "text": "Aaronson writes that, if the result is correct, the structured lattice problems Ring-LWE and Module-LWE can no longer be considered hard for quantum computers.",
+   "who": "Scott Aaronson",
+   "status": "said",
+   "sources": [
+    "aar"
+   ]
+  },
+  {
+   "text": "The Guardian reports that the algorithm affects ML-KEM, an encryption standard promoted by the US National Institute of Standards and Technology and now widely used, which was meant to keep information safe once quantum computers can break older codes.",
+   "who": "The Guardian",
+   "status": "said",
+   "sources": [
+    "guard"
+   ]
+  },
+  {
+   "text": "The Guardian reports the finding will mean time and cost for the cloud providers, VPNs and messaging apps that use the standard, from Signal to Amazon.",
+   "who": "The Guardian",
+   "status": "said",
+   "sources": [
+    "guard"
+   ]
+  },
+  {
+   "text": "Aaronson writes that the method's costs appear bad enough to make it impractical even with a large quantum computer, and that it is not an imminent danger to current encryption.",
+   "who": "Scott Aaronson",
+   "status": "said",
+   "sources": [
+    "aar"
+   ]
+  },
+  {
+   "text": "Cryptographer Nadim Kobeissi wrote that he had a copy, called it very significant, and said it seems to have been discovered entirely by prompting Claude, the Guardian reports.",
+   "who": "Nadim Kobeissi, via the Guardian",
+   "status": "said",
+   "sources": [
+    "guard"
+   ]
+  },
+  {
+   "text": "Martin Albrecht of King's College London told WIRED there is nothing a lay person needs to worry about immediately, because the attack needs a code-breaking quantum computer, and for all anyone knows none exists yet.",
+   "who": "Martin Albrecht, via WIRED",
+   "status": "said",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "Lattice-based cryptography builds codes on hard problems about lattices, grids of points in many dimensions, and supports important standards of post-quantum cryptography.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wlat"
+   ]
+  },
+  {
+   "text": "Anthropic has not published the paper, and whether the attack can be made practical is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "aar",
+    "guard"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aar",
+   "url": "https://scottaaronson.blog/?p=10405",
+   "publisher": "Scott Aaronson, Shtetl-Optimized",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "guard",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "publisher": "The Guardian (Aisha Down, Dan Milmo)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wired",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "publisher": "WIRED (Andy Greenberg, Lily Hay Newman)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wlat",
+   "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "Anthropic's paper",
+  "The Cryptography Incident Review Group's statement"
+ ],
+ "would_change": [
+  "The published paper showing a different target, or a practical version of the attack."
+ ],
+ "trend": {
+  "hn": 402,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,84 @@
+{
+ "id": "doordash-search-grounding",
+ "title": "DoorDash says running web searches for its models itself cut search costs by over 98% with the same accuracy",
+ "date": "2026-11-30",
+ "summary": "DoorDash engineers write that instead of letting AI providers run their own built-in web search, they run searches through one shared layer that picks the search company and reuses past results. On their shop-search workload they report matching accuracy at over 98% lower search cost. Their own limits: costs exclude the model itself, and built-in search did better on questions about recent events.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Taking the web search back from the AI provider, and what it saves."
+  }
+ ],
+ "claims": [
+  {
+   "text": "DoorDash engineers write that their Decoupled Search Grounding layer matched or slightly exceeded the accuracy of the model provider's built-in search on their query-understanding workload while cutting search costs by more than 98%.",
+   "who": "DoorDash Engineering",
+   "status": "said",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash gives the example of the search '450 north', which a model without search took for a restaurant, and which catalog and web evidence showed was a craft brewery.",
+   "who": "DoorDash Engineering",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash writes that the layer checks saved results before searching, and that a warm cache served 99.4% of queries.",
+   "who": "DoorDash Engineering",
+   "status": "said",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash writes that its reported costs cover search charges and exclude model inference.",
+   "who": "DoorDash Engineering",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash writes that on FreshQA, a test of recent events, the providers' built-in search outperformed its layer with all five models tested.",
+   "who": "DoorDash Engineering",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "Whether other companies see the same savings has not been shown.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "dd"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dd",
+   "url": "https://web.archive.org/web/20261130182315/https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "publisher": "DoorDash Engineering (Amardeep Kumar, Emmanuel Aboah Boateng, Siddarth Kodwani, Kyle MacDonald), via the Wayback Machine",
+   "kind": "primary",
+   "published": "2026-10-29",
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "A second company's measurement of the same approach"
+ ],
+ "would_change": [
+  "Another team finding the savings vanish once model costs are counted."
+ ],
+ "trend": {
+  "hn": 143,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

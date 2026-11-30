@@ -1,0 +1,103 @@
+{
+ "id": "dwp-hack-ai-burnham",
+ "title": "Prime Minister Andy Burnham tells MPs the hack on the UK benefits system was enabled by AI",
+ "date": "2026-11-30",
+ "summary": "Andy Burnham told the Commons liaison committee that last week's attack on the Department for Work and Pensions, which has kept claimants out of online services for days, was AI-enabled, citing the speed and nature of the activity. He said there was no evidence personal data was taken, ordered a review of all departments' defences, and called for guardrails on AI. Who was behind it has not been said; MP Chi Onwurah says government IT is shockingly vulnerable.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A government blames AI for a hack on its benefits system."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Prime Minister Andy Burnham told the House of Commons liaison committee that the attack on the Department for Work and Pensions was enabled by AI, citing the speed and nature of the activity observed.",
+   "who": "Andy Burnham, via the Guardian and the BBC",
+   "status": "said",
+   "sources": [
+    "dwp",
+    "bbc"
+   ]
+  },
+  {
+   "text": "Claimants of universal credit, pensions and personal independence payments were locked out of online services for a fourth day, the Guardian reports; regular payments continue, the department says.",
+   "who": "The Guardian",
+   "status": "said",
+   "sources": [
+    "dwp"
+   ]
+  },
+  {
+   "text": "Burnham said there was no evidence at this point that personal data had been taken, and he has ordered a rapid review of all departments' cyber defences.",
+   "who": "Andy Burnham, via the Guardian",
+   "status": "said",
+   "sources": [
+    "dwp"
+   ]
+  },
+  {
+   "text": "Burnham told the committee more AI-assisted cyber attacks were reported to the National Cyber Security Centre this month than in the last six combined.",
+   "who": "Andy Burnham, via the BBC",
+   "status": "said",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "Investigators have not said who was behind the attack.",
+   "who": "The Guardian; the BBC",
+   "status": "read",
+   "sources": [
+    "dwp",
+    "bbc"
+   ]
+  },
+  {
+   "text": "Chi Onwurah, who chairs the Commons science and technology committee, said public IT infrastructure was shockingly vulnerable, with no one responsible for consistent standards across departments.",
+   "who": "Chi Onwurah, via the Guardian",
+   "status": "said",
+   "sources": [
+    "dwp"
+   ]
+  },
+  {
+   "text": "How much of the attack AI did, and who did it, has not been shown in public.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "dwp",
+    "bbc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dwp",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+   "publisher": "The Guardian (Robert Booth, Rachel Hall)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+   "publisher": "BBC News (Hafsa Khalil)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "The National Cyber Security Centre's account of the attack"
+ ],
+ "would_change": [
+  "Investigators naming the attacker, or finding the attack used no AI."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
