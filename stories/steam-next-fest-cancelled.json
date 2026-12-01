@@ -1,0 +1,102 @@
+{
+ "id": "steam-next-fest-cancelled",
+ "title": "Valve cancels February's Steam Next Fest as a surge of new games swamps its review; reporters point to AI",
+ "date": "2026-11-30",
+ "summary": "Valve cancelled the February 2027 Steam Next Fest, citing a substantial increase in games, demos and new developer sign-ups that has delayed its review process; it is hiring staff and building tools, aiming for June. Valve does not mention AI. Ars Technica's Kyle Orland calls AI the elephant in the room, citing a Reddit count of just over 40% of 2026 Steam releases carrying an AI disclosure and SteamDB's 3,765 releases in October 2026 against about 2,000 a year earlier.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "When making a game gets cheaper, the shop's review desk becomes the bottleneck."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Valve cancelled the February 2027 Steam Next Fest, citing the recent substantial increase in games and their associated content shipping on Steam and the delays it has caused in its review process.",
+   "who": "Valve",
+   "status": "said",
+   "sources": [
+    "valve"
+   ]
+  },
+  {
+   "text": "Valve says it is actively hiring additional staff and working on new tools, and aims to be ready for the June fest.",
+   "who": "Valve",
+   "status": "said",
+   "sources": [
+    "valve"
+   ]
+  },
+  {
+   "text": "Valve's announcement does not mention AI.",
+   "who": "Valve; Ars Technica",
+   "status": "read",
+   "sources": [
+    "valve",
+    "ars"
+   ]
+  },
+  {
+   "text": "Ars Technica writes that AI-generated content and coding tools remain the elephant in the room, citing a Reddit user's count that just over 40 percent of 2026 Steam releases carried a self-reported AI disclosure.",
+   "who": "Ars Technica (Kyle Orland)",
+   "status": "said",
+   "sources": [
+    "ars"
+   ]
+  },
+  {
+   "text": "Ars Technica reports, from SteamDB, that Steam went from around 2,000 releases in October 2025 to 3,765 in October 2026.",
+   "who": "Ars Technica",
+   "status": "said",
+   "sources": [
+    "ars"
+   ]
+  },
+  {
+   "text": "How much of the increase comes from AI tools has not been measured by Valve.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "valve",
+    "ars"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "valve",
+   "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392",
+   "publisher": "Valve, Steamworks announcement",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "ars",
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "publisher": "Ars Technica (Kyle Orland)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "pcg",
+   "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+   "publisher": "PC Gamer",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "Valve's own count of AI-disclosed submissions"
+ ],
+ "would_change": [
+  "Valve attributing the increase to something other than AI tools."
+ ],
+ "trend": {
+  "hn": 11,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

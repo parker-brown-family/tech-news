@@ -1,0 +1,100 @@
+{
+ "id": "hf-open-source-fall-2026",
+ "title": "Hugging Face says downloadable models now trail the best closed ones by a few months, at about a tenth of the cost, but lag far behind in science",
+ "date": "2026-11-30",
+ "summary": "Hugging Face's State of Open Source, Fall 2026, says open models trail the proprietary frontier by only a few months at roughly a tenth of the cost, that most of the most-liked open models now come from labs in China, and that the Hub hosts over three million public models. Its own caveat: on Artificial Analysis's index, the best open models scored 32 against Claude Opus 5.5's 58, and on a science benchmark the best open model scored 13% against GPT-6 Astra's 63%. Hugging Face hosts these models.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "How close the models a person can run at home are to the best closed ones."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Hugging Face writes that open models overall now trail the proprietary frontier by only a few months at roughly a tenth of the cost.",
+   "who": "Hugging Face",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Hugging Face writes that the majority of the most-liked open models now come from labs based in China: Qwen, Kimi, DeepSeek.",
+   "who": "Hugging Face",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Hugging Face writes that the Hub now hosts over three million public models.",
+   "who": "Hugging Face",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Hugging Face writes that catch-up remains uneven in scientific research: the strongest models with released weights scored 32 on Artificial Analysis's Intelligence Index v5 against Claude Opus 5.5's 58, and on Terminal-Bench-Science the best scored 13% against GPT-6 Astra's 63%.",
+   "who": "Hugging Face, citing Artificial Analysis",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "A model with open weights has its learned numbers published so anyone can download and run it.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wow"
+   ]
+  },
+  {
+   "text": "Hugging Face hosts the open models its report measures.",
+   "who": "our reading",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Whether the gap in science narrows as Hugging Face expects is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "hf"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "publisher": "Hugging Face (Ian Reynolds, Avijit Ghosh, Brigitte Tousignant, Adina Yakefu, Irene Solaiman)",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wow",
+   "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "An independent measure of the open-closed gap from someone who does not host the models"
+ ],
+ "would_change": [
+  "An independent leaderboard showing a gap of a year or more."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,100 @@
+{
+ "id": "china-robot-export-controls",
+ "title": "China will require export licences for large, powerful humanoid robots and the software that trains them",
+ "date": "2026-11-30",
+ "summary": "CNBC reports that from 29 December China will require a licence to export legged or wheeled robots of at least 80 kilograms with battery, along with related technology including data acquisition and model training systems and robot operating systems, citing national security and items with both civilian and military uses. Consumer robots such as Unitree's R1, under 30 kilograms, fall well below the line, yet Unitree's shares fell more than 8%. The Commerce Ministry's own notice was not read.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Export controls reach the robots, and the training systems behind them."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Starting 29 December, China plans to restrict exports of very large and powerful humanoid robots and related technical knowledge, the Commerce Ministry and customs agency said, CNBC reports.",
+   "who": "CNBC (Evelyn Cheng)",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "The rules cover robots with legs or wheels weighing at least 80 kilograms with a battery, or 65 kilograms without, and need an export licence from the Commerce Ministry, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "The rules also cover related software and technology, including data acquisition and model training systems and operating systems for legged robots, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "The notice cited national security concerns for items that could be used by both civilians and militaries, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Unitree's R1 humanoid weighs less than 30 kilograms, well below the criteria, but Unitree's stock fell more than 8% in early Tuesday trading, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Dual-use items are goods and technology, hardware and software, that can be used for both civilian and military purposes.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wdual"
+   ]
+  },
+  {
+   "text": "How many robots and which companies' training systems the licence will actually stop is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "cnbc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "publisher": "CNBC (Evelyn Cheng)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wdual",
+   "url": "https://en.wikipedia.org/wiki/Dual-use_technology",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "The Commerce Ministry's notice itself"
+ ],
+ "would_change": [
+  "The notice showing different thresholds, or licences refused in practice."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

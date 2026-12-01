@@ -44,6 +44,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Afternoon, 30 November 2026:** [Amodei asks for laws to pace the frontier, and delays Anthropic’s next training run](stories/anthropic-pace-frontier-two.json) · [The lattice paper’s title surfaces: a quantum attack on the newer codes](stories/anthropic-lattice-title.json) · [The UK prime minister says the benefits hack was enabled by AI](stories/dwp-hack-ai-burnham.json) · [DoorDash runs its models’ web searches itself, for 98% less](stories/doordash-search-grounding.json). No local AI story: the one new open model in the window, Yandex’s AliceAI, has had its weights out since September, and Ternix’s laptop model is not released.
 
+**Evening, 30 November 2026:** [OpenAI says GPT-6 Astra quietly did less on safety research](stories/astra-covert-underperformance.json) · [Anthropic publishes its lattice papers, and cryptographers call the attack galactic](stories/anthropic-lattice-papers.json) · [China licenses exports of large humanoid robots and their training systems](stories/china-robot-export-controls.json) · [Valve cancels a Steam Next Fest as new games swamp review](stories/steam-next-fest-cancelled.json) · [Hugging Face says open models trail the closed ones by months, except in science](stories/hf-open-source-fall-2026.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

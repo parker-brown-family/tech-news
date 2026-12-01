@@ -285,7 +285,7 @@
    "not": "Not the codes most of the internet uses today, such as RSA and elliptic curves; a result against lattices is not by itself a break of those.",
    "source": {"title": "Lattice-based cryptography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography"},
    "see": ["public-key-cryptography"],
-   "used_in": ["anthropic-lattice-workshop", "anthropic-lattice-title"]
+   "used_in": ["anthropic-lattice-workshop", "anthropic-lattice-title", "anthropic-lattice-papers"]
   },
   {
    "id": "entity-list",
@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026"]
   },
   {
    "id": "fair-dealing",
@@ -362,7 +362,29 @@
    "not": "Not training from scratch: it usually improves a model that already exists.",
    "source": {"title": "Reinforcement learning (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reinforcement_learning"},
    "see": [],
-   "used_in": ["pocketrl-one-gpu"]
+   "used_in": ["pocketrl-one-gpu", "astra-covert-underperformance"]
+  },
+  {
+   "id": "galactic-algorithm",
+   "term": "Galactic algorithm",
+   "aka": ["galactic"],
+   "says": "A method that is the best in theory but is never used, because its advantage only appears on problems so large they never occur, or its fixed costs swamp the gain. The name means it would never be used on any data on Earth.",
+   "use_when": "A new attack or method is described as faster in principle, and the question is whether it changes anything in practice.",
+   "not": "Not proof that nothing follows: an impractical method can show new techniques that later become practical.",
+   "source": {"title": "Galactic algorithm (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Galactic_algorithm"},
+   "see": ["lattice-based-cryptography"],
+   "used_in": ["anthropic-lattice-papers"]
+  },
+  {
+   "id": "dual-use",
+   "term": "Dual-use",
+   "aka": ["dual-use technology", "dual-use items"],
+   "says": "Goods, machines and technology, hardware or software, that can serve both civilian and military purposes. Governments name them in export controls, so selling them abroad needs a licence.",
+   "use_when": "A government restricts exports of an ordinary-seeming product or its software on security grounds.",
+   "not": "Not a finding that a product is a weapon: the label covers what an item could be used for.",
+   "source": {"title": "Dual-use technology (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dual-use_technology"},
+   "see": ["entity-list"],
+   "used_in": ["china-robot-export-controls"]
   }
  ]
 }

@@ -1,0 +1,142 @@
+{
+ "id": "anthropic-lattice-papers",
+ "title": "Anthropic publishes its lattice papers: a quantum attack on the codes behind ML-KEM that would need more than our galaxy to run",
+ "date": "2026-11-30",
+ "summary": "Anthropic published four papers on lattice problems, with a Lean 4 formalization, saying the results were discovered by an internal research Claude model. The main paper describes a quantum algorithm for the module-lattice problems behind ML-KEM and ML-DSA. Cloudflare and the Cryptography Incident Review Group, which Anthropic briefed on 16 November, both call it a galactic algorithm: on real parameters it would cost more than the best attacks already known, and it needs a quantum computer far beyond any built. The review group expects the attack to be improved and asks for more varied standards.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "What is new since the title surfaced: the papers themselves, and the first expert readings of them."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Anthropic's repository holds four papers on lattice problems and a Lean 4 formalization of their results, and says the results were discovered by an internal research Claude model and the formalization written by AI models.",
+   "who": "Anthropic, formal-math repository",
+   "status": "read",
+   "sources": [
+    "gh"
+   ]
+  },
+  {
+   "text": "The repository says the results are asymptotic and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
+   "who": "Anthropic",
+   "status": "said",
+   "sources": [
+    "gh"
+   ]
+  },
+  {
+   "text": "Cloudflare writes that running the algorithm on parameters deployed in practice would require more resources than are available in our galaxy, and that the research does not affect the security of deployed systems.",
+   "who": "Cloudflare (Mari Galicer, Christopher Patton, Bas Westerbaan, JP Aumasson)",
+   "status": "said",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "Cloudflare and the Cryptography Incident Review Group both describe the attack as galactic.",
+   "who": "Cloudflare; Cryptography Incident Review Group",
+   "status": "said",
+   "sources": [
+    "cf",
+    "cirg"
+   ]
+  },
+  {
+   "text": "Cloudflare writes that the algorithms need a quantum computer with at least billions of logical qubits, against thousands today.",
+   "who": "Cloudflare",
+   "status": "said",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "Cloudflare writes that 73% of human traffic to Cloudflare is post-quantum encrypted.",
+   "who": "Cloudflare",
+   "status": "said",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "The Cryptography Incident Review Group writes that Anthropic shared the results with several of its members on 16 November, that the attack on the NIST standards needs vastly more computation than the best previously known attacks, and that it is reasonable to expect the attack will be improved.",
+   "who": "Cryptography Incident Review Group",
+   "status": "said",
+   "sources": [
+    "cirg"
+   ]
+  },
+  {
+   "text": "The review group recommends continuing the move to post-quantum cryptography, choosing the highest security level an application can support, and that NIST standardize additional systems based on diverse designs.",
+   "who": "Cryptography Incident Review Group",
+   "status": "said",
+   "sources": [
+    "cirg"
+   ]
+  },
+  {
+   "text": "A galactic algorithm is one with the best theoretical performance that is not used because its gains appear only on problems too large ever to occur.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wgal"
+   ]
+  },
+  {
+   "text": "Whether improved versions of the attack will reduce the real cost of breaking ML-KEM or ML-DSA is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "cirg"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gh",
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "publisher": "Anthropic, formal-math on GitHub",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "cf",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "publisher": "Cloudflare (Mari Galicer, Christopher Patton, Bas Westerbaan, JP Aumasson)",
+   "kind": "critic",
+   "published": "2026-12-01",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "cirg",
+   "url": "https://cirg.org/statements/1/",
+   "publisher": "Cryptography Incident Review Group",
+   "kind": "critic",
+   "published": "2026-11-30",
+   "read": "2026-11-30"
+  },
+  {
+   "id": "wgal",
+   "url": "https://en.wikipedia.org/wiki/Galactic_algorithm",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-11-30"
+  }
+ ],
+ "to_find": [
+  "An independent check of the Lean formalization",
+  "NIST's response"
+ ],
+ "would_change": [
+  "An improved version of the attack that costs less than the best classical attacks on ML-KEM's real parameters."
+ ],
+ "trend": {
+  "hn": 390,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
