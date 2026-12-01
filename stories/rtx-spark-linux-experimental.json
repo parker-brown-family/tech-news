@@ -1,0 +1,97 @@
+{
+ "id": "rtx-spark-linux-experimental",
+ "title": "Nvidia offers experimental Linux on its RTX Spark AI laptops, and a test finds it slow when plugged in",
+ "date": "2026-12-01",
+ "summary": "Nvidia says two experimental Linux distributions, Canonical's Ubuntu and Omarchy, are available for feedback on RTX Spark laptops, with compatibility that may vary, and that its Sync app now joins up to eight DGX Spark systems to run Meta's 816-billion-parameter Muse Spark Open locally. A MindStudio hands-on test found native Linux on an MSI RTX Spark laptop ran GPT-OSS-120B at 13.9 tokens a second plugged in, against 65.4 on Windows, and blames a Windows-only power controller with an encrypted power table.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Linux reaches Nvidia's AI laptops, slowly."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Nvidia says the first experimental Linux distributions for RTX Spark, Canonical's Ubuntu and Omarchy's agentic-first OS, are available for feedback, and that compatibility may vary by device and workload.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "nv"
+   ]
+  },
+  {
+   "text": "Nvidia says its Sync app now clusters up to eight DGX Spark systems, which can run Meta's 816-billion-parameter Muse Spark Open locally.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "nv"
+   ]
+  },
+  {
+   "text": "MindStudio writes that much of the AI tooling ecosystem, including vLLM and SGLang, is built Linux-first.",
+   "who": "MindStudio",
+   "status": "said",
+   "sources": [
+    "ms"
+   ]
+  },
+  {
+   "text": "In MindStudio's test, GPT-OSS-120B ran at 65.4 tokens per second on Windows and 13.9 on native Linux on the same MSI RTX Spark laptop, plugged in.",
+   "who": "MindStudio",
+   "status": "said",
+   "sources": [
+    "ms"
+   ]
+  },
+  {
+   "text": "MindStudio attributes the slowdown to a Windows-only Nvidia platform controller whose firmware power table is encrypted, and says a real fix depends on Nvidia.",
+   "who": "MindStudio",
+   "status": "said",
+   "sources": [
+    "ms"
+   ]
+  },
+  {
+   "text": "Whether Nvidia will bring the power controller to Linux is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "ms"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nv",
+   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+   "publisher": "Nvidia (Gerardo Delgado)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "ms",
+   "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop/",
+   "publisher": "MindStudio",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "A second measurement of Linux on an RTX Spark laptop"
+ ],
+ "would_change": [
+  "Nvidia shipping a Linux power controller, or a test plugged in at Windows speed."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": [
+  {
+   "story": "omarchy-4-5",
+   "why": "Omarchy 4.5 brought the first AArch64 support for Nvidia's N1X laptops, which Nvidia now lists as one of two experimental Linux builds for RTX Spark."
+  }
+ ]
+}

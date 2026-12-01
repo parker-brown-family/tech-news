@@ -1,0 +1,116 @@
+{
+ "id": "cisa-agentic-offensive-frameworks",
+ "title": "CISA warns that attackers use AI attack frameworks against US agencies, with old tricks run faster",
+ "date": "2026-12-01",
+ "summary": "CISA says it has responded to numerous incidents in which attackers used agentic offensive frameworks, AI-driven tools such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, against federal civilian agencies, state and local governments and critical infrastructure. It says they change neither the tactics nor the weaknesses targeted, only the speed and scale, and urges the usual defences. Bleeping Computer adds the FBI's finding that some ARTEX intrusions reached privileged access in under three hours.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The US cyber agency says AI attack kits are here, and the old defences still apply."
+  }
+ ],
+ "claims": [
+  {
+   "text": "CISA has observed cyber threat actors using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI to increase the speed and scale of intrusions.",
+   "who": "CISA",
+   "status": "read",
+   "sources": [
+    "cisa"
+   ]
+  },
+  {
+   "text": "CISA describes agentic offensive frameworks as large language model driven offensive frameworks that use agents to automate stages of offensive cyber activities.",
+   "who": "CISA",
+   "status": "read",
+   "sources": [
+    "cisa"
+   ]
+  },
+  {
+   "text": "As of November 2026, CISA has observed and responded to numerous incidents involving these frameworks across federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure organizations.",
+   "who": "CISA",
+   "status": "read",
+   "sources": [
+    "cisa"
+   ]
+  },
+  {
+   "text": "CISA says these frameworks do not change the tactics attackers use or the vulnerabilities they target, but let them operate at greater speed and scale.",
+   "who": "CISA",
+   "status": "read",
+   "sources": [
+    "cisa"
+   ]
+  },
+  {
+   "text": "CISA urges organizations to limit internet-facing assets, patch promptly, adopt phishing-resistant multifactor authentication, use least privilege and segment networks.",
+   "who": "CISA",
+   "status": "read",
+   "sources": [
+    "cisa"
+   ]
+  },
+  {
+   "text": "The FBI warned that with ARTEX some intrusions progressed from initial targeting to privileged access in under three hours, Bleeping Computer reports.",
+   "who": "Bleeping Computer (Sergiu Gatlan)",
+   "status": "said",
+   "sources": [
+    "bc"
+   ]
+  },
+  {
+   "text": "Under the principle of least privilege, each user, program or process must be able to access only the information and resources necessary for its legitimate purpose.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wlp"
+   ]
+  },
+  {
+   "text": "How many incidents CISA has handled is not given: it says numerous.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "cisa"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cisa",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "publisher": "CISA",
+   "kind": "primary",
+   "published": "2026-11-30",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "bc",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "publisher": "Bleeping Computer (Sergiu Gatlan)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "wlp",
+   "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "The FBI flash on ARTEX itself"
+ ],
+ "would_change": [
+  "A count of incidents, or a finding that the frameworks used new techniques."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

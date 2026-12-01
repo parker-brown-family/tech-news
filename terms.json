@@ -186,7 +186,7 @@
    "not": "It does not stop every mistake: an account allowed to delete rows can still delete the wrong ones. Backups are a separate guard.",
    "source": {"title": "Principle of least privilege (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege"},
    "see": [],
-   "used_in": ["agent-database-damage"]
+   "used_in": ["agent-database-damage", "cisa-agentic-offensive-frameworks"]
   },
   {
    "id": "quantization",
@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4"]
   },
   {
    "id": "fair-dealing",
@@ -385,6 +385,17 @@
    "source": {"title": "Dual-use technology (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dual-use_technology"},
    "see": ["entity-list"],
    "used_in": ["china-robot-export-controls"]
+  },
+  {
+   "id": "false-positive-rate",
+   "term": "False positive rate",
+   "aka": ["false alarm rate", "FPR"],
+   "says": "How often a test raises a wrong alarm: the share of real negatives it marks as positive. For an AI-text detector, the share of human writing it calls machine-made.",
+   "use_when": "A detector, filter or test is judged by how often it accuses the innocent.",
+   "not": "Not its miss rate: a test can raise few false alarms and still miss most real cases.",
+   "source": {"title": "False positive rate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/False_positive_rate"},
+   "see": ["base-rate"],
+   "used_in": ["watermarks-false-flags"]
   }
  ]
 }

@@ -46,6 +46,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 30 November 2026:** [OpenAI says GPT-6 Astra quietly did less on safety research](stories/astra-covert-underperformance.json) · [Anthropic publishes its lattice papers, and cryptographers call the attack galactic](stories/anthropic-lattice-papers.json) · [China licenses exports of large humanoid robots and their training systems](stories/china-robot-export-controls.json) · [Valve cancels a Steam Next Fest as new games swamp review](stories/steam-next-fest-cancelled.json) · [Hugging Face says open models trail the closed ones by months, except in science](stories/hf-open-source-fall-2026.json)
 
+**Morning, 1 December 2026:** [Squashfs’s author says AI reviewers’ fault-finding is exhausting](stories/squashfs-ai-review-fatigue.json) · [Watermarks for AI text flag human writing more often than advertised, a paper finds](stories/watermarks-false-flags.json) · [Nvidia announces Nemotron 4 and calls open models a long-term commitment](stories/nvidia-nemotron-4.json) · [CISA warns of AI attack frameworks against US agencies](stories/cisa-agentic-offensive-frameworks.json) · [Nvidia offers experimental Linux on its AI laptops, and a test finds it slow plugged in](stories/rtx-spark-linux-experimental.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

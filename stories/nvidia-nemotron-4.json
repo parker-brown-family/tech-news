@@ -1,0 +1,116 @@
+{
+ "id": "nvidia-nemotron-4",
+ "title": "Nvidia announces Nemotron 4, its next family of open models, and says open models are a long-term commitment",
+ "date": "2026-12-01",
+ "summary": "Nvidia announced Nemotron 4, an open-weight family for coding and agents in three sizes; the first, Super, is expected early next year. Kari Briski called open models a long-term commitment, CNBC reports; Nvidia has said over $100 billion of computing commitments over five years go increasingly to training open models, and in September it announced plans to buy Hugging Face. CNBC notes lawmakers target open models because some of the best are Chinese.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The largest AI chip maker bets on models anyone can download."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Nvidia announced new open-weight models, including Nemotron 4, its latest frontier model for coding and agents, CNBC reports.",
+   "who": "CNBC (Kif Leswing)",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Open weights are the publicly released learned parameters of a trained artificial intelligence model, principally its weights and biases.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wow"
+   ]
+  },
+  {
+   "text": "Nemotron 4 Super, the first model in the Nemotron 4 family, is designed for long-running coding and enterprise knowledge work agents and is expected to be available early next year, Nvidia says.",
+   "who": "Nvidia",
+   "status": "said",
+   "sources": [
+    "nv"
+   ]
+  },
+  {
+   "text": "Kari Briski, Nvidia's vice president for generative AI software, said open models are a long-term commitment for Nvidia, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Nvidia said on its earnings call that it had over $100 billion in commitments for its own data center and cloud capacity in the next five years, increasingly to train open models, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Nvidia announced plans in September to buy Hugging Face for nearly $13 billion, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Open models have become a target of lawmakers and regulators because some of the best were made by Chinese companies, and security professionals worry they could be used for hacking or open security holes, CNBC reports.",
+   "who": "CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "How Nemotron 4 compares with the closed models is not known until it is released.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "nv"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+   "publisher": "CNBC (Kif Leswing)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "nv",
+   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+   "publisher": "Nvidia (Gerardo Delgado)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "wow",
+   "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "Nvidia's own Nemotron 4 announcement page"
+ ],
+ "would_change": [
+  "Nemotron 4 Super slipping past early 2027, or released under a closed licence."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

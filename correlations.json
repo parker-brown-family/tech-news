@@ -35,6 +35,13 @@
    "why": "A panel that starts local models starts whichever build is installed."
   }
  ],
+ "omarchy-4-5": [
+  {
+   "story": "rtx-spark-linux-experimental",
+   "title": "Nvidia offers experimental Linux on its RTX Spark AI laptops, and a test finds it slow when plugged in",
+   "why": "Omarchy 4.5 brought the first AArch64 support for Nvidia's N1X laptops, which Nvidia now lists as one of two experimental Linux builds for RTX Spark."
+  }
+ ],
  "omarchy-china": [
   {
    "story": "house-open-weights",

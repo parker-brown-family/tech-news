@@ -1,0 +1,132 @@
+{
+ "id": "squashfs-ai-review-fatigue",
+ "title": "The author of Squashfs says AI reviewers' fault-finding on Linux is exhausting",
+ "date": "2026-12-01",
+ "summary": "Phillip Lougher, who wrote and maintains Squashfs, sent 23 kernel fixes inspired by a spate of AI-generated code reports. When Andrew Morton ran them through Claude Fable, Lougher replied that the AI-assisted ability to find fault in everything is exhausting, that two AI reviewers pulled in opposite directions, and that he was almost at the point of resigning. His next version was meant to stop Google's Sashiko reviewer from complaining; Morton took it on 25 November. The thread is from 22 to 25 November and reached Hacker News on 1 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "AI reviewers find faults faster than one maintainer can answer them."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Phillip Lougher's 23-patch Squashfs set says it was inspired by the recent spate of AI generated code reports, and that four of the patches directly fix AI reported issues.",
+   "who": "Phillip Lougher, on the Linux kernel mailing list",
+   "status": "said",
+   "sources": [
+    "v3"
+   ]
+  },
+  {
+   "text": "Andrew Morton wrote that he fed the patch set into Claude Fable, which said a bunch of stuff that looked very optional, and that one blooper was worth fixing.",
+   "who": "Andrew Morton, quoted in Phillip Lougher's reply",
+   "status": "said",
+   "sources": [
+    "r1"
+   ]
+  },
+  {
+   "text": "Phillip Lougher replied that the AI assisted ability to find fault in everything is exhausting, and that one AI complained about a check another AI had asked him to add.",
+   "who": "Phillip Lougher",
+   "status": "said",
+   "sources": [
+    "r1"
+   ]
+  },
+  {
+   "text": "Phillip Lougher wrote that he was almost at the point of resigning from Linux kernel Squashfs maintenance, and asked Andrew Morton not to handle Squashfs from then on.",
+   "who": "Phillip Lougher",
+   "status": "said",
+   "sources": [
+    "r1"
+   ]
+  },
+  {
+   "text": "Phillip Lougher's fourth version says it is meant to see whether the issues Sashiko AI reported have been dealt with in a way that stops the AI from complaining.",
+   "who": "Phillip Lougher",
+   "status": "said",
+   "sources": [
+    "v4"
+   ]
+  },
+  {
+   "text": "Andrew Morton took the fourth version into his tree on 25 November, and wrote that the only way to get a Sashiko review is to copy a mailing list, because Sashiko is already costing Google a ton of money.",
+   "who": "Andrew Morton",
+   "status": "said",
+   "sources": [
+    "a2"
+   ]
+  },
+  {
+   "text": "Linus Torvalds has said the kernel has two AI problems: AI finds real bugs in a large codebase, which adds work for overworked maintainers, and people use AI to write patches without understanding the code.",
+   "who": "Linus Torvalds, quoted by The Register (Steven J. Vaughan-Nichols)",
+   "status": "said",
+   "sources": [
+    "reg"
+   ]
+  },
+  {
+   "text": "Whether AI reviewers save maintainers work or add to it has not been measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "reg"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "v3",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22008.html",
+   "publisher": "Linux kernel mailing list (Phillip Lougher)",
+   "kind": "primary",
+   "published": "2026-11-22",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "r1",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "publisher": "Linux kernel mailing list (Phillip Lougher)",
+   "kind": "primary",
+   "published": "2026-11-23",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "v4",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.3/03101.html",
+   "publisher": "Linux kernel mailing list (Phillip Lougher)",
+   "kind": "primary",
+   "published": "2026-11-24",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "a2",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.3/03478.html",
+   "publisher": "Linux kernel mailing list (Andrew Morton)",
+   "kind": "primary",
+   "published": "2026-11-25",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "reg",
+   "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+   "publisher": "The Register (Steven J. Vaughan-Nichols)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "Any reply from Andrew Morton to the request that he stop handling Squashfs"
+ ],
+ "would_change": [
+  "Lougher stepping down, or the fifth version landing without further AI complaints."
+ ],
+ "trend": {
+  "hn": 42,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

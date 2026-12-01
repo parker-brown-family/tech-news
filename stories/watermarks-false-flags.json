@@ -1,0 +1,124 @@
+{
+ "id": "watermarks-false-flags",
+ "title": "Watermarks that mark AI text flag human writing more often than advertised, a paper finds",
+ "date": "2026-12-01",
+ "summary": "Nghi Dao, Xiaoyu Wu, Zhiwei Steven Wu and Adam Block report on arXiv that deployed text watermarks, Google's SynthID (adapted by Anthropic for Claude) and OpenAI's textGrain, fail to hold the false positive rate they advertise, so human writing is wrongly flagged as AI-generated; on Python code every key of the SynthID detector they tested failed. They rebuilt textGrain because its detector is not public and cannot confirm which SynthID detector is deployed. A preprint, not yet reviewed.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A watermark's wrong alarms fall on people."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Nghi Dao, Xiaoyu Wu, Zhiwei Steven Wu and Adam Block show that existing watermarks often fail to achieve their advertised control over false positive rates.",
+   "who": "the authors, on arXiv",
+   "status": "said",
+   "sources": [
+    "abs"
+   ]
+  },
+  {
+   "text": "The authors write that SynthID, deployed by Google and adapted by Anthropic, and textGrain, deployed by OpenAI, fail to provide the intended false positive control, so a significant rate of content is incorrectly flagged as AI-generated.",
+   "who": "the authors",
+   "status": "said",
+   "sources": [
+    "abs"
+   ]
+  },
+  {
+   "text": "The authors write that on Python code every key of the deployed SynthID detector fails, and that deployed textGrain keys can have false positive rates more than twice the advertised rate on several datasets.",
+   "who": "the authors",
+   "status": "said",
+   "sources": [
+    "html"
+   ]
+  },
+  {
+   "text": "The authors write that watermarks should be used with caution in high-stakes settings where a false positive is costly.",
+   "who": "the authors",
+   "status": "said",
+   "sources": [
+    "abs"
+   ]
+  },
+  {
+   "text": "The authors write that they had to reimplement textGrain because its detector is not public, that they cannot confirm which SynthID detector is deployed, and that they had no access to deployment data.",
+   "who": "the authors",
+   "status": "said",
+   "sources": [
+    "html"
+   ]
+  },
+  {
+   "text": "OpenAI's textGrain paper says its test's conditional false positive rate is alpha under its stated assumptions.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "tg"
+   ]
+  },
+  {
+   "text": "A false positive rate is the share of actual negatives that a test wrongly marks as positive.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wfpr"
+   ]
+  },
+  {
+   "text": "How often real people's writing is wrongly flagged in deployment has not been measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "html"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "abs",
+   "url": "https://arxiv.org/abs/2611.41706",
+   "publisher": "arXiv (Dao, Wu, Wu, Block)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "html",
+   "url": "https://arxiv.org/html/2611.41706v1",
+   "publisher": "arXiv (Dao, Wu, Wu, Block), full text",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "tg",
+   "url": "https://cdn.openai.com/pdf/e9508624-d767-41b6-a26d-e34ca798ada6/textgrain-entropy-calibrated-watermarking-for-language-model-text.pdf",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-01"
+  },
+  {
+   "id": "wfpr",
+   "url": "https://en.wikipedia.org/wiki/False_positive_rate",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "A response from Google, OpenAI or Anthropic"
+ ],
+ "would_change": [
+  "The deployed detectors measured on real traffic holding their advertised rate."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

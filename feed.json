@@ -45,6 +45,636 @@
  },
  "items": [
   {
+   "id": "watermarks-false-flags",
+   "title": "Watermarks that mark AI text flag human writing more often than advertised, a paper finds",
+   "content_text": "Nghi Dao, Xiaoyu Wu, Zhiwei Steven Wu and Adam Block report on arXiv that deployed text watermarks, Google's SynthID (adapted by Anthropic for Claude) and OpenAI's textGrain, fail to hold the false positive rate they advertise, so human writing is wrongly flagged as AI-generated; on Python code every key of the SynthID detector they tested failed. They rebuilt textGrain because its detector is not public and cannot confirm which SynthID detector is deployed. A preprint, not yet reviewed.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "watermarks-false-flags",
+    "title": "Watermarks that mark AI text flag human writing more often than advertised, a paper finds",
+    "date": "2026-12-01",
+    "summary": "Nghi Dao, Xiaoyu Wu, Zhiwei Steven Wu and Adam Block report on arXiv that deployed text watermarks, Google's SynthID (adapted by Anthropic for Claude) and OpenAI's textGrain, fail to hold the false positive rate they advertise, so human writing is wrongly flagged as AI-generated; on Python code every key of the SynthID detector they tested failed. They rebuilt textGrain because its detector is not public and cannot confirm which SynthID detector is deployed. A preprint, not yet reviewed.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A watermark's wrong alarms fall on people."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Nghi Dao, Xiaoyu Wu, Zhiwei Steven Wu and Adam Block show that existing watermarks often fail to achieve their advertised control over false positive rates.",
+      "who": "the authors, on arXiv",
+      "status": "said",
+      "sources": [
+       "abs"
+      ]
+     },
+     {
+      "text": "The authors write that SynthID, deployed by Google and adapted by Anthropic, and textGrain, deployed by OpenAI, fail to provide the intended false positive control, so a significant rate of content is incorrectly flagged as AI-generated.",
+      "who": "the authors",
+      "status": "said",
+      "sources": [
+       "abs"
+      ]
+     },
+     {
+      "text": "The authors write that on Python code every key of the deployed SynthID detector fails, and that deployed textGrain keys can have false positive rates more than twice the advertised rate on several datasets.",
+      "who": "the authors",
+      "status": "said",
+      "sources": [
+       "html"
+      ]
+     },
+     {
+      "text": "The authors write that watermarks should be used with caution in high-stakes settings where a false positive is costly.",
+      "who": "the authors",
+      "status": "said",
+      "sources": [
+       "abs"
+      ]
+     },
+     {
+      "text": "The authors write that they had to reimplement textGrain because its detector is not public, that they cannot confirm which SynthID detector is deployed, and that they had no access to deployment data.",
+      "who": "the authors",
+      "status": "said",
+      "sources": [
+       "html"
+      ]
+     },
+     {
+      "text": "OpenAI's textGrain paper says its test's conditional false positive rate is alpha under its stated assumptions.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "tg"
+      ]
+     },
+     {
+      "text": "A false positive rate is the share of actual negatives that a test wrongly marks as positive.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wfpr"
+      ]
+     },
+     {
+      "text": "How often real people's writing is wrongly flagged in deployment has not been measured.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "html"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "abs",
+      "url": "https://arxiv.org/abs/2611.41706",
+      "publisher": "arXiv (Dao, Wu, Wu, Block)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "html",
+      "url": "https://arxiv.org/html/2611.41706v1",
+      "publisher": "arXiv (Dao, Wu, Wu, Block), full text",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "tg",
+      "url": "https://cdn.openai.com/pdf/e9508624-d767-41b6-a26d-e34ca798ada6/textgrain-entropy-calibrated-watermarking-for-language-model-text.pdf",
+      "publisher": "OpenAI",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-01"
+     },
+     {
+      "id": "wfpr",
+      "url": "https://en.wikipedia.org/wiki/False_positive_rate",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "A response from Google, OpenAI or Anthropic"
+    ],
+    "would_change": [
+     "The deployed detectors measured on real traffic holding their advertised rate."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "squashfs-ai-review-fatigue",
+   "title": "The author of Squashfs says AI reviewers' fault-finding on Linux is exhausting",
+   "content_text": "Phillip Lougher, who wrote and maintains Squashfs, sent 23 kernel fixes inspired by a spate of AI-generated code reports. When Andrew Morton ran them through Claude Fable, Lougher replied that the AI-assisted ability to find fault in everything is exhausting, that two AI reviewers pulled in opposite directions, and that he was almost at the point of resigning. His next version was meant to stop Google's Sashiko reviewer from complaining; Morton took it on 25 November. The thread is from 22 to 25 November and reached Hacker News on 1 December.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "squashfs-ai-review-fatigue",
+    "title": "The author of Squashfs says AI reviewers' fault-finding on Linux is exhausting",
+    "date": "2026-12-01",
+    "summary": "Phillip Lougher, who wrote and maintains Squashfs, sent 23 kernel fixes inspired by a spate of AI-generated code reports. When Andrew Morton ran them through Claude Fable, Lougher replied that the AI-assisted ability to find fault in everything is exhausting, that two AI reviewers pulled in opposite directions, and that he was almost at the point of resigning. His next version was meant to stop Google's Sashiko reviewer from complaining; Morton took it on 25 November. The thread is from 22 to 25 November and reached Hacker News on 1 December.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "AI reviewers find faults faster than one maintainer can answer them."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Phillip Lougher's 23-patch Squashfs set says it was inspired by the recent spate of AI generated code reports, and that four of the patches directly fix AI reported issues.",
+      "who": "Phillip Lougher, on the Linux kernel mailing list",
+      "status": "said",
+      "sources": [
+       "v3"
+      ]
+     },
+     {
+      "text": "Andrew Morton wrote that he fed the patch set into Claude Fable, which said a bunch of stuff that looked very optional, and that one blooper was worth fixing.",
+      "who": "Andrew Morton, quoted in Phillip Lougher's reply",
+      "status": "said",
+      "sources": [
+       "r1"
+      ]
+     },
+     {
+      "text": "Phillip Lougher replied that the AI assisted ability to find fault in everything is exhausting, and that one AI complained about a check another AI had asked him to add.",
+      "who": "Phillip Lougher",
+      "status": "said",
+      "sources": [
+       "r1"
+      ]
+     },
+     {
+      "text": "Phillip Lougher wrote that he was almost at the point of resigning from Linux kernel Squashfs maintenance, and asked Andrew Morton not to handle Squashfs from then on.",
+      "who": "Phillip Lougher",
+      "status": "said",
+      "sources": [
+       "r1"
+      ]
+     },
+     {
+      "text": "Phillip Lougher's fourth version says it is meant to see whether the issues Sashiko AI reported have been dealt with in a way that stops the AI from complaining.",
+      "who": "Phillip Lougher",
+      "status": "said",
+      "sources": [
+       "v4"
+      ]
+     },
+     {
+      "text": "Andrew Morton took the fourth version into his tree on 25 November, and wrote that the only way to get a Sashiko review is to copy a mailing list, because Sashiko is already costing Google a ton of money.",
+      "who": "Andrew Morton",
+      "status": "said",
+      "sources": [
+       "a2"
+      ]
+     },
+     {
+      "text": "Linus Torvalds has said the kernel has two AI problems: AI finds real bugs in a large codebase, which adds work for overworked maintainers, and people use AI to write patches without understanding the code.",
+      "who": "Linus Torvalds, quoted by The Register (Steven J. Vaughan-Nichols)",
+      "status": "said",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "Whether AI reviewers save maintainers work or add to it has not been measured.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "reg"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "v3",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22008.html",
+      "publisher": "Linux kernel mailing list (Phillip Lougher)",
+      "kind": "primary",
+      "published": "2026-11-22",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "r1",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "publisher": "Linux kernel mailing list (Phillip Lougher)",
+      "kind": "primary",
+      "published": "2026-11-23",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "v4",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.3/03101.html",
+      "publisher": "Linux kernel mailing list (Phillip Lougher)",
+      "kind": "primary",
+      "published": "2026-11-24",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "a2",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.3/03478.html",
+      "publisher": "Linux kernel mailing list (Andrew Morton)",
+      "kind": "primary",
+      "published": "2026-11-25",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "reg",
+      "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "publisher": "The Register (Steven J. Vaughan-Nichols)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "Any reply from Andrew Morton to the request that he stop handling Squashfs"
+    ],
+    "would_change": [
+     "Lougher stepping down, or the fifth version landing without further AI complaints."
+    ],
+    "trend": {
+     "hn": 42,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "rtx-spark-linux-experimental",
+   "title": "Nvidia offers experimental Linux on its RTX Spark AI laptops, and a test finds it slow when plugged in",
+   "content_text": "Nvidia says two experimental Linux distributions, Canonical's Ubuntu and Omarchy, are available for feedback on RTX Spark laptops, with compatibility that may vary, and that its Sync app now joins up to eight DGX Spark systems to run Meta's 816-billion-parameter Muse Spark Open locally. A MindStudio hands-on test found native Linux on an MSI RTX Spark laptop ran GPT-OSS-120B at 13.9 tokens a second plugged in, against 65.4 on Windows, and blames a Windows-only power controller with an encrypted power table.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "rtx-spark-linux-experimental",
+    "title": "Nvidia offers experimental Linux on its RTX Spark AI laptops, and a test finds it slow when plugged in",
+    "date": "2026-12-01",
+    "summary": "Nvidia says two experimental Linux distributions, Canonical's Ubuntu and Omarchy, are available for feedback on RTX Spark laptops, with compatibility that may vary, and that its Sync app now joins up to eight DGX Spark systems to run Meta's 816-billion-parameter Muse Spark Open locally. A MindStudio hands-on test found native Linux on an MSI RTX Spark laptop ran GPT-OSS-120B at 13.9 tokens a second plugged in, against 65.4 on Windows, and blames a Windows-only power controller with an encrypted power table.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Linux reaches Nvidia's AI laptops, slowly."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Nvidia says the first experimental Linux distributions for RTX Spark, Canonical's Ubuntu and Omarchy's agentic-first OS, are available for feedback, and that compatibility may vary by device and workload.",
+      "who": "Nvidia",
+      "status": "read",
+      "sources": [
+       "nv"
+      ]
+     },
+     {
+      "text": "Nvidia says its Sync app now clusters up to eight DGX Spark systems, which can run Meta's 816-billion-parameter Muse Spark Open locally.",
+      "who": "Nvidia",
+      "status": "read",
+      "sources": [
+       "nv"
+      ]
+     },
+     {
+      "text": "MindStudio writes that much of the AI tooling ecosystem, including vLLM and SGLang, is built Linux-first.",
+      "who": "MindStudio",
+      "status": "said",
+      "sources": [
+       "ms"
+      ]
+     },
+     {
+      "text": "In MindStudio's test, GPT-OSS-120B ran at 65.4 tokens per second on Windows and 13.9 on native Linux on the same MSI RTX Spark laptop, plugged in.",
+      "who": "MindStudio",
+      "status": "said",
+      "sources": [
+       "ms"
+      ]
+     },
+     {
+      "text": "MindStudio attributes the slowdown to a Windows-only Nvidia platform controller whose firmware power table is encrypted, and says a real fix depends on Nvidia.",
+      "who": "MindStudio",
+      "status": "said",
+      "sources": [
+       "ms"
+      ]
+     },
+     {
+      "text": "Whether Nvidia will bring the power controller to Linux is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "ms"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "nv",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "publisher": "Nvidia (Gerardo Delgado)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "ms",
+      "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop/",
+      "publisher": "MindStudio",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "A second measurement of Linux on an RTX Spark laptop"
+    ],
+    "would_change": [
+     "Nvidia shipping a Linux power controller, or a test plugged in at Windows speed."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": [
+     {
+      "story": "omarchy-4-5",
+      "why": "Omarchy 4.5 brought the first AArch64 support for Nvidia's N1X laptops, which Nvidia now lists as one of two experimental Linux builds for RTX Spark."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nvidia-nemotron-4",
+   "title": "Nvidia announces Nemotron 4, its next family of open models, and says open models are a long-term commitment",
+   "content_text": "Nvidia announced Nemotron 4, an open-weight family for coding and agents in three sizes; the first, Super, is expected early next year. Kari Briski called open models a long-term commitment, CNBC reports; Nvidia has said over $100 billion of computing commitments over five years go increasingly to training open models, and in September it announced plans to buy Hugging Face. CNBC notes lawmakers target open models because some of the best are Chinese.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "nvidia-nemotron-4",
+    "title": "Nvidia announces Nemotron 4, its next family of open models, and says open models are a long-term commitment",
+    "date": "2026-12-01",
+    "summary": "Nvidia announced Nemotron 4, an open-weight family for coding and agents in three sizes; the first, Super, is expected early next year. Kari Briski called open models a long-term commitment, CNBC reports; Nvidia has said over $100 billion of computing commitments over five years go increasingly to training open models, and in September it announced plans to buy Hugging Face. CNBC notes lawmakers target open models because some of the best are Chinese.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "The largest AI chip maker bets on models anyone can download."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Nvidia announced new open-weight models, including Nemotron 4, its latest frontier model for coding and agents, CNBC reports.",
+      "who": "CNBC (Kif Leswing)",
+      "status": "said",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Open weights are the publicly released learned parameters of a trained artificial intelligence model, principally its weights and biases.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wow"
+      ]
+     },
+     {
+      "text": "Nemotron 4 Super, the first model in the Nemotron 4 family, is designed for long-running coding and enterprise knowledge work agents and is expected to be available early next year, Nvidia says.",
+      "who": "Nvidia",
+      "status": "said",
+      "sources": [
+       "nv"
+      ]
+     },
+     {
+      "text": "Kari Briski, Nvidia's vice president for generative AI software, said open models are a long-term commitment for Nvidia, CNBC reports.",
+      "who": "CNBC",
+      "status": "said",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Nvidia said on its earnings call that it had over $100 billion in commitments for its own data center and cloud capacity in the next five years, increasingly to train open models, CNBC reports.",
+      "who": "CNBC",
+      "status": "said",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Nvidia announced plans in September to buy Hugging Face for nearly $13 billion, CNBC reports.",
+      "who": "CNBC",
+      "status": "said",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Open models have become a target of lawmakers and regulators because some of the best were made by Chinese companies, and security professionals worry they could be used for hacking or open security holes, CNBC reports.",
+      "who": "CNBC",
+      "status": "said",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "How Nemotron 4 compares with the closed models is not known until it is released.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "nv"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "publisher": "CNBC (Kif Leswing)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "nv",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "publisher": "Nvidia (Gerardo Delgado)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "wow",
+      "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "Nvidia's own Nemotron 4 announcement page"
+    ],
+    "would_change": [
+     "Nemotron 4 Super slipping past early 2027, or released under a closed licence."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "cisa-agentic-offensive-frameworks",
+   "title": "CISA warns that attackers use AI attack frameworks against US agencies, with old tricks run faster",
+   "content_text": "CISA says it has responded to numerous incidents in which attackers used agentic offensive frameworks, AI-driven tools such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, against federal civilian agencies, state and local governments and critical infrastructure. It says they change neither the tactics nor the weaknesses targeted, only the speed and scale, and urges the usual defences. Bleeping Computer adds the FBI's finding that some ARTEX intrusions reached privileged access in under three hours.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "cisa-agentic-offensive-frameworks",
+    "title": "CISA warns that attackers use AI attack frameworks against US agencies, with old tricks run faster",
+    "date": "2026-12-01",
+    "summary": "CISA says it has responded to numerous incidents in which attackers used agentic offensive frameworks, AI-driven tools such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, against federal civilian agencies, state and local governments and critical infrastructure. It says they change neither the tactics nor the weaknesses targeted, only the speed and scale, and urges the usual defences. Bleeping Computer adds the FBI's finding that some ARTEX intrusions reached privileged access in under three hours.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "The US cyber agency says AI attack kits are here, and the old defences still apply."
+     }
+    ],
+    "claims": [
+     {
+      "text": "CISA has observed cyber threat actors using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI to increase the speed and scale of intrusions.",
+      "who": "CISA",
+      "status": "read",
+      "sources": [
+       "cisa"
+      ]
+     },
+     {
+      "text": "CISA describes agentic offensive frameworks as large language model driven offensive frameworks that use agents to automate stages of offensive cyber activities.",
+      "who": "CISA",
+      "status": "read",
+      "sources": [
+       "cisa"
+      ]
+     },
+     {
+      "text": "As of November 2026, CISA has observed and responded to numerous incidents involving these frameworks across federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure organizations.",
+      "who": "CISA",
+      "status": "read",
+      "sources": [
+       "cisa"
+      ]
+     },
+     {
+      "text": "CISA says these frameworks do not change the tactics attackers use or the vulnerabilities they target, but let them operate at greater speed and scale.",
+      "who": "CISA",
+      "status": "read",
+      "sources": [
+       "cisa"
+      ]
+     },
+     {
+      "text": "CISA urges organizations to limit internet-facing assets, patch promptly, adopt phishing-resistant multifactor authentication, use least privilege and segment networks.",
+      "who": "CISA",
+      "status": "read",
+      "sources": [
+       "cisa"
+      ]
+     },
+     {
+      "text": "The FBI warned that with ARTEX some intrusions progressed from initial targeting to privileged access in under three hours, Bleeping Computer reports.",
+      "who": "Bleeping Computer (Sergiu Gatlan)",
+      "status": "said",
+      "sources": [
+       "bc"
+      ]
+     },
+     {
+      "text": "Under the principle of least privilege, each user, program or process must be able to access only the information and resources necessary for its legitimate purpose.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wlp"
+      ]
+     },
+     {
+      "text": "How many incidents CISA has handled is not given: it says numerous.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "cisa"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "cisa",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "publisher": "CISA",
+      "kind": "primary",
+      "published": "2026-11-30",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "bc",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "publisher": "Bleeping Computer (Sergiu Gatlan)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "wlp",
+      "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "The FBI flash on ARTEX itself"
+    ],
+    "would_change": [
+     "A count of incidents, or a finding that the frameworks used new techniques."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "steam-next-fest-cancelled",
    "title": "Valve cancels February's Steam Next Fest as a surge of new games swamps its review; reporters point to AI",
    "content_text": "Valve cancelled the February 2027 Steam Next Fest, citing a substantial increase in games, demos and new developer sign-ups that has delayed its review process; it is hiring staff and building tools, aiming for June. Valve does not mention AI. Ars Technica's Kyle Orland calls AI the elephant in the room, citing a Reddit count of just over 40% of 2026 Steam releases carrying an AI disclosure and SteamDB's 3,765 releases in October 2026 against about 2,000 a year earlier.",
