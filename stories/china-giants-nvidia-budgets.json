@@ -1,0 +1,78 @@
+{
+ "id": "china-giants-nvidia-budgets",
+ "title": "Tencent, Alibaba and ByteDance move part of their 2027 Nvidia budgets to Chinese chips, Reuters reports from four unnamed people",
+ "date": "2026-12-02",
+ "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to Chinese alternatives, Reuters reports through the South China Morning Post, citing four people familiar with the matter, after the US last month tightened Chinese companies' remote access to Nvidia computing in overseas data centres. In October, Reuters reported the three had ordered more than $35 billion of Nvidia chips. The companies' own word was not read.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "US rules push China's biggest AI buyers toward home-grown chips."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives, according to four people familiar with the matter.",
+   "who": "Reuters, via the South China Morning Post",
+   "status": "said",
+   "sources": [
+    "scmp"
+   ]
+  },
+  {
+   "text": "The US Commerce Department last month tightened restrictions on Chinese companies' remote access to cutting-edge Nvidia computing at overseas data centres, mostly in Southeast Asia, which had been a workaround for Chinese AI developers.",
+   "who": "Reuters, via the South China Morning Post",
+   "status": "read",
+   "sources": [
+    "scmp"
+   ]
+  },
+  {
+   "text": "In October, Reuters reported that Alibaba, ByteDance and Tencent had together ordered more than $35 billion of Nvidia chips.",
+   "who": "Semafor, citing Reuters",
+   "status": "read",
+   "sources": [
+    "semafor"
+   ]
+  },
+  {
+   "text": "How much of the budgets moves, and to which chips, was not in the part of the report that was read; the companies' own statements were not read.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "scmp"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "scmp",
+   "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+   "publisher": "South China Morning Post (Reuters)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "semafor",
+   "url": "https://semafor.com/article/10/20/2026/chinese-tech-firms-purchase-more-than-35-billion-of-nvidia-chips-reuters",
+   "publisher": "Semafor (Brendan Ruberry)",
+   "kind": "report",
+   "published": "2026-10-20",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "The sums involved.",
+  "Statements from Tencent, Alibaba, ByteDance or Nvidia."
+ ],
+ "would_change": [
+  "A company denying the shift.",
+  "Nvidia's next China revenue figure."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

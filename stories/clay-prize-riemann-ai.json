@@ -1,0 +1,103 @@
+{
+ "id": "clay-prize-riemann-ai",
+ "title": "The Clay institute has not decided whether its $1 million Riemann prize can go to a proof made with Claude",
+ "date": "2026-12-02",
+ "summary": "The Clay Mathematics Institute's president, Martin Bridson, told the BBC the institute has not decided who could receive the $1 million Millennium Prize for the Riemann hypothesis, after Levent Alpöge, who works for Anthropic, said he proved it with an unreleased version of Claude. The prize rules written in 2018 require publication in a qualifying outlet, two years' wait and general acceptance first. Oxford's James Maynard called a proof no human fully understands slightly unsatisfying.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Who gets the credit, and the money, when an AI does most of a famous proof."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Martin Bridson, president of the Clay Mathematics Institute, told BBC News the institute has not decided whether or to whom it would award the $1 million prize for the Riemann hypothesis, once formal verification is complete, saying the rules were drawn up in a pre-AI era.",
+   "who": "Martin Bridson, via BBC News",
+   "status": "said",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "Levent Alpöge, who works for Anthropic, announced in November that he had used an unreleased version of Anthropic's Claude to prove the Riemann hypothesis, and has said the AI often outpaced him.",
+   "who": "BBC News",
+   "status": "read",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "The Clay institute's rules require a proposed solution to be published in a qualifying outlet, at least two years to pass after publication, and general acceptance in the mathematics community, before it will consider the solution; it does not accept direct submissions.",
+   "who": "Clay Mathematics Institute",
+   "status": "read",
+   "sources": [
+    "rules"
+   ]
+  },
+  {
+   "text": "The Riemann hypothesis is one of seven Millennium Prize Problems the institute named in 2000, with $1 million allocated to each.",
+   "who": "Clay Mathematics Institute",
+   "status": "read",
+   "sources": [
+    "mill"
+   ]
+  },
+  {
+   "text": "James Maynard, a Fields Medal winner at Oxford, told the BBC he was excited the problem was solved but found it slightly unsatisfying that it was a proof by AI that no human yet fully understands.",
+   "who": "James Maynard, via BBC News",
+   "status": "said",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "Whether the prize can go to a person, to a team, or to nobody when an AI did much of the work is not decided.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "bbc",
+    "rules"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+   "publisher": "BBC News (Joe Tidy)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "rules",
+   "url": "https://www.claymath.org/millennium-problems/rules/",
+   "publisher": "Clay Mathematics Institute",
+   "kind": "primary",
+   "published": "2018-09-26",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "mill",
+   "url": "https://www.claymath.org/millennium-problems/",
+   "publisher": "Clay Mathematics Institute",
+   "kind": "primary",
+   "read": "2026-12-02",
+   "published": null
+  }
+ ],
+ "to_find": [
+  "A statement from the Clay institute on its own site.",
+  "Where and when the proof is published in a qualifying outlet."
+ ],
+ "would_change": [
+  "The institute amending its rules for AI-assisted proofs.",
+  "A published decision on the prize."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

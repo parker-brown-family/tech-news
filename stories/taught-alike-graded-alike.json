@@ -1,0 +1,110 @@
+{
+ "id": "taught-alike-graded-alike",
+ "title": "Better AI models make the same mistakes because of the answer keys, teachers and graders people give them, a paper argues",
+ "date": "2026-12-02",
+ "summary": "A two-author preprint by Liang Yue and Eric A. Vance finds that when twelve frontier models agree against the MMLU test's answer key, the key is wrong on all 63 questions experts can settle; that AI judges pass their errors to the reward models trained on their labels; and that judges favour their own makers' models. Grading each model only with unrelated judges raised agreement with the human ranking from 0.19 to 0.69. Not yet peer reviewed; the authors say an error every model shares cannot be told from the truth without labels.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Shared AI mistakes may be ours: the tests, the teachers and the graders."
+  }
+ ],
+ "claims": [
+  {
+   "text": "When twelve frontier models from three labs agree against the MMLU test's answer key, the key is wrong on all 63 of those questions that experts or published sources can settle, the authors report.",
+   "who": "Liang Yue and Eric A. Vance",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "By the experts' corrected answer key, frontier models err no more alike than the best earlier models, 0.50 against 0.51.",
+   "who": "Liang Yue and Eric A. Vance",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "In an experiment where 144 reward models learn from the labels of twelve AI judges, every judge passed its errors to its students; the 142 public reward models of 17 developers err so alike that they count as 2.6 independent ones.",
+   "who": "Liang Yue and Eric A. Vance",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "Judges favour their own makers' models on a public leaderboard; grading each model only with judges unrelated to it raised the rank correlation with the human order from 0.19 to 0.69.",
+   "who": "Liang Yue and Eric A. Vance",
+   "status": "read",
+   "sources": [
+    "paper",
+    "html"
+   ]
+  },
+  {
+   "text": "The authors write that without labels, an error that every model shares cannot be told apart from the truth.",
+   "who": "Liang Yue and Eric A. Vance",
+   "status": "read",
+   "sources": [
+    "html"
+   ]
+  },
+  {
+   "text": "The paper is a preprint posted on 1 December and has not been peer reviewed.",
+   "who": "arXiv",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "An LLM judge is an AI model that grades other models' answers in place of a person; in the paper, twelve such judges label the same 15,000 pairs of chatbot responses that reward models then learn from.",
+   "who": "Liang Yue and Eric A. Vance",
+   "status": "read",
+   "sources": [
+    "html"
+   ]
+  },
+  {
+   "text": "Whether model makers and leaderboards change how they grade in response is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "paper"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "paper",
+   "url": "https://arxiv.org/abs/2612.02380",
+   "publisher": "arXiv (Liang Yue, Eric A. Vance)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "html",
+   "url": "https://arxiv.org/html/2612.02380v1",
+   "publisher": "arXiv (Liang Yue, Eric A. Vance)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "An outside reading of the paper by evaluation researchers.",
+  "Whether leaderboards adopt recusal."
+ ],
+ "would_change": [
+  "A replication finding frontier models err alike even by a corrected key."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

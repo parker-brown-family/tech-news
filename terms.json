@@ -418,6 +418,62 @@
    "source": {"title": "CAR T cell (Wikipedia)", "url": "https://en.wikipedia.org/wiki/CAR_T_cell"},
    "see": [],
    "used_in": ["cellgemma-car-t"]
+  },
+  {
+   "id": "llm-as-a-judge",
+   "term": "LLM as a judge",
+   "aka": [
+    "AI judge",
+    "LLM judge"
+   ],
+   "says": "Using one AI language model to grade the answers of another, in place of a person, to score tests, rank models or produce the labels a new model learns from.",
+   "use_when": "A story is about how AI models are tested, ranked or trained from another model's verdicts.",
+   "not": "Not an AI in a courtroom. And a judge's verdict is not ground truth: it carries the judge's own mistakes and tastes.",
+   "source": {
+    "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes (arXiv)",
+    "url": "https://arxiv.org/abs/2612.02380"
+   },
+   "see": [],
+   "used_in": [
+    "taught-alike-graded-alike"
+   ]
+  },
+  {
+   "id": "millennium-prize-problems",
+   "term": "Millennium Prize Problems",
+   "aka": [
+    "Millennium Prize"
+   ],
+   "says": "Seven famous unsolved problems in mathematics named by the Clay Mathematics Institute in 2000, with $1 million set aside for the solution of each.",
+   "use_when": "A story is about a claimed solution to one of the seven, or about the prize itself.",
+   "not": "Not paid on announcement: the institute's rules require publication, two years' wait and general acceptance by mathematicians first.",
+   "source": {
+    "title": "The Millennium Prize Problems (Clay Mathematics Institute)",
+    "url": "https://www.claymath.org/millennium-problems/"
+   },
+   "see": [],
+   "used_in": [
+    "clay-prize-riemann-ai"
+   ]
+  },
+  {
+   "id": "vector-graphics",
+   "term": "Vector graphics (SVG)",
+   "aka": [
+    "SVG",
+    "vector image"
+   ],
+   "says": "A picture stored as points, lines and curves described in numbers, rather than as a grid of coloured dots, so it can be enlarged without blurring and edited shape by shape. SVG is the common file format for them.",
+   "use_when": "A story is about turning photos or scans into editable drawings, logos or diagrams.",
+   "not": "Not a photograph: fine texture and shading are approximated by shapes, so a vector copy can lose detail.",
+   "source": {
+    "title": "Vector graphics (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vector_graphics"
+   },
+   "see": [],
+   "used_in": [
+    "baidu-unlimited-svg"
+   ]
   }
- ]
+]
 }

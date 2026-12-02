@@ -1,0 +1,109 @@
+{
+ "id": "baidu-unlimited-svg",
+ "title": "Baidu releases Unlimited-SVG, an open model that redraws a picture as an editable drawing",
+ "date": "2026-12-02",
+ "summary": "Baidu's ERNIE multimodal team released Unlimited-SVG on Hugging Face on 1 December under the MIT licence: a model that redraws any image as SVG, a drawing made of shapes and lines that can be edited, using about half a billion parameters per step and runnable on one NVIDIA GPU. A Hacker News commenter found it is built on DeepSeek-OCR, whose decoder is where the small active size comes from; a tester praised it on charts but noted an error rate on small words.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Pictures into editable drawings, on a home graphics card."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Baidu released Unlimited-SVG on 1 December, a multimodal model that redraws any image as a structured, editable SVG, under the MIT licence on Hugging Face.",
+   "who": "Baidu",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Baidu says it activates about 0.5 billion parameters per token, is built on DeepSeek-OCR, and runs on x86-64 Linux with an NVIDIA GPU; its weights are about 6.7 GB in BF16.",
+   "who": "Baidu",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Baidu says it sustains real-time generation past 10,000 tokens, making complex SVG conversion practical on a compact local model rather than frontier APIs.",
+   "who": "Baidu",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "A Hacker News commenter checked its configuration and said it is essentially a fine-tune of DeepSeek-OCR, and that the half-billion active parameters are that model's decoder, not something new.",
+   "who": "Hacker News commenter",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "Another commenter who tested it on a book of complicated charts called it better and faster than having Claude redraw them, but said it has an error rate on small words.",
+   "who": "Hacker News commenter",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "SVG is vector graphics: a picture stored as points, lines and curves rather than pixels, so it can be resized and edited.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wiki"
+   ]
+  },
+  {
+   "text": "How often Unlimited-SVG gets text and fine detail wrong has not been measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "hn"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "publisher": "Baidu (ERNIE Multimodal Team)",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "hn",
+   "url": "https://news.ycombinator.com/item?id=50725676",
+   "publisher": "Hacker News",
+   "kind": "critic",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Vector_graphics",
+   "publisher": "Wikipedia",
+   "kind": "primary",
+   "read": "2026-12-02",
+   "published": null
+  }
+ ],
+ "to_find": [
+  "A published benchmark against other image-to-SVG tools.",
+  "Whether it runs on non-NVIDIA hardware."
+ ],
+ "would_change": [
+  "A measured error rate on text and fine detail."
+ ],
+ "trend": {
+  "hn": 27,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

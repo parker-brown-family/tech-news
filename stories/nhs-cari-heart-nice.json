@@ -1,0 +1,109 @@
+{
+ "id": "nhs-cari-heart-nice",
+ "title": "England's health assessor lets the NHS use an AI heart-risk reading of CT scans, and says it is not yet shown to prevent heart attacks",
+ "date": "2026-12-02",
+ "summary": "NICE published guidance on 2 December letting the NHS use CaRi-Heart, an AI reading of inflammation around the heart's arteries on a CT scan, routinely for adults whose scan shows no blocked arteries, and for those with blockages only while more evidence is gathered over three years. The Guardian reports Oxford figures projecting thousands fewer deaths. NICE itself says there is no direct evidence that management guided by the test reduces heart attacks or strokes.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An AI test enters routine NHS care, with its benefit still to be shown."
+  }
+ ],
+ "claims": [
+  {
+   "text": "NICE's guidance, published 2 December 2026, says CaRi-Heart can be used to support heart-risk assessment for adults with suspected coronary artery disease when a CT coronary angiography shows no obstructive disease, routinely and paid for from core NHS funding.",
+   "who": "NICE",
+   "status": "read",
+   "sources": [
+    "nice"
+   ]
+  },
+  {
+   "text": "For people whose scan shows obstructive disease, NICE says CaRi-Heart can be used only during a three-year evidence generation period, after which NICE will review it.",
+   "who": "NICE",
+   "status": "read",
+   "sources": [
+    "nice"
+   ]
+  },
+  {
+   "text": "CaRi-Heart measures inflammation around the coronary arteries on a CT image, which standard reporting does not measure, and gives a personalised risk score.",
+   "who": "NICE",
+   "status": "read",
+   "sources": [
+    "nice"
+   ]
+  },
+  {
+   "text": "NICE says there is no direct evidence that using CaRi-Heart to guide management reduces cardiovascular events, and that a low result should not be used to reduce or stop preventive treatment.",
+   "who": "NICE",
+   "status": "read",
+   "sources": [
+    "nice"
+   ]
+  },
+  {
+   "text": "The Guardian reports University of Oxford figures suggesting 129 fewer cardiac deaths for every 5,000 people whose scans are analysed, and that about 300,000 cardiac CT scans are done in England each year.",
+   "who": "The Guardian (Andrew Gregory)",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "NICE's 2023 guidance on CaRi-Heart has been replaced by this one.",
+   "who": "NICE",
+   "status": "read",
+   "sources": [
+    "old"
+   ]
+  },
+  {
+   "text": "Whether the projected reduction in deaths happens is not measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "nice",
+    "guardian"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nice",
+   "url": "https://www.nice.org.uk/guidance/htg788/chapter/1-Recommendations",
+   "publisher": "NICE",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+   "publisher": "The Guardian (Andrew Gregory)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "old",
+   "url": "https://www.nice.org.uk/guidance/htg663",
+   "publisher": "NICE",
+   "kind": "primary",
+   "published": "2023-03-09",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "Results of the three-year evidence generation."
+ ],
+ "would_change": [
+  "Direct evidence that CaRi-Heart-guided care reduces heart attacks."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

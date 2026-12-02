@@ -50,6 +50,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 1 December 2026:** [Character.ai’s chats go to auction with a $10 million opening bid](stories/character-ai-auction-bid.json) · [OpenAI’s Astra models break into the UK’s hardest test network](stories/aisi-zero-energy-range.json) · [Amazon releases Ergo, its first open-weight model](stories/amazon-ergo-open-weights.json) · [DeepMind’s CellGemma picks drugs that help CAR T cells kill resistant cancer cells, in the lab](stories/cellgemma-car-t.json) · [Caveling-2-Mini, a small open model retrained to think less](stories/caveling-2-mini.json)
 
+**Morning, 2 December 2026:** [The Clay institute has not decided whether its Riemann prize can go to a proof made with Claude](stories/clay-prize-riemann-ai.json) · [Shared AI mistakes come from the answer keys, teachers and graders, a paper argues](stories/taught-alike-graded-alike.json) · [Tencent, Alibaba and ByteDance move part of their Nvidia budgets to Chinese chips, Reuters reports](stories/china-giants-nvidia-budgets.json) · [The NHS may use an AI heart-risk reading of CT scans, not yet shown to prevent heart attacks](stories/nhs-cari-heart-nice.json) · [Baidu’s open model redraws pictures as editable drawings](stories/baidu-unlimited-svg.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.
