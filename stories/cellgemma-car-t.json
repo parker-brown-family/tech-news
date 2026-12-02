@@ -1,0 +1,126 @@
+{
+ "id": "cellgemma-car-t",
+ "title": "DeepMind’s open CellGemma predicts how cells react to drugs, and its picks helped CAR T cells kill resistant cancer cells in the lab",
+ "date": "2026-12-01",
+ "summary": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, gene changes and immune signals, small enough for one workstation GPU. With University of Pennsylvania partners it screened about 20,000 genes and 15,000 drugs; drugs it ranked raised a target on thyroid cancer cell lines so CAR T cells could kill them. The authors say this was in lab cell lines only, and effects on healthy tissue still need work.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An open model narrows the drugs worth testing, in a lab dish so far."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Google DeepMind released CellGemma, an open model under the Apache 2.0 licence that predicts how human cells respond to drugs, genetic changes and immune signals.",
+   "who": "Google DeepMind",
+   "status": "read",
+   "sources": [
+    "blog",
+    "hf"
+   ]
+  },
+  {
+   "text": "CellGemma was trained on more than 564 million cell states and is small enough to run on a single modern workstation GPU, DeepMind says.",
+   "who": "Google DeepMind",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "With academic partners at the University of Pennsylvania, DeepMind used CellGemma to run over a million virtual simulations across about 20,000 human genes and 15,000 drugs, looking for ways to raise GPNMB on tumor cells.",
+   "who": "Google DeepMind",
+   "status": "read",
+   "sources": [
+    "blog",
+    "report"
+   ]
+  },
+  {
+   "text": "Several drugs CellGemma prioritised raised GPNMB on thyroid cancer cell lines, and pretreated tumor cells were eliminated by GPNMB CAR T cells, which alone could not clear them.",
+   "who": "Google DeepMind",
+   "status": "read",
+   "sources": [
+    "blog",
+    "report"
+   ]
+  },
+  {
+   "text": "The authors write that the experiments were done in established tumor cell lines, leaving activity in more complex tumor and immune environments to be established.",
+   "who": "Wang, Mahmoudieh, Baker, Azizi and colleagues",
+   "status": "read",
+   "sources": [
+    "report"
+   ]
+  },
+  {
+   "text": "The authors write that further work is needed on how the drugs affect healthy tissues, where raising the target could make CAR T cells attack healthy cells.",
+   "who": "Wang, Mahmoudieh, Baker, Azizi and colleagues",
+   "status": "read",
+   "sources": [
+    "report"
+   ]
+  },
+  {
+   "text": "CAR T cell therapy takes a patient’s T cells, engineers them to recognise a target on cancer cells, and puts them back to attack the tumor.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wcart"
+   ]
+  },
+  {
+   "text": "Whether any of these drugs helps a patient has not been tested.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "blog",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "publisher": "Google DeepMind",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "report",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "publisher": "Google DeepMind and University of Pennsylvania (Wang, Mahmoudieh et al.)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/google/cellgemma-e4b",
+   "publisher": "Hugging Face (Google)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "wcart",
+   "url": "https://en.wikipedia.org/wiki/CAR_T_cell",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "Outside scientists’ reading of the report.",
+  "Tests beyond cell lines."
+ ],
+ "would_change": [
+  "The same drugs working in animal models without harming healthy tissue, or failing to."
+ ],
+ "trend": {
+  "hn": 208,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

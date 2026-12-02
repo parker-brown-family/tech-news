@@ -48,6 +48,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 1 December 2026:** [Squashfs’s author says AI reviewers’ fault-finding is exhausting](stories/squashfs-ai-review-fatigue.json) · [Watermarks for AI text flag human writing more often than advertised, a paper finds](stories/watermarks-false-flags.json) · [Nvidia announces Nemotron 4 and calls open models a long-term commitment](stories/nvidia-nemotron-4.json) · [CISA warns of AI attack frameworks against US agencies](stories/cisa-agentic-offensive-frameworks.json) · [Nvidia offers experimental Linux on its AI laptops, and a test finds it slow plugged in](stories/rtx-spark-linux-experimental.json)
 
+**Evening, 1 December 2026:** [Character.ai’s chats go to auction with a $10 million opening bid](stories/character-ai-auction-bid.json) · [OpenAI’s Astra models break into the UK’s hardest test network](stories/aisi-zero-energy-range.json) · [Amazon releases Ergo, its first open-weight model](stories/amazon-ergo-open-weights.json) · [DeepMind’s CellGemma picks drugs that help CAR T cells kill resistant cancer cells, in the lab](stories/cellgemma-car-t.json) · [Caveling-2-Mini, a small open model retrained to think less](stories/caveling-2-mini.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

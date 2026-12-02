@@ -1,0 +1,136 @@
+{
+ "id": "character-ai-auction-bid",
+ "title": "Character.ai’s chats go to auction with a $10 million opening bid from a buyer whose backers are kept private",
+ "date": "2026-12-01",
+ "summary": "New since the states objected: under the proposed deal, Smirks and Pangs Acquisition LLC would pay $10 million for Character.ai’s platform and the data of about 21 million US accounts, including IP addresses, location metadata and internal risk scores, and collect $350,000 if outbid. Character.ai asked the court to keep the bidder’s financial sponsor confidential. 42 attorneys general ask the court to reject the bidder and leave children’s chats out.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "What the buyer of a failed chatbot gets, and what it does not have to promise."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Character.ai, the bankrupt chatbot company, plans to auction its platform with the chats of its users, and a coalition of 42 state attorneys general is opposing the sale, Fortune and TechCrunch report.",
+   "who": "Fortune, TechCrunch",
+   "status": "said",
+   "sources": [
+    "fortune",
+    "tc"
+   ]
+  },
+  {
+   "text": "Under the proposed agreement, Smirks and Pangs Acquisition LLC would pay $10 million in cash for Character.ai’s assets, and collect a $350,000 breakup fee if Character.ai sells to a different bidder, Fortune reports from court filings.",
+   "who": "Fortune (Joshua Hong)",
+   "status": "said",
+   "sources": [
+    "fortune",
+    "tc"
+   ]
+  },
+  {
+   "text": "The sale would include data from about 21 million US accounts: users’ conversations, IP addresses, location-related metadata and internal risk scores assigned to some accounts, Fortune and TechCrunch report.",
+   "who": "Fortune, TechCrunch",
+   "status": "said",
+   "sources": [
+    "fortune",
+    "tc"
+   ]
+  },
+  {
+   "text": "The agreement does not require the buyer to keep Character.ai’s existing privacy protections or limit how it uses or passes on the data after the sale, Fortune reports from the court filing.",
+   "who": "Fortune (Joshua Hong)",
+   "status": "said",
+   "sources": [
+    "fortune"
+   ]
+  },
+  {
+   "text": "In a November 19 filing, Character.ai asked the court to keep the bidder’s financial sponsor confidential, arguing that disclosure could expose the sponsor’s investment strategy, Fortune reports.",
+   "who": "Character.ai, through Fortune",
+   "status": "said",
+   "sources": [
+    "fortune"
+   ]
+  },
+  {
+   "text": "The California attorney general says the sale contract names no parent company or investors and allows foreign investors whose names would be shared only with Character.ai.",
+   "who": "California Attorney General",
+   "status": "read",
+   "sources": [
+    "caag"
+   ]
+  },
+  {
+   "text": "The states ask the court to reject Smirks and Pangs as lead bidder, deny its breakup fee, and at a minimum leave children’s chats and other sensitive data out of any sale.",
+   "who": "State attorneys general",
+   "status": "read",
+   "sources": [
+    "caag",
+    "fortune"
+   ]
+  },
+  {
+   "text": "Character.ai has told the court the bidder has no ties to it, the Connecticut attorney general says.",
+   "who": "Character.ai",
+   "status": "said",
+   "sources": [
+    "ctag"
+   ]
+  },
+  {
+   "text": "Whether the auction went ahead on December 1, and whether the court will approve the sale or its terms, is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "fortune",
+   "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+   "publisher": "Fortune (Joshua Hong)",
+   "kind": "report",
+   "published": "2026-11-30",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "tc",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "publisher": "TechCrunch (Amanda Silberling)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "caag",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+   "publisher": "California Attorney General",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-01"
+  },
+  {
+   "id": "ctag",
+   "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats",
+   "publisher": "Connecticut Attorney General",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-11-25"
+  }
+ ],
+ "to_find": [
+  "The court filings themselves.",
+  "The outcome of the December 1 auction.",
+  "Who funds Smirks and Pangs."
+ ],
+ "would_change": [
+  "A higher bidder, or the court leaving the chats out of the sale."
+ ],
+ "trend": {
+  "hn": 39,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

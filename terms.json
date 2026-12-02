@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights"]
   },
   {
    "id": "fair-dealing",
@@ -396,6 +396,28 @@
    "source": {"title": "False positive rate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/False_positive_rate"},
    "see": ["base-rate"],
    "used_in": ["watermarks-false-flags"]
+  },
+  {
+   "id": "cyber-range",
+   "term": "Cyber range",
+   "aka": ["range"],
+   "says": "A practice computer network, built to be attacked safely, where an attacker has to plan and chain many steps to reach a goal, rather than solve one isolated puzzle.",
+   "use_when": "A test of hacking skill, by a person or an AI, is run against a whole simulated network.",
+   "not": "Not a real network: no real users, and often no defenders watching, so a win there does not show an attack would succeed or go unseen in the wild.",
+   "source": {"title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date (UK AI Security Institute)", "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"},
+   "see": ["least-privilege"],
+   "used_in": ["aisi-zero-energy-range"]
+  },
+  {
+   "id": "car-t-cell-therapy",
+   "term": "CAR T cell therapy",
+   "aka": ["CAR T", "CAR-T"],
+   "says": "A cancer treatment that takes a patient's own immune T cells, engineers them to recognise a target on the surface of cancer cells, and puts them back to attack the tumor.",
+   "use_when": "A story is about a cancer treatment that reprograms immune cells, or about making tumors visible to them.",
+   "not": "Not a drug a patient swallows: the cells are engineered for each patient, and they can only attack cells that show their target.",
+   "source": {"title": "CAR T cell (Wikipedia)", "url": "https://en.wikipedia.org/wiki/CAR_T_cell"},
+   "see": [],
+   "used_in": ["cellgemma-car-t"]
   }
  ]
 }

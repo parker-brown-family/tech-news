@@ -1,0 +1,141 @@
+{
+ "id": "amazon-ergo-open-weights",
+ "title": "Amazon releases Ergo, its first open-weight model, built for coding agents and its own chips",
+ "date": "2026-12-01",
+ "summary": "Amazon released Ergo, a 1.1-trillion-parameter model whose weights anyone may download, free, under its own licence. Amazon says it leads US open-weight models on coding, while on its own held-out tasks it trails Claude Opus 5.5 and GPT-6 Astra. TechCrunch’s Julie Bort notes it is tuned for Amazon’s chips, that running it elsewhere may not be easy at first, and that the privacy pitch is good marketing for cloud providers.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Amazon gives away a frontier-class model to sell the hardware it runs best on."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Amazon released Ergo, its first internally developed open-weight AI model, on December 1, TechCrunch reports.",
+   "who": "TechCrunch (Julie Bort)",
+   "status": "said",
+   "sources": [
+    "tc",
+    "amz"
+   ]
+  },
+  {
+   "text": "Ergo has 1.1 trillion parameters in total and uses 55 billion of them for each token.",
+   "who": "Amazon",
+   "status": "read",
+   "sources": [
+    "amz"
+   ]
+  },
+  {
+   "text": "Ergo’s weights are on Hugging Face under the Amazon Ergo Open-Weights License, free of charge, allowing running, fine-tuning, redistribution and commercial use under an acceptable use policy.",
+   "who": "Amazon",
+   "status": "read",
+   "sources": [
+    "amz",
+    "hf"
+   ]
+  },
+  {
+   "text": "Amazon says Ergo ranks first among US open-weights models on all seven coding benchmarks it reports.",
+   "who": "Amazon",
+   "status": "read",
+   "sources": [
+    "amz"
+   ]
+  },
+  {
+   "text": "On Amazon’s held-out real-world tasks, Ergo scored 65.4, against 85.3 for Claude Opus 5.5 and 80.8 for GPT-6 Astra, in Amazon’s own runs.",
+   "who": "Amazon",
+   "status": "read",
+   "sources": [
+    "amz"
+   ]
+  },
+  {
+   "text": "On Amazon Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens, and runs at over 400 output tokens a second on Trainium3, Amazon says.",
+   "who": "Amazon",
+   "status": "read",
+   "sources": [
+    "amz"
+   ]
+  },
+  {
+   "text": "Ergo has been optimised for Amazon’s own chips, and it is a little unclear how easy it will be to run on a company’s own infrastructure at first, TechCrunch reports.",
+   "who": "TechCrunch (Julie Bort)",
+   "status": "said",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "TechCrunch says Amazon pitches Ergo as a US-made model that lets companies keep their prompts and data private, and calls that good marketing for cloud providers.",
+   "who": "TechCrunch (Julie Bort)",
+   "status": "said",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "Open weights are the publicly released learned parameters of a trained model.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wow"
+   ]
+  },
+  {
+   "text": "How Ergo performs outside Amazon’s own tests and hardware has not been measured independently.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "amz",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "publisher": "Amazon (Frontier Model Research)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+   "publisher": "Hugging Face (Amazon-FMR)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "tc",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "publisher": "TechCrunch (Julie Bort)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "wow",
+   "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "Independent benchmark runs of Ergo.",
+  "Ergo’s AI Service Card and Frontier Model Safety Report."
+ ],
+ "would_change": [
+  "Independent runs far below Amazon’s numbers, or the licence turning out narrower than described."
+ ],
+ "trend": {
+  "hn": 1126,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

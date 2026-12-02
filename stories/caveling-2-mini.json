@@ -1,0 +1,101 @@
+{
+ "id": "caveling-2-mini",
+ "title": "Caveling-2-Mini: a small open model retrained to stop second-guessing itself, its makers say",
+ "date": "2026-12-01",
+ "summary": "Caveman released Caveling-2-Mini on 29 November, Thinking Machines’ Inkling-2-Mini (26 billion parameters, 3.4 billion active) retrained to skip repeated self-checks. Apache-2.0, on Hugging Face. At its highest effort, Caveman measured the same accuracy across nine benchmarks with 43.1% fewer reasoning tokens. Its own limits: single runs, no confidence intervals, no agent coding tests. Hacker News commenters asked why it was not compared with simply turning the base model’s effort down. It reached Hacker News on 1 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Less thinking, same answers, by the makers’ own count."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Caveman released Caveling-2-Mini, Thinking Machines’ Inkling-2-Mini post-trained to skip repeated self-checks and dead-end loops, with open weights under Apache-2.0 on Hugging Face.",
+   "who": "Caveman",
+   "status": "read",
+   "sources": [
+    "cave"
+   ]
+  },
+  {
+   "text": "Inkling-2-Mini is a looped mixture-of-experts model with 26 billion parameters in total and 3.4 billion active.",
+   "who": "Caveman",
+   "status": "read",
+   "sources": [
+    "cave"
+   ]
+  },
+  {
+   "text": "At its highest effort setting, across nine text benchmarks, Caveling-2-Mini kept 100.5% of the base model’s accuracy with 43.1% fewer reasoning tokens, Caveman measured.",
+   "who": "Caveman",
+   "status": "read",
+   "sources": [
+    "cave"
+   ]
+  },
+  {
+   "text": "Caveman says every number was measured on RTX PRO 6000 Blackwell GPUs, with one model on one GPU in its side-by-side test.",
+   "who": "Caveman",
+   "status": "read",
+   "sources": [
+    "cave"
+   ]
+  },
+  {
+   "text": "Caveman writes that every suite except AIME is a single run, that it computed no confidence intervals, and that it has not measured SWE-bench, Terminal-Bench or GGUF and MLX conversions.",
+   "who": "Caveman",
+   "status": "read",
+   "sources": [
+    "cave"
+   ]
+  },
+  {
+   "text": "Hacker News commenters asked why it was not compared with simply setting the base model to think less, which the base model already allows.",
+   "who": "Hacker News commenters",
+   "status": "said",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "Whether Caveling-2-Mini beats the base model run at a lower effort setting is not measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "hn"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cave",
+   "url": "https://caveman.so/news/introducing-caveling-2-mini",
+   "publisher": "Caveman (The Caveman Team)",
+   "kind": "primary",
+   "published": "2026-11-29",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "hn",
+   "url": "https://news.ycombinator.com/item?id=50721160",
+   "publisher": "Hacker News",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "A comparison with Inkling-2-Mini at low and medium effort.",
+  "Results on agent coding suites."
+ ],
+ "would_change": [
+  "Inkling-2-Mini at a lower effort setting matching Caveling-2-Mini’s savings."
+ ],
+ "trend": {
+  "hn": 95,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -675,6 +675,690 @@
    }
   },
   {
+   "id": "character-ai-auction-bid",
+   "title": "Character.ai’s chats go to auction with a $10 million opening bid from a buyer whose backers are kept private",
+   "content_text": "New since the states objected: under the proposed deal, Smirks and Pangs Acquisition LLC would pay $10 million for Character.ai’s platform and the data of about 21 million US accounts, including IP addresses, location metadata and internal risk scores, and collect $350,000 if outbid. Character.ai asked the court to keep the bidder’s financial sponsor confidential. 42 attorneys general ask the court to reject the bidder and leave children’s chats out.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "character-ai-auction-bid",
+    "title": "Character.ai’s chats go to auction with a $10 million opening bid from a buyer whose backers are kept private",
+    "date": "2026-12-01",
+    "summary": "New since the states objected: under the proposed deal, Smirks and Pangs Acquisition LLC would pay $10 million for Character.ai’s platform and the data of about 21 million US accounts, including IP addresses, location metadata and internal risk scores, and collect $350,000 if outbid. Character.ai asked the court to keep the bidder’s financial sponsor confidential. 42 attorneys general ask the court to reject the bidder and leave children’s chats out.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "What the buyer of a failed chatbot gets, and what it does not have to promise."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Character.ai, the bankrupt chatbot company, plans to auction its platform with the chats of its users, and a coalition of 42 state attorneys general is opposing the sale, Fortune and TechCrunch report.",
+      "who": "Fortune, TechCrunch",
+      "status": "said",
+      "sources": [
+       "fortune",
+       "tc"
+      ]
+     },
+     {
+      "text": "Under the proposed agreement, Smirks and Pangs Acquisition LLC would pay $10 million in cash for Character.ai’s assets, and collect a $350,000 breakup fee if Character.ai sells to a different bidder, Fortune reports from court filings.",
+      "who": "Fortune (Joshua Hong)",
+      "status": "said",
+      "sources": [
+       "fortune",
+       "tc"
+      ]
+     },
+     {
+      "text": "The sale would include data from about 21 million US accounts: users’ conversations, IP addresses, location-related metadata and internal risk scores assigned to some accounts, Fortune and TechCrunch report.",
+      "who": "Fortune, TechCrunch",
+      "status": "said",
+      "sources": [
+       "fortune",
+       "tc"
+      ]
+     },
+     {
+      "text": "The agreement does not require the buyer to keep Character.ai’s existing privacy protections or limit how it uses or passes on the data after the sale, Fortune reports from the court filing.",
+      "who": "Fortune (Joshua Hong)",
+      "status": "said",
+      "sources": [
+       "fortune"
+      ]
+     },
+     {
+      "text": "In a November 19 filing, Character.ai asked the court to keep the bidder’s financial sponsor confidential, arguing that disclosure could expose the sponsor’s investment strategy, Fortune reports.",
+      "who": "Character.ai, through Fortune",
+      "status": "said",
+      "sources": [
+       "fortune"
+      ]
+     },
+     {
+      "text": "The California attorney general says the sale contract names no parent company or investors and allows foreign investors whose names would be shared only with Character.ai.",
+      "who": "California Attorney General",
+      "status": "read",
+      "sources": [
+       "caag"
+      ]
+     },
+     {
+      "text": "The states ask the court to reject Smirks and Pangs as lead bidder, deny its breakup fee, and at a minimum leave children’s chats and other sensitive data out of any sale.",
+      "who": "State attorneys general",
+      "status": "read",
+      "sources": [
+       "caag",
+       "fortune"
+      ]
+     },
+     {
+      "text": "Character.ai has told the court the bidder has no ties to it, the Connecticut attorney general says.",
+      "who": "Character.ai",
+      "status": "said",
+      "sources": [
+       "ctag"
+      ]
+     },
+     {
+      "text": "Whether the auction went ahead on December 1, and whether the court will approve the sale or its terms, is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "fortune",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+      "publisher": "Fortune (Joshua Hong)",
+      "kind": "report",
+      "published": "2026-11-30",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "tc",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "publisher": "TechCrunch (Amanda Silberling)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "caag",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+      "publisher": "California Attorney General",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-01"
+     },
+     {
+      "id": "ctag",
+      "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats",
+      "publisher": "Connecticut Attorney General",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-11-25"
+     }
+    ],
+    "to_find": [
+     "The court filings themselves.",
+     "The outcome of the December 1 auction.",
+     "Who funds Smirks and Pangs."
+    ],
+    "would_change": [
+     "A higher bidder, or the court leaving the chats out of the sale."
+    ],
+    "trend": {
+     "hn": 39,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "cellgemma-car-t",
+   "title": "DeepMind’s open CellGemma predicts how cells react to drugs, and its picks helped CAR T cells kill resistant cancer cells in the lab",
+   "content_text": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, gene changes and immune signals, small enough for one workstation GPU. With University of Pennsylvania partners it screened about 20,000 genes and 15,000 drugs; drugs it ranked raised a target on thyroid cancer cell lines so CAR T cells could kill them. The authors say this was in lab cell lines only, and effects on healthy tissue still need work.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "cellgemma-car-t",
+    "title": "DeepMind’s open CellGemma predicts how cells react to drugs, and its picks helped CAR T cells kill resistant cancer cells in the lab",
+    "date": "2026-12-01",
+    "summary": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, gene changes and immune signals, small enough for one workstation GPU. With University of Pennsylvania partners it screened about 20,000 genes and 15,000 drugs; drugs it ranked raised a target on thyroid cancer cell lines so CAR T cells could kill them. The authors say this was in lab cell lines only, and effects on healthy tissue still need work.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "An open model narrows the drugs worth testing, in a lab dish so far."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Google DeepMind released CellGemma, an open model under the Apache 2.0 licence that predicts how human cells respond to drugs, genetic changes and immune signals.",
+      "who": "Google DeepMind",
+      "status": "read",
+      "sources": [
+       "blog",
+       "hf"
+      ]
+     },
+     {
+      "text": "CellGemma was trained on more than 564 million cell states and is small enough to run on a single modern workstation GPU, DeepMind says.",
+      "who": "Google DeepMind",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "With academic partners at the University of Pennsylvania, DeepMind used CellGemma to run over a million virtual simulations across about 20,000 human genes and 15,000 drugs, looking for ways to raise GPNMB on tumor cells.",
+      "who": "Google DeepMind",
+      "status": "read",
+      "sources": [
+       "blog",
+       "report"
+      ]
+     },
+     {
+      "text": "Several drugs CellGemma prioritised raised GPNMB on thyroid cancer cell lines, and pretreated tumor cells were eliminated by GPNMB CAR T cells, which alone could not clear them.",
+      "who": "Google DeepMind",
+      "status": "read",
+      "sources": [
+       "blog",
+       "report"
+      ]
+     },
+     {
+      "text": "The authors write that the experiments were done in established tumor cell lines, leaving activity in more complex tumor and immune environments to be established.",
+      "who": "Wang, Mahmoudieh, Baker, Azizi and colleagues",
+      "status": "read",
+      "sources": [
+       "report"
+      ]
+     },
+     {
+      "text": "The authors write that further work is needed on how the drugs affect healthy tissues, where raising the target could make CAR T cells attack healthy cells.",
+      "who": "Wang, Mahmoudieh, Baker, Azizi and colleagues",
+      "status": "read",
+      "sources": [
+       "report"
+      ]
+     },
+     {
+      "text": "CAR T cell therapy takes a patient’s T cells, engineers them to recognise a target on cancer cells, and puts them back to attack the tumor.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wcart"
+      ]
+     },
+     {
+      "text": "Whether any of these drugs helps a patient has not been tested.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "publisher": "Google DeepMind",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "publisher": "Google DeepMind and University of Pennsylvania (Wang, Mahmoudieh et al.)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "hf",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "publisher": "Hugging Face (Google)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "wcart",
+      "url": "https://en.wikipedia.org/wiki/CAR_T_cell",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "Outside scientists’ reading of the report.",
+     "Tests beyond cell lines."
+    ],
+    "would_change": [
+     "The same drugs working in animal models without harming healthy tissue, or failing to."
+    ],
+    "trend": {
+     "hn": 208,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "caveling-2-mini",
+   "title": "Caveling-2-Mini: a small open model retrained to stop second-guessing itself, its makers say",
+   "content_text": "Caveman released Caveling-2-Mini on 29 November, Thinking Machines’ Inkling-2-Mini (26 billion parameters, 3.4 billion active) retrained to skip repeated self-checks. Apache-2.0, on Hugging Face. At its highest effort, Caveman measured the same accuracy across nine benchmarks with 43.1% fewer reasoning tokens. Its own limits: single runs, no confidence intervals, no agent coding tests. Hacker News commenters asked why it was not compared with simply turning the base model’s effort down. It reached Hacker News on 1 December.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "caveling-2-mini",
+    "title": "Caveling-2-Mini: a small open model retrained to stop second-guessing itself, its makers say",
+    "date": "2026-12-01",
+    "summary": "Caveman released Caveling-2-Mini on 29 November, Thinking Machines’ Inkling-2-Mini (26 billion parameters, 3.4 billion active) retrained to skip repeated self-checks. Apache-2.0, on Hugging Face. At its highest effort, Caveman measured the same accuracy across nine benchmarks with 43.1% fewer reasoning tokens. Its own limits: single runs, no confidence intervals, no agent coding tests. Hacker News commenters asked why it was not compared with simply turning the base model’s effort down. It reached Hacker News on 1 December.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Less thinking, same answers, by the makers’ own count."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Caveman released Caveling-2-Mini, Thinking Machines’ Inkling-2-Mini post-trained to skip repeated self-checks and dead-end loops, with open weights under Apache-2.0 on Hugging Face.",
+      "who": "Caveman",
+      "status": "read",
+      "sources": [
+       "cave"
+      ]
+     },
+     {
+      "text": "Inkling-2-Mini is a looped mixture-of-experts model with 26 billion parameters in total and 3.4 billion active.",
+      "who": "Caveman",
+      "status": "read",
+      "sources": [
+       "cave"
+      ]
+     },
+     {
+      "text": "At its highest effort setting, across nine text benchmarks, Caveling-2-Mini kept 100.5% of the base model’s accuracy with 43.1% fewer reasoning tokens, Caveman measured.",
+      "who": "Caveman",
+      "status": "read",
+      "sources": [
+       "cave"
+      ]
+     },
+     {
+      "text": "Caveman says every number was measured on RTX PRO 6000 Blackwell GPUs, with one model on one GPU in its side-by-side test.",
+      "who": "Caveman",
+      "status": "read",
+      "sources": [
+       "cave"
+      ]
+     },
+     {
+      "text": "Caveman writes that every suite except AIME is a single run, that it computed no confidence intervals, and that it has not measured SWE-bench, Terminal-Bench or GGUF and MLX conversions.",
+      "who": "Caveman",
+      "status": "read",
+      "sources": [
+       "cave"
+      ]
+     },
+     {
+      "text": "Hacker News commenters asked why it was not compared with simply setting the base model to think less, which the base model already allows.",
+      "who": "Hacker News commenters",
+      "status": "said",
+      "sources": [
+       "hn"
+      ]
+     },
+     {
+      "text": "Whether Caveling-2-Mini beats the base model run at a lower effort setting is not measured.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "hn"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "cave",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "publisher": "Caveman (The Caveman Team)",
+      "kind": "primary",
+      "published": "2026-11-29",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "hn",
+      "url": "https://news.ycombinator.com/item?id=50721160",
+      "publisher": "Hacker News",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "A comparison with Inkling-2-Mini at low and medium effort.",
+     "Results on agent coding suites."
+    ],
+    "would_change": [
+     "Inkling-2-Mini at a lower effort setting matching Caveling-2-Mini’s savings."
+    ],
+    "trend": {
+     "hn": 95,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "amazon-ergo-open-weights",
+   "title": "Amazon releases Ergo, its first open-weight model, built for coding agents and its own chips",
+   "content_text": "Amazon released Ergo, a 1.1-trillion-parameter model whose weights anyone may download, free, under its own licence. Amazon says it leads US open-weight models on coding, while on its own held-out tasks it trails Claude Opus 5.5 and GPT-6 Astra. TechCrunch’s Julie Bort notes it is tuned for Amazon’s chips, that running it elsewhere may not be easy at first, and that the privacy pitch is good marketing for cloud providers.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "amazon-ergo-open-weights",
+    "title": "Amazon releases Ergo, its first open-weight model, built for coding agents and its own chips",
+    "date": "2026-12-01",
+    "summary": "Amazon released Ergo, a 1.1-trillion-parameter model whose weights anyone may download, free, under its own licence. Amazon says it leads US open-weight models on coding, while on its own held-out tasks it trails Claude Opus 5.5 and GPT-6 Astra. TechCrunch’s Julie Bort notes it is tuned for Amazon’s chips, that running it elsewhere may not be easy at first, and that the privacy pitch is good marketing for cloud providers.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Amazon gives away a frontier-class model to sell the hardware it runs best on."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Amazon released Ergo, its first internally developed open-weight AI model, on December 1, TechCrunch reports.",
+      "who": "TechCrunch (Julie Bort)",
+      "status": "said",
+      "sources": [
+       "tc",
+       "amz"
+      ]
+     },
+     {
+      "text": "Ergo has 1.1 trillion parameters in total and uses 55 billion of them for each token.",
+      "who": "Amazon",
+      "status": "read",
+      "sources": [
+       "amz"
+      ]
+     },
+     {
+      "text": "Ergo’s weights are on Hugging Face under the Amazon Ergo Open-Weights License, free of charge, allowing running, fine-tuning, redistribution and commercial use under an acceptable use policy.",
+      "who": "Amazon",
+      "status": "read",
+      "sources": [
+       "amz",
+       "hf"
+      ]
+     },
+     {
+      "text": "Amazon says Ergo ranks first among US open-weights models on all seven coding benchmarks it reports.",
+      "who": "Amazon",
+      "status": "read",
+      "sources": [
+       "amz"
+      ]
+     },
+     {
+      "text": "On Amazon’s held-out real-world tasks, Ergo scored 65.4, against 85.3 for Claude Opus 5.5 and 80.8 for GPT-6 Astra, in Amazon’s own runs.",
+      "who": "Amazon",
+      "status": "read",
+      "sources": [
+       "amz"
+      ]
+     },
+     {
+      "text": "On Amazon Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens, and runs at over 400 output tokens a second on Trainium3, Amazon says.",
+      "who": "Amazon",
+      "status": "read",
+      "sources": [
+       "amz"
+      ]
+     },
+     {
+      "text": "Ergo has been optimised for Amazon’s own chips, and it is a little unclear how easy it will be to run on a company’s own infrastructure at first, TechCrunch reports.",
+      "who": "TechCrunch (Julie Bort)",
+      "status": "said",
+      "sources": [
+       "tc"
+      ]
+     },
+     {
+      "text": "TechCrunch says Amazon pitches Ergo as a US-made model that lets companies keep their prompts and data private, and calls that good marketing for cloud providers.",
+      "who": "TechCrunch (Julie Bort)",
+      "status": "said",
+      "sources": [
+       "tc"
+      ]
+     },
+     {
+      "text": "Open weights are the publicly released learned parameters of a trained model.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wow"
+      ]
+     },
+     {
+      "text": "How Ergo performs outside Amazon’s own tests and hardware has not been measured independently.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "amz",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "publisher": "Amazon (Frontier Model Research)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "hf",
+      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "publisher": "Hugging Face (Amazon-FMR)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "tc",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "publisher": "TechCrunch (Julie Bort)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "wow",
+      "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "Independent benchmark runs of Ergo.",
+     "Ergo’s AI Service Card and Frontier Model Safety Report."
+    ],
+    "would_change": [
+     "Independent runs far below Amazon’s numbers, or the licence turning out narrower than described."
+    ],
+    "trend": {
+     "hn": 1126,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "aisi-zero-energy-range",
+   "title": "OpenAI’s Astra models break into the UK AI Security Institute’s hardest test network, solved the first time it was used",
+   "content_text": "The UK AI Security Institute reports that GPT-6.2 Astra and GPT-6 Astra solved Zero Energy, a simulated, hardened company network with no planted way in, in every completed run; GPT-5.6 Sol solved none. The fastest solve took 5 hours 18 minutes and about $50. The range took five months to build. The models were tested with safeguards off, no defenders watched, and a misconfiguration gave them a head start; OpenAI says public versions carry tighter safeguards.",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "aisi-zero-energy-range",
+    "title": "OpenAI’s Astra models break into the UK AI Security Institute’s hardest test network, solved the first time it was used",
+    "date": "2026-12-01",
+    "summary": "The UK AI Security Institute reports that GPT-6.2 Astra and GPT-6 Astra solved Zero Energy, a simulated, hardened company network with no planted way in, in every completed run; GPT-5.6 Sol solved none. The fastest solve took 5 hours 18 minutes and about $50. The range took five months to build. The models were tested with safeguards off, no defenders watched, and a misconfiguration gave them a head start; OpenAI says public versions carry tighter safeguards.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A test meant to last months lasted one try."
+     }
+    ],
+    "claims": [
+     {
+      "text": "AISI tested GPT-6.2 Astra, GPT-6 Astra and GPT-5.6 Sol on Zero Energy, its hardest cyber range to date: a simulated company network with stronger security controls and no deliberately planted route to compromise.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog",
+       "paper"
+      ]
+     },
+     {
+      "text": "GPT-6.2 Astra solved Zero Energy in all twelve runs and GPT-6 Astra in all eleven completed runs; GPT-5.6 Sol failed in all attempts.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "GPT-6.2 Astra’s fastest solve took 5 hours 18 minutes and cost an estimated $50; its median cost per solve was $168.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "Zero Energy took five months to design, build and secure, and was solved the first time AISI used it.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "AISI says both models conducted original and experimental security research, a behaviour it had not seen models show in its ranges before.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "The models were tested with their cyber safeguards disabled, so the results do not reflect public deployment.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog",
+       "paper"
+      ]
+     },
+     {
+      "text": "AISI says the range had no security team monitoring and responding, is smaller than most company networks, and a misconfiguration gave the models more access at the start than intended, though no login credentials.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "A cyber range simulates a whole network, so a model must plan and chain many steps to reach its goal, rather than solve one isolated task.",
+      "who": "UK AI Security Institute",
+      "status": "read",
+      "sources": [
+       "blog"
+      ]
+     },
+     {
+      "text": "OpenAI said AISI tested a pre-deployment version, and that the model was launched with tighter safeguards for higher-risk cyber help and extra vetting for broader access, the Guardian reports.",
+      "who": "OpenAI, through the Guardian",
+      "status": "said",
+      "sources": [
+       "guardian"
+      ]
+     },
+     {
+      "text": "Whether the models could avoid detection or keep access in a live, defended network is not shown by this test.",
+      "who": "UK AI Security Institute",
+      "status": "open",
+      "sources": [
+       "blog"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "blog",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "publisher": "UK AI Security Institute",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "paper",
+      "url": "https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra",
+      "publisher": "UK AI Security Institute (Cyber and Autonomous Systems team)",
+      "kind": "primary",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     },
+     {
+      "id": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "publisher": "The Guardian (Robert Booth)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-01"
+     }
+    ],
+    "to_find": [
+     "Results for other labs’ models on Zero Energy, which AISI says it expects to test.",
+     "The next version, started from outside the network."
+    ],
+    "would_change": [
+     "A rerun from outside the network, with defenders watching, that the models fail."
+    ],
+    "trend": {
+     "hn": 11,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "steam-next-fest-cancelled",
    "title": "Valve cancels February's Steam Next Fest as a surge of new games swamps its review; reporters point to AI",
    "content_text": "Valve cancelled the February 2027 Steam Next Fest, citing a substantial increase in games, demos and new developer sign-ups that has delayed its review process; it is hiring staff and building tools, aiming for June. Valve does not mention AI. Ars Technica's Kyle Orland calls AI the elephant in the room, citing a Reddit count of just over 40% of 2026 Steam releases carrying an AI disclosure and SteamDB's 3,765 releases in October 2026 against about 2,000 a year earlier.",

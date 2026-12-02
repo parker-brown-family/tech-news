@@ -1,0 +1,135 @@
+{
+ "id": "aisi-zero-energy-range",
+ "title": "OpenAI’s Astra models break into the UK AI Security Institute’s hardest test network, solved the first time it was used",
+ "date": "2026-12-01",
+ "summary": "The UK AI Security Institute reports that GPT-6.2 Astra and GPT-6 Astra solved Zero Energy, a simulated, hardened company network with no planted way in, in every completed run; GPT-5.6 Sol solved none. The fastest solve took 5 hours 18 minutes and about $50. The range took five months to build. The models were tested with safeguards off, no defenders watched, and a misconfiguration gave them a head start; OpenAI says public versions carry tighter safeguards.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A test meant to last months lasted one try."
+  }
+ ],
+ "claims": [
+  {
+   "text": "AISI tested GPT-6.2 Astra, GPT-6 Astra and GPT-5.6 Sol on Zero Energy, its hardest cyber range to date: a simulated company network with stronger security controls and no deliberately planted route to compromise.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog",
+    "paper"
+   ]
+  },
+  {
+   "text": "GPT-6.2 Astra solved Zero Energy in all twelve runs and GPT-6 Astra in all eleven completed runs; GPT-5.6 Sol failed in all attempts.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "GPT-6.2 Astra’s fastest solve took 5 hours 18 minutes and cost an estimated $50; its median cost per solve was $168.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "Zero Energy took five months to design, build and secure, and was solved the first time AISI used it.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "AISI says both models conducted original and experimental security research, a behaviour it had not seen models show in its ranges before.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The models were tested with their cyber safeguards disabled, so the results do not reflect public deployment.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog",
+    "paper"
+   ]
+  },
+  {
+   "text": "AISI says the range had no security team monitoring and responding, is smaller than most company networks, and a misconfiguration gave the models more access at the start than intended, though no login credentials.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "A cyber range simulates a whole network, so a model must plan and chain many steps to reach its goal, rather than solve one isolated task.",
+   "who": "UK AI Security Institute",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "OpenAI said AISI tested a pre-deployment version, and that the model was launched with tighter safeguards for higher-risk cyber help and extra vetting for broader access, the Guardian reports.",
+   "who": "OpenAI, through the Guardian",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "Whether the models could avoid detection or keep access in a live, defended network is not shown by this test.",
+   "who": "UK AI Security Institute",
+   "status": "open",
+   "sources": [
+    "blog"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "blog",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "publisher": "UK AI Security Institute",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "paper",
+   "url": "https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra",
+   "publisher": "UK AI Security Institute (Cyber and Autonomous Systems team)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  },
+  {
+   "id": "guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "publisher": "The Guardian (Robert Booth)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-01"
+  }
+ ],
+ "to_find": [
+  "Results for other labs’ models on Zero Energy, which AISI says it expects to test.",
+  "The next version, started from outside the network."
+ ],
+ "would_change": [
+  "A rerun from outside the network, with defenders watching, that the models fail."
+ ],
+ "trend": {
+  "hn": 11,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
