@@ -1,0 +1,100 @@
+{
+ "id": "nvidia-a800-iran-satellite",
+ "title": "CNBC reports Nvidia chips trained the AI of a Chinese satellite later used by Iran against US bases",
+ "date": "2026-12-03",
+ "summary": "CNBC reports, from documents supplied by the intelligence firm Tesari, that sixteen Nvidia A800 chips trained CGEarthEye, an AI model that reads images from Chang Guang's Jilin-1 satellites. A Chang Guang satellite sold to Iran's Revolutionary Guard was linked to attacks on US bases in Saudi Arabia and Jordan, and the US then sanctioned the company. The A800 was legal to sell in China for commercial use in parts of 2022 and 2023, but not to military end users. Nvidia told CNBC the A800 is four generations old, has not been sold since 2023, and was delivered in compliance with export controls. When the chips were bought is not clear.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Where a legally sold chip ended up."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Nvidia AI chips were used to train an Iranian-owned Chinese satellite's AI that targeted US military bases in the Middle East, according to documents reviewed by CNBC.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "The satellite was built by Chang Guang Satellite Technology and sold to the Iranian Revolutionary Guard Corps; Chang Guang was sanctioned by the US after its satellite was linked to attacks on US bases in Saudi Arabia and Jordan.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Chang Guang's researchers wrote that its model CGEarthEye, which analyses Jilin-1 satellite images, was trained with 16 Nvidia A800 chips.",
+   "who": "CNBC, citing an arXiv paper",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "The A800 chips were legal to sell in China during parts of 2022 and 2023 for commercial use, but were prohibited to export if the end user was a military entity.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Nvidia told CNBC the A800 is a four-generation-old product it has not sold since 2023, and that the chips were delivered to customers in China in compliance with US export controls.",
+   "who": "Nvidia, via CNBC",
+   "status": "said",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "It isn't clear when the chips used to train the satellite's AI were purchased.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "The documents came from the private intelligence firm Tesari, which provided them exclusively to CNBC.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Whether Nvidia knew where these chips went is not established.",
+   "who": "CNBC; our reading",
+   "status": "open",
+   "sources": [
+    "cnbc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "publisher": "CNBC (Eamon Javers, Paige Tortorelli)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "The CGEarthEye paper itself, and when the chips were bought."
+ ],
+ "would_change": [
+  "Purchase records showing the chips were bought for a military end user, or before the rules."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

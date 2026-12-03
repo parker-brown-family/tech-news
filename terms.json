@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision"]
   },
   {
    "id": "fair-dealing",
@@ -384,7 +384,7 @@
    "not": "Not a finding that a product is a weapon: the label covers what an item could be used for.",
    "source": {"title": "Dual-use technology (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dual-use_technology"},
    "see": ["entity-list"],
-   "used_in": ["china-robot-export-controls"]
+   "used_in": ["china-robot-export-controls", "nvidia-a800-iran-satellite"]
   },
   {
    "id": "false-positive-rate",
@@ -484,7 +484,7 @@
    "not": "Not encryption that uses a quantum computer; it runs on ordinary machines. 'Thought to be secure' is not a proof.",
    "source": {"title": "Post-quantum cryptography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"},
    "see": ["public-key-cryptography", "lattice-based-cryptography"],
-   "used_in": ["nsa-pqc-ai-discoveries"]
+   "used_in": ["nsa-pqc-ai-discoveries", "cloudflare-post-quantum-2027"]
   },
   {
    "id": "on-premises",
@@ -496,6 +496,28 @@
    "source": {"title": "On-premises software (Wikipedia)", "url": "https://en.wikipedia.org/wiki/On-premises_software"},
    "see": ["zero-data-retention", "open-weights"],
    "used_in": ["claude-aws-ai-factories"]
+  },
+  {
+   "id": "database-right",
+   "term": "Database right",
+   "aka": ["sui generis database right"],
+   "says": "A right, separate from copyright, that protects the investment in building a database. In the EU since 1996, a maker who shows a substantial investment in obtaining, checking or presenting the contents can stop others copying all or a substantial part of it.",
+   "use_when": "A story is about someone copying a collection of facts, such as a catalogue or a list, rather than a creative work.",
+   "not": "Not copyright: the facts need not be creative. The United States and Canada have no such right.",
+   "source": {"title": "Database right (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Database_right"},
+   "see": ["fair-dealing"],
+   "used_in": ["icecat-sues-openai"]
+  },
+  {
+   "id": "practical-obscurity",
+   "term": "Practical obscurity",
+   "aka": ["mosaic theory"],
+   "says": "The privacy a person keeps because finding and joining scattered public facts about them takes too much work. Courts have treated it as a form of privacy even when every piece is public.",
+   "use_when": "A story is about tools that make it cheap to gather public scraps about one person into a profile.",
+   "not": "Not secrecy: every fact may be public. It is the effort of collecting them that protected people.",
+   "source": {"title": "AI Agents Enable Mass Profiling (arXiv 2612.02638), introduction", "url": "https://arxiv.org/abs/2612.02638"},
+   "see": ["dual-use"],
+   "used_in": ["ai-agents-mass-profiling"]
   }
 ]
 }

@@ -1,0 +1,108 @@
+{
+ "id": "ai-agents-mass-profiling",
+ "title": "An AI agent built by researchers matched private investigators at finding private facts, at an eighteenth of the cost",
+ "date": "2026-12-01",
+ "summary": "Researchers at ETH Zurich and elsewhere built an AI agent that writes a dossier on a person from sources anyone can query online. On questions about seven consenting volunteers' families, relationships and locations, it matched three professional investigators' four-hour score for $16, eighteen times cheaper, and reached 78% where they reached 55%. 89 volunteers who read dossiers about themselves rated them 8.2 out of 10 for accuracy, and 80% marked at least one fact as shocking. The authors say this ends practical obscurity, the privacy that came from the effort of finding things. Their own limits: the volunteers skew young and academic, and real investigators work with a purpose rather than a question list.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Privacy that came from effort, ended by cheap agents."
+  }
+ ],
+ "claims": [
+  {
+   "text": "The researchers built an agent that writes a dossier on a person using only sources that anyone can query online.",
+   "who": "Paleka, Lermen, Galun and Tramèr",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "On questions about seven consenting volunteers' families, relationships and locations, three professional investigators reached 55% after four hours; the agent reached the same score for $16, eighteen times cheaper, and reached 78% spending $70 on average.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "89 participants completed the review of dossiers about themselves, rated them 8.2 out of 10 for accuracy on average, and 80% labelled at least one fact 'Shocked it found this'.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "The agent occasionally recovered evidence of affairs, hidden relatives and home addresses, with methods beyond web search.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "The authors say AI agents erode the practical obscurity afforded by the scale and fragmentation of the web, and call for new privacy protections, including judicial authorisation for government use of such tools.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "The study was approved by the ETH Zurich Ethics Commission and participants gave informed consent.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "The authors note their participants are not a random sample: the cohort skews young and toward universities or research.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "The authors note that private investigators are usually paid to find information with a specific purpose, not to answer an arbitrary set of questions.",
+   "who": "the authors",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "No outside test of the agent was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "paper"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "paper",
+   "url": "https://arxiv.org/abs/2612.02638",
+   "publisher": "arXiv (Paleka, Lermen, Galun, Tramèr)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "An outside replication with a broader group of volunteers."
+ ],
+ "would_change": [
+  "A study in which investigators given a purpose beat the agent."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

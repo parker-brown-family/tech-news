@@ -1,0 +1,100 @@
+{
+ "id": "visionpsy2-phone-vision",
+ "title": "Tether's VisionPsy2, an open image-reading model under a billion parameters that runs on a phone",
+ "date": "2026-12-03",
+ "summary": "Tether AI Research released VisionPsy2, two open models that read pictures, documents and charts, in sizes of about 850 million and 490 million parameters, under the Apache 2.0 licence, with builds for llama.cpp. Tether says the larger answers in under four seconds using 1.2 GB of memory on a Galaxy S26+, and outscores models up to 5.3 times its size across 26 benchmarks. Every figure is Tether's own, with another AI model as judge for open answers. To make the smaller one, Tether removed tokens for Chinese, Arabic, Cyrillic and other non-Latin scripts. Tether says the models are for research and education.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A phone-sized model that reads pictures, with its maker's numbers."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Tether AI Research released VisionPsy2-850M and VisionPsy2-490M under Apache 2.0 with open weights in safetensors and GGUF, for research and educational purposes, running in llama.cpp and its QVAC SDK on device.",
+   "who": "Tether",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Tether says VisionPsy2-850M answers in under 4 seconds using 1.2 GB of memory on a Galaxy S26+.",
+   "who": "Tether",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Tether says VisionPsy2-850M averages 69.30 across 26 multimodal benchmarks, the highest of any vision-language model below 4B parameters it evaluated, and outperforms models up to 5.3 times its size.",
+   "who": "Tether",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Tether says a sub-1B model can process camera feeds, screenshots, documents and IDs locally, without sending a single image to the cloud.",
+   "who": "Tether",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Tether evaluated all benchmarks with its own pipeline, with Qwen3.6-27B serving as the judge for open-ended questions.",
+   "who": "Tether",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "To build VisionPsy2-490M, Tether pruned pure non-Latin tokens, such as Chinese, Arabic, Cyrillic, Devanagari and Hangul, not needed for its targeted deployment.",
+   "who": "Tether",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Tether says the models are not intended for safety-critical medical diagnosis or high-stakes legal automation without human verification.",
+   "who": "Tether",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "No outside test of the models was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "hf"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "publisher": "Tether AI Research (Hugging Face blog)",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "Independent benchmarks on phones."
+ ],
+ "would_change": [
+  "An outside test that does not reproduce the speed or scores."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

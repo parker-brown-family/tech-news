@@ -1,0 +1,134 @@
+{
+ "id": "cloudflare-post-quantum-2027",
+ "title": "Cloudflare moves its post-quantum deadline two years forward, to 2027, after the AI encryption warning",
+ "date": "2026-12-03",
+ "summary": "Cloudflare, which carries a large share of web traffic, says it will be fully post-quantum in 2027, not 2029, because AI-accelerated research gave it a second reason to move. It cites its own analysis and the US government's joint statement of 2 December. Its chief executive, Matthew Prince, wrote that the company was briefed on something, that it is a big deal, and that he cannot give details yet. Bitcoin fell close to a two-year low the same morning, the Guardian reported. The government's statement says the advances do not present an immediate and widespread threat, and a UK cyber adviser said there is no need for immediate panic. Continues 'The NSA says move to post-quantum encryption now' (2 December) with what is new.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "One of the internet's largest carriers brings its date forward."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Cloudflare says it planned to be fully post-quantum by 2029 and is accelerating the plan to complete the work in 2027.",
+   "who": "Cloudflare",
+   "status": "read",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "Cloudflare says AI-accelerated research gave it a second reason to move to post-quantum cryptography, and a reason to move faster, citing its own analysis and the 2 December joint statement from the NSA, CISA and the Office of the National Cyber Director.",
+   "who": "Cloudflare",
+   "status": "read",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "Cloudflare says 73% of browser-generated connections to it are post-quantum encrypted today, and that it will now hurry post-quantum authentication, which proves who is on the other end.",
+   "who": "Cloudflare",
+   "status": "read",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "Cloudflare's chief executive Matthew Prince wrote: 'Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.'",
+   "who": "Matthew Prince, via Simon Willison and the Guardian",
+   "status": "read",
+   "sources": [
+    "willison",
+    "guardian"
+   ]
+  },
+  {
+   "text": "Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, signed the joint statement on the transition to post-quantum cryptography that Prince was writing about.",
+   "who": "Simon Willison",
+   "status": "read",
+   "sources": [
+    "willison"
+   ]
+  },
+  {
+   "text": "The Guardian reported the price of bitcoin dropped nearly 9% to $53,840, close to a two-year low, after the tech firms' joint call.",
+   "who": "the Guardian",
+   "status": "read",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "The joint statement says recent advances do not present an immediate and widespread threat to the affected cryptography.",
+   "who": "ONCD, NSA and CISA, quoted by Cloudflare",
+   "status": "read",
+   "sources": [
+    "cf"
+   ]
+  },
+  {
+   "text": "Cheryl Martin, global head of cyber at C86, told the Guardian there is no need for immediate panic, and that serious UK organisations should already be working to the National Cyber Security Centre's deadlines.",
+   "who": "Cheryl Martin, via the Guardian",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "Block Scholes's Andrew Melville told the Guardian that neither the NSA nor the companies named a broken algorithm or a discovered attack.",
+   "who": "Andrew Melville, via the Guardian",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "What the companies were briefed on has not been made public.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "willison",
+    "cf"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cf",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "publisher": "Cloudflare",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "willison",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "publisher": "Simon Willison (quoting Matthew Prince)",
+   "kind": "post",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "publisher": "The Guardian (Julia Kollewe)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "What the companies were briefed on."
+ ],
+ "would_change": [
+  "A public paper naming the weakened cryptography."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

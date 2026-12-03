@@ -54,6 +54,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 2 December 2026:** [Lawmakers say Jensen Huang now agrees some Nvidia chips reached China](stories/nvidia-huang-diversion-testimony.json) · [The NSA says move to post-quantum encryption now, after AI companies disclosed discoveries](stories/nsa-pqc-ai-discoveries.json) · [Claude can run in a customer’s own data centre, operated by AWS](stories/claude-aws-ai-factories.json) · [A reporter’s Apple Watch summarised strangers’ conversations](stories/apple-watch-recap-bystanders.json) · [Ai2’s MolmoWeb 2, open web agents that run on your own machine](stories/molmoweb-2-open-agents.json)
 
+**Morning, 3 December 2026:** [Icecat sues OpenAI in Amsterdam to get its data out of ChatGPT](stories/icecat-sues-openai.json) · [An AI agent matched private investigators at finding private facts, at an eighteenth of the cost](stories/ai-agents-mass-profiling.json) · [Cloudflare moves its post-quantum deadline to 2027](stories/cloudflare-post-quantum-2027.json) · [CNBC reports Nvidia chips trained a satellite's AI later used by Iran](stories/nvidia-a800-iran-satellite.json) · [Tether's VisionPsy2, an open image-reading model that runs on a phone](stories/visionpsy2-phone-vision.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

@@ -1,0 +1,146 @@
+{
+ "id": "icecat-sues-openai",
+ "title": "Icecat, a Dutch product-data company, sues OpenAI in Amsterdam and asks for its data to be removed from ChatGPT",
+ "date": "2026-12-02",
+ "summary": "Icecat, an Amsterdam company that sells product specifications to online shops, has taken OpenAI to the District Court of Amsterdam. It says OpenAI's crawler, GPTBot, copied its database despite opt-outs, with peaks of 1.4 million requests a day, and that ChatGPT now repeats its datasheets. It asks for damages, which NOS reports Icecat estimates at 155 million euros, and for its data to be removed from ChatGPT's training. The case rests partly on the EU's database right, which the US lacks. OpenAI told NOS it disagrees and that its models were developed in accordance with applicable law. Every claim about the crawling comes from Icecat; the writ is not public.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A European law the US does not have, tested against ChatGPT."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Icecat is taking OpenAI to the District Court of Amsterdam, accusing it of scraping and reusing its database to train ChatGPT; it demands an end to the infringement, removal of the data from the models and compensation for lost licensing revenue.",
+   "who": "Icecat",
+   "status": "read",
+   "sources": [
+    "icecat"
+   ]
+  },
+  {
+   "text": "Icecat says its server logs show OpenAI's GPTBot crawling its systems with peaks of up to 1.4 million URL requests per day, and that ChatGPT can produce complete product specifications that follow its taxonomy and reproduce its database.",
+   "who": "Icecat",
+   "status": "said",
+   "sources": [
+    "icecat"
+   ]
+  },
+  {
+   "text": "Icecat says OpenAI ignored the explicit opt-outs and Fair Use Policy on its websites, and that OpenAI rejected its claims in full before the suit, citing US law and the EU text and data mining exception.",
+   "who": "Icecat",
+   "status": "said",
+   "sources": [
+    "icecat",
+    "maccus"
+   ]
+  },
+  {
+   "text": "Icecat demands the mandatory removal of all previously scraped Icecat data from ChatGPT's training model.",
+   "who": "Icecat",
+   "status": "read",
+   "sources": [
+    "icecat"
+   ]
+  },
+  {
+   "text": "NOS reported that Icecat estimates total damages at 155 million euros, chiefly licence fees it says it missed over four years; the figure is not in Icecat's English release.",
+   "who": "NOS, via Maccus",
+   "status": "read",
+   "sources": [
+    "nos",
+    "maccus"
+   ]
+  },
+  {
+   "text": "The claim rests partly on the EU database right, from a 1996 directive, which protects a database maker's substantial investment; the United States has no such right.",
+   "who": "Maccus",
+   "status": "read",
+   "sources": [
+    "maccus",
+    "wdb"
+   ]
+  },
+  {
+   "text": "OpenAI told NOS it disagrees with Icecat's accusations and that its models were developed in accordance with applicable law.",
+   "who": "OpenAI, via NOS",
+   "status": "said",
+   "sources": [
+    "nos",
+    "maccus"
+   ]
+  },
+  {
+   "text": "Martin Senftleben, professor of intellectual property at the University of Amsterdam, told NOS the case could stand a good chance on the database right if Icecat shows a substantial investment in its database.",
+   "who": "Martin Senftleben, via NOS",
+   "status": "said",
+   "sources": [
+    "nos",
+    "maccus"
+   ]
+  },
+  {
+   "text": "The writ is not public, every claim about the crawling, opt-outs and reproduced datasheets comes from Icecat and its own logs, and no hearing date has been published.",
+   "who": "Maccus",
+   "status": "read",
+   "sources": [
+    "maccus"
+   ]
+  },
+  {
+   "text": "Whether an Amsterdam court accepts the database-right claim against ChatGPT is undecided.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "maccus"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "icecat",
+   "url": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/",
+   "publisher": "Icecat",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "nos",
+   "url": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen",
+   "publisher": "NOS",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "maccus",
+   "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+   "publisher": "Maccus (Marc Winer)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "wdb",
+   "url": "https://en.wikipedia.org/wiki/Database_right",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "The writ, and OpenAI's written defence.",
+  "A hearing date."
+ ],
+ "would_change": [
+  "A court ruling that the EU text and data mining exception covers the crawling."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
