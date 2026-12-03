@@ -1,0 +1,100 @@
+{
+ "id": "molmoweb-2-open-agents",
+ "title": "Ai2 releases MolmoWeb 2, open web-browsing agents from 4B to 27B that run on your own machine",
+ "date": "2026-12-02",
+ "summary": "The Allen Institute for AI released MolmoWeb 2, visual web agents that click, type and scroll on real pages, in three sizes from 4B to 27B, with weights, training data, training code and evaluation harness. Ai2 says reinforcement learning on live websites raised the 27B model's perfect completion of long browsing tasks from 37.8% to 46.0%, and that 4,000 refusal examples raised its refusal of harmful requests to 95.5%. By Ai2's own figures most long tasks are still not done perfectly, and sites are increasingly asking agents to prove who they are.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An open web agent you can run at home."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Ai2 released MolmoWeb 2, a family of visual web agents, with model weights and training data for three sizes from a compact 4B model to a 27B model, plus training code and an evaluation harness for setup on your own machine.",
+   "who": "Ai2",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "Ai2 says many of the most capable web agents remain proprietary.",
+   "who": "Ai2",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "On the Odysseys test of long browsing tasks, the share of tasks MolmoWeb 2 27B completed perfectly rose from 37.8% after supervised training to 46.0% after reinforcement learning on live websites.",
+   "who": "Ai2",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "Adding 4,000 one-step refusal examples raised the 27B model's refusal rate on harmful requests in the WebTailBench-Refusals test from 61.9% to 95.5%, Ai2 reports.",
+   "who": "Ai2",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "Token Security, writing in Bleeping Computer, says that on the web, reading will stay mostly open but acting will require proof of who or what is taking the action.",
+   "who": "Token Security, via Bleeping Computer",
+   "status": "read",
+   "sources": [
+    "bleeping"
+   ]
+  },
+  {
+   "text": "By Ai2's own figures, 54% of long browsing tasks were not completed perfectly; no outside test of the agents was found.",
+   "who": "Ai2; our reading",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "How the agents perform outside Ai2's own tests is not yet measured by others.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "ai2"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ai2",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "publisher": "Ai2 (Hugging Face blog)",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "bleeping",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "publisher": "Bleeping Computer (Token Security)",
+   "kind": "critic",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "Independent tests of MolmoWeb 2 on live sites."
+ ],
+ "would_change": [
+  "An outside benchmark that does not reproduce the 46% figure."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

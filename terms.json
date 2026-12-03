@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories"]
   },
   {
    "id": "fair-dealing",
@@ -474,6 +474,28 @@
    "used_in": [
     "baidu-unlimited-svg"
    ]
+  },
+  {
+   "id": "post-quantum-cryptography",
+   "term": "Post-quantum cryptography",
+   "aka": ["PQC", "quantum-resistant encryption"],
+   "says": "Newer ways of locking data and signing messages, built on maths problems that are thought, though not proven, to stay hard even for quantum computers. The US standards are ML-KEM for setting up secret keys and ML-DSA for signatures.",
+   "use_when": "A story is about governments or companies replacing today's encryption before it can be broken, by quantum computers or by new discoveries.",
+   "not": "Not encryption that uses a quantum computer; it runs on ordinary machines. 'Thought to be secure' is not a proof.",
+   "source": {"title": "Post-quantum cryptography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"},
+   "see": ["public-key-cryptography", "lattice-based-cryptography"],
+   "used_in": ["nsa-pqc-ai-discoveries"]
+  },
+  {
+   "id": "on-premises",
+   "term": "On-premises",
+   "aka": ["on-prem"],
+   "says": "Software that runs on computers in the user's own building, rather than in someone else's data centre or cloud.",
+   "use_when": "A story is about a company keeping its data and its AI in its own building, usually for law, secrecy or control.",
+   "not": "Not the same as owning or running it yourself: an on-premises system can still be operated by its vendor.",
+   "source": {"title": "On-premises software (Wikipedia)", "url": "https://en.wikipedia.org/wiki/On-premises_software"},
+   "see": ["zero-data-retention", "open-weights"],
+   "used_in": ["claude-aws-ai-factories"]
   }
 ]
 }

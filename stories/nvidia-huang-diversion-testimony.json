@@ -1,0 +1,135 @@
+{
+ "id": "nvidia-huang-diversion-testimony",
+ "title": "Lawmakers say Jensen Huang now agrees some Nvidia chips reached China; Nvidia says it complied with the law",
+ "date": "2026-12-02",
+ "summary": "After nearly twelve hours of closed-door questioning by two House committees on 1 December, Rep. Gregory Meeks said Nvidia's chief executive admitted under oath that some Nvidia chips had been diverted to China, which he had previously denied. Huang's prepared remarks said Nvidia complied with export laws and did not sell restricted chips to any customer it believed was diverting them. Nvidia says it will hire a chief compliance officer and require customers to run chip-tracking software. Lawmakers plan to release a transcript; Huang testifies publicly to the Senate Banking Committee on 3 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Who answers for where the chips went, now under oath."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Afterwards, Rep. Gregory Meeks said Jensen Huang admitted under oath that he now agrees some Nvidia chips had been diverted to China, which was not the case when he made prior statements denying diversion.",
+   "who": "Rep. Gregory Meeks, via CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Meeks said Huang acknowledged that some American AI chips had been diverted to China, which he had previously denied, but did not specifically say he believed Nvidia chips were being diverted.",
+   "who": "Rep. Gregory Meeks, via NPR",
+   "status": "read",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "On Tuesday 1 December, Huang answered questions under oath for nearly 12 hours, behind closed doors, from leaders of the House Foreign Affairs Committee and the House Select Committee on China; lawmakers said they plan to release a transcript.",
+   "who": "NPR",
+   "status": "read",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "In prepared remarks, Huang said Nvidia complied with all applicable export control and national security laws and had not sold restricted chips to any customer it believed was diverting or would divert chips to China.",
+   "who": "Jensen Huang, via CNBC and NPR",
+   "status": "read",
+   "sources": [
+    "cnbc",
+    "npr"
+   ]
+  },
+  {
+   "text": "Rep. Brian Mast, the committee's Republican chairman, described 'a willful blindness' about national security and said the most frequent answers were 'I do not recall' or 'I don't know'.",
+   "who": "Rep. Brian Mast, via NPR",
+   "status": "read",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "Rep. John Moolenaar said Huang dropped his longstanding argument that chip smuggling is 'fake news'.",
+   "who": "Rep. John Moolenaar, via CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "Nvidia said it would hire a chief compliance officer and begin requiring customers to use software that tracks Nvidia chips.",
+   "who": "Nvidia, via NPR",
+   "status": "read",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "Nvidia said Huang appeared as part of its ongoing commitment to transparency and open engagement with the government.",
+   "who": "Nvidia spokesperson John Rizzo, via NPR",
+   "status": "read",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "Megaspeed, the Singapore customer suspected of sending chips to China, has denied wrongdoing.",
+   "who": "Megaspeed, via NPR",
+   "status": "read",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "What the transcript shows Huang actually said is not yet public.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "npr"
+   ]
+  },
+  {
+   "text": "Reports differ on whose chips Huang meant: CNBC quotes Meeks's statement that Huang now agrees some Nvidia chips were diverted to China, while NPR reports Meeks said Huang acknowledged that some American AI chips were diverted but did not specifically say Nvidia chips were.",
+   "who": "CNBC; NPR",
+   "status": "open",
+   "sources": [
+    "cnbc",
+    "npr"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "publisher": "CNBC (Arjun Kharpal)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "npr",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "publisher": "NPR (Maham Javaid)",
+   "kind": "report",
+   "published": "2026-12-01",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "The committees' transcript.",
+  "Huang's public Senate Banking testimony on 3 December."
+ ],
+ "would_change": [
+  "A transcript showing Huang said something different from the lawmakers' account."
+ ],
+ "trend": {
+  "hn": 140,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

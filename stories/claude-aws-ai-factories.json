@@ -1,0 +1,118 @@
+{
+ "id": "claude-aws-ai-factories",
+ "title": "Claude can now run in a customer's own data centre, built and operated by AWS",
+ "date": "2026-12-02",
+ "summary": "Anthropic and AWS announced Claude via AWS AI Factories: enterprises provide the building, power and cooling, AWS builds and operates the machines, and prompts and answers stay on the premises. It is the first time Claude runs outside AWS's and Anthropic's own facilities. TechCrunch notes the move takes Claude where companies have been turning to open-weight models they can run themselves; AWS still operates the deployment, with operator nationality agreed with the customer.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A closed model moves into the customer's building."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Claude via AWS AI Factories lets enterprises run Claude in their own data centre on a dedicated deployment that AWS builds and operates, with inference on infrastructure in the customer's data centre so inputs and outputs stay on premises.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "claude"
+   ]
+  },
+  {
+   "text": "Customers provide the data centre space, power and cooling; AWS deploys and operates it, and customer and AWS jointly agree on operator nationality and security clearance.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "claude"
+   ]
+  },
+  {
+   "text": "TechCrunch reports this is the first time enterprise customers can run Claude in their own data centers.",
+   "who": "TechCrunch",
+   "status": "read",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "Anthropic says customers working in a highly regulated industry, or under strict data sovereignty laws that require keeping data on premises, want to run the most capable models in their own data centers.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "claude"
+   ]
+  },
+  {
+   "text": "Amazon says its Nitro v7 isolation, which keeps the model provider and AWS from accessing prompts and outputs, is one reason Anthropic allowed it.",
+   "who": "Amazon, via TechCrunch",
+   "status": "read",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "TechCrunch notes that enterprises are increasingly adopting open-weight models they can run on their own hardware without trusting a lab, and that the deal puts Claude where it otherwise could not go.",
+   "who": "TechCrunch",
+   "status": "read",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "It is available only in approved geographies, and access to Claude Fable models varies by geography.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "claude"
+   ]
+  },
+  {
+   "text": "Price and the first customers live were not in what was read.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "claude",
+    "techcrunch"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "claude",
+   "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "publisher": "Anthropic",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "techcrunch",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "publisher": "TechCrunch (Julie Bort)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+   "publisher": "The Register",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "Price and the first customers live.",
+  "Whether OpenAI's or Google's closed models follow."
+ ],
+ "would_change": [
+  "An independent audit of the isolation claim."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,126 @@
+{
+ "id": "nsa-pqc-ai-discoveries",
+ "title": "The NSA says move to post-quantum encryption now, after AI companies disclosed discoveries",
+ "date": "2026-12-02",
+ "summary": "On 2 December the NSA advised owners of US national security systems to immediately accelerate the move to post-quantum cryptography, saying frontier AI companies had disclosed recent discoveries that affect some cryptography in use. A joint statement from ONCD, NSA and CISA says these advances do not present an immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support the guidance. The NSA names no company and no discovery; the cryptographer Filippo Valsorda reads the advisory as pointing at 256-bit elliptic curves.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "AI found something about today's codes, and the government says hurry."
+  }
+ ],
+ "claims": [
+  {
+   "text": "NSA advises National Security Systems owners, operators and vendors to immediately accelerate the transition to post-quantum cryptography.",
+   "who": "NSA",
+   "status": "read",
+   "sources": [
+    "nsa"
+   ]
+  },
+  {
+   "text": "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use, the NSA says.",
+   "who": "NSA",
+   "status": "read",
+   "sources": [
+    "nsa"
+   ]
+  },
+  {
+   "text": "Adversaries are already collecting encrypted information to decrypt once the capabilities become available, the NSA says.",
+   "who": "NSA",
+   "status": "read",
+   "sources": [
+    "nsa"
+   ]
+  },
+  {
+   "text": "The joint statement from ONCD, NSA and CISA says that, in consultation with the companies, recent SI advances do not present an immediate and widespread threat to that cryptography.",
+   "who": "ONCD, NSA and CISA",
+   "status": "read",
+   "sources": [
+    "joint"
+   ]
+  },
+  {
+   "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a joint statement that they strongly support the guidance and will help organizations make the change.",
+   "who": "Anthropic and seven others",
+   "status": "read",
+   "sources": [
+    "anthropic"
+   ]
+  },
+  {
+   "text": "Filippo Valsorda reads the advisory as saying 256-bit elliptic curves (P-256 and Curve25519) are likely broken or significantly weaker than thought, with RSA and P-384 as stopgaps; this is his reading between the lines, not a statement by the NSA.",
+   "who": "Filippo Valsorda",
+   "status": "read",
+   "sources": [
+    "filippo"
+   ]
+  },
+  {
+   "text": "Which company found what, and how practical any attack is, has not been made public.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "nsa",
+    "joint"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nsa",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "publisher": "NSA",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "joint",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+   "publisher": "ONCD, NSA and CISA",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "publisher": "Anthropic (joint statement of eight companies)",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "filippo",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "publisher": "Filippo Valsorda",
+   "kind": "critic",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "register",
+   "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "publisher": "The Register (Brandon Vigliarolo)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "What the companies disclosed, and to whom else.",
+  "Whether NIST or the NSA name the affected algorithms."
+ ],
+ "would_change": [
+  "A published attack on a widely used curve, or an official statement that none is affected."
+ ],
+ "trend": {
+  "hn": 1745,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -164,6 +164,285 @@
    }
   },
   {
+   "id": "nvidia-huang-diversion-testimony",
+   "title": "Lawmakers say Jensen Huang now agrees some Nvidia chips reached China; Nvidia says it complied with the law",
+   "content_text": "After nearly twelve hours of closed-door questioning by two House committees on 1 December, Rep. Gregory Meeks said Nvidia's chief executive admitted under oath that some Nvidia chips had been diverted to China, which he had previously denied. Huang's prepared remarks said Nvidia complied with export laws and did not sell restricted chips to any customer it believed was diverting them. Nvidia says it will hire a chief compliance officer and require customers to run chip-tracking software. Lawmakers plan to release a transcript; Huang testifies publicly to the Senate Banking Committee on 3 December.",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "nvidia-huang-diversion-testimony",
+    "title": "Lawmakers say Jensen Huang now agrees some Nvidia chips reached China; Nvidia says it complied with the law",
+    "date": "2026-12-02",
+    "summary": "After nearly twelve hours of closed-door questioning by two House committees on 1 December, Rep. Gregory Meeks said Nvidia's chief executive admitted under oath that some Nvidia chips had been diverted to China, which he had previously denied. Huang's prepared remarks said Nvidia complied with export laws and did not sell restricted chips to any customer it believed was diverting them. Nvidia says it will hire a chief compliance officer and require customers to run chip-tracking software. Lawmakers plan to release a transcript; Huang testifies publicly to the Senate Banking Committee on 3 December.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Who answers for where the chips went, now under oath."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Afterwards, Rep. Gregory Meeks said Jensen Huang admitted under oath that he now agrees some Nvidia chips had been diverted to China, which was not the case when he made prior statements denying diversion.",
+      "who": "Rep. Gregory Meeks, via CNBC",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Meeks said Huang acknowledged that some American AI chips had been diverted to China, which he had previously denied, but did not specifically say he believed Nvidia chips were being diverted.",
+      "who": "Rep. Gregory Meeks, via NPR",
+      "status": "read",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "On Tuesday 1 December, Huang answered questions under oath for nearly 12 hours, behind closed doors, from leaders of the House Foreign Affairs Committee and the House Select Committee on China; lawmakers said they plan to release a transcript.",
+      "who": "NPR",
+      "status": "read",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "In prepared remarks, Huang said Nvidia complied with all applicable export control and national security laws and had not sold restricted chips to any customer it believed was diverting or would divert chips to China.",
+      "who": "Jensen Huang, via CNBC and NPR",
+      "status": "read",
+      "sources": [
+       "cnbc",
+       "npr"
+      ]
+     },
+     {
+      "text": "Rep. Brian Mast, the committee's Republican chairman, described 'a willful blindness' about national security and said the most frequent answers were 'I do not recall' or 'I don't know'.",
+      "who": "Rep. Brian Mast, via NPR",
+      "status": "read",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "Rep. John Moolenaar said Huang dropped his longstanding argument that chip smuggling is 'fake news'.",
+      "who": "Rep. John Moolenaar, via CNBC",
+      "status": "read",
+      "sources": [
+       "cnbc"
+      ]
+     },
+     {
+      "text": "Nvidia said it would hire a chief compliance officer and begin requiring customers to use software that tracks Nvidia chips.",
+      "who": "Nvidia, via NPR",
+      "status": "read",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "Nvidia said Huang appeared as part of its ongoing commitment to transparency and open engagement with the government.",
+      "who": "Nvidia spokesperson John Rizzo, via NPR",
+      "status": "read",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "Megaspeed, the Singapore customer suspected of sending chips to China, has denied wrongdoing.",
+      "who": "Megaspeed, via NPR",
+      "status": "read",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "What the transcript shows Huang actually said is not yet public.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "npr"
+      ]
+     },
+     {
+      "text": "Reports differ on whose chips Huang meant: CNBC quotes Meeks's statement that Huang now agrees some Nvidia chips were diverted to China, while NPR reports Meeks said Huang acknowledged that some American AI chips were diverted but did not specifically say Nvidia chips were.",
+      "who": "CNBC; NPR",
+      "status": "open",
+      "sources": [
+       "cnbc",
+       "npr"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "publisher": "CNBC (Arjun Kharpal)",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "npr",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "publisher": "NPR (Maham Javaid)",
+      "kind": "report",
+      "published": "2026-12-01",
+      "read": "2026-12-02"
+     }
+    ],
+    "to_find": [
+     "The committees' transcript.",
+     "Huang's public Senate Banking testimony on 3 December."
+    ],
+    "would_change": [
+     "A transcript showing Huang said something different from the lawmakers' account."
+    ],
+    "trend": {
+     "hn": 140,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "nsa-pqc-ai-discoveries",
+   "title": "The NSA says move to post-quantum encryption now, after AI companies disclosed discoveries",
+   "content_text": "On 2 December the NSA advised owners of US national security systems to immediately accelerate the move to post-quantum cryptography, saying frontier AI companies had disclosed recent discoveries that affect some cryptography in use. A joint statement from ONCD, NSA and CISA says these advances do not present an immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support the guidance. The NSA names no company and no discovery; the cryptographer Filippo Valsorda reads the advisory as pointing at 256-bit elliptic curves.",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "nsa-pqc-ai-discoveries",
+    "title": "The NSA says move to post-quantum encryption now, after AI companies disclosed discoveries",
+    "date": "2026-12-02",
+    "summary": "On 2 December the NSA advised owners of US national security systems to immediately accelerate the move to post-quantum cryptography, saying frontier AI companies had disclosed recent discoveries that affect some cryptography in use. A joint statement from ONCD, NSA and CISA says these advances do not present an immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support the guidance. The NSA names no company and no discovery; the cryptographer Filippo Valsorda reads the advisory as pointing at 256-bit elliptic curves.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "AI found something about today's codes, and the government says hurry."
+     }
+    ],
+    "claims": [
+     {
+      "text": "NSA advises National Security Systems owners, operators and vendors to immediately accelerate the transition to post-quantum cryptography.",
+      "who": "NSA",
+      "status": "read",
+      "sources": [
+       "nsa"
+      ]
+     },
+     {
+      "text": "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use, the NSA says.",
+      "who": "NSA",
+      "status": "read",
+      "sources": [
+       "nsa"
+      ]
+     },
+     {
+      "text": "Adversaries are already collecting encrypted information to decrypt once the capabilities become available, the NSA says.",
+      "who": "NSA",
+      "status": "read",
+      "sources": [
+       "nsa"
+      ]
+     },
+     {
+      "text": "The joint statement from ONCD, NSA and CISA says that, in consultation with the companies, recent SI advances do not present an immediate and widespread threat to that cryptography.",
+      "who": "ONCD, NSA and CISA",
+      "status": "read",
+      "sources": [
+       "joint"
+      ]
+     },
+     {
+      "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a joint statement that they strongly support the guidance and will help organizations make the change.",
+      "who": "Anthropic and seven others",
+      "status": "read",
+      "sources": [
+       "anthropic"
+      ]
+     },
+     {
+      "text": "Filippo Valsorda reads the advisory as saying 256-bit elliptic curves (P-256 and Curve25519) are likely broken or significantly weaker than thought, with RSA and P-384 as stopgaps; this is his reading between the lines, not a statement by the NSA.",
+      "who": "Filippo Valsorda",
+      "status": "read",
+      "sources": [
+       "filippo"
+      ]
+     },
+     {
+      "text": "Which company found what, and how practical any attack is, has not been made public.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "nsa",
+       "joint"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "nsa",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "publisher": "NSA",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "joint",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "publisher": "ONCD, NSA and CISA",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "publisher": "Anthropic (joint statement of eight companies)",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "filippo",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "publisher": "Filippo Valsorda",
+      "kind": "critic",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "register",
+      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "publisher": "The Register (Brandon Vigliarolo)",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     }
+    ],
+    "to_find": [
+     "What the companies disclosed, and to whom else.",
+     "Whether NIST or the NSA name the affected algorithms."
+    ],
+    "would_change": [
+     "A published attack on a widely used curve, or an official statement that none is affected."
+    ],
+    "trend": {
+     "hn": 1745,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "nhs-cari-heart-nice",
    "title": "England's health assessor lets the NHS use an AI heart-risk reading of CT scans, and says it is not yet shown to prevent heart attacks",
    "content_text": "NICE published guidance on 2 December letting the NHS use CaRi-Heart, an AI reading of inflammation around the heart's arteries on a CT scan, routinely for adults whose scan shows no blocked arteries, and for those with blockages only while more evidence is gathered over three years. The Guardian reports Oxford figures projecting thousands fewer deaths. NICE itself says there is no direct evidence that management guided by the test reduces heart attacks or strokes.",
@@ -282,6 +561,115 @@
    }
   },
   {
+   "id": "molmoweb-2-open-agents",
+   "title": "Ai2 releases MolmoWeb 2, open web-browsing agents from 4B to 27B that run on your own machine",
+   "content_text": "The Allen Institute for AI released MolmoWeb 2, visual web agents that click, type and scroll on real pages, in three sizes from 4B to 27B, with weights, training data, training code and evaluation harness. Ai2 says reinforcement learning on live websites raised the 27B model's perfect completion of long browsing tasks from 37.8% to 46.0%, and that 4,000 refusal examples raised its refusal of harmful requests to 95.5%. By Ai2's own figures most long tasks are still not done perfectly, and sites are increasingly asking agents to prove who they are.",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "molmoweb-2-open-agents",
+    "title": "Ai2 releases MolmoWeb 2, open web-browsing agents from 4B to 27B that run on your own machine",
+    "date": "2026-12-02",
+    "summary": "The Allen Institute for AI released MolmoWeb 2, visual web agents that click, type and scroll on real pages, in three sizes from 4B to 27B, with weights, training data, training code and evaluation harness. Ai2 says reinforcement learning on live websites raised the 27B model's perfect completion of long browsing tasks from 37.8% to 46.0%, and that 4,000 refusal examples raised its refusal of harmful requests to 95.5%. By Ai2's own figures most long tasks are still not done perfectly, and sites are increasingly asking agents to prove who they are.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "An open web agent you can run at home."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Ai2 released MolmoWeb 2, a family of visual web agents, with model weights and training data for three sizes from a compact 4B model to a 27B model, plus training code and an evaluation harness for setup on your own machine.",
+      "who": "Ai2",
+      "status": "read",
+      "sources": [
+       "ai2"
+      ]
+     },
+     {
+      "text": "Ai2 says many of the most capable web agents remain proprietary.",
+      "who": "Ai2",
+      "status": "read",
+      "sources": [
+       "ai2"
+      ]
+     },
+     {
+      "text": "On the Odysseys test of long browsing tasks, the share of tasks MolmoWeb 2 27B completed perfectly rose from 37.8% after supervised training to 46.0% after reinforcement learning on live websites.",
+      "who": "Ai2",
+      "status": "read",
+      "sources": [
+       "ai2"
+      ]
+     },
+     {
+      "text": "Adding 4,000 one-step refusal examples raised the 27B model's refusal rate on harmful requests in the WebTailBench-Refusals test from 61.9% to 95.5%, Ai2 reports.",
+      "who": "Ai2",
+      "status": "read",
+      "sources": [
+       "ai2"
+      ]
+     },
+     {
+      "text": "Token Security, writing in Bleeping Computer, says that on the web, reading will stay mostly open but acting will require proof of who or what is taking the action.",
+      "who": "Token Security, via Bleeping Computer",
+      "status": "read",
+      "sources": [
+       "bleeping"
+      ]
+     },
+     {
+      "text": "By Ai2's own figures, 54% of long browsing tasks were not completed perfectly; no outside test of the agents was found.",
+      "who": "Ai2; our reading",
+      "status": "read",
+      "sources": [
+       "ai2"
+      ]
+     },
+     {
+      "text": "How the agents perform outside Ai2's own tests is not yet measured by others.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "ai2"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "ai2",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "publisher": "Ai2 (Hugging Face blog)",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "bleeping",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "publisher": "Bleeping Computer (Token Security)",
+      "kind": "critic",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     }
+    ],
+    "to_find": [
+     "Independent tests of MolmoWeb 2 on live sites."
+    ],
+    "would_change": [
+     "An outside benchmark that does not reproduce the 46% figure."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "clay-prize-riemann-ai",
    "title": "The Clay institute has not decided whether its $1 million Riemann prize can go to a proof made with Claude",
    "content_text": "The Clay Mathematics Institute's president, Martin Bridson, told the BBC the institute has not decided who could receive the $1 million Millennium Prize for the Riemann hypothesis, after Levent Alpöge, who works for Anthropic, said he proved it with an unreleased version of Claude. The prize rules written in 2018 require publication in a qualifying outlet, two years' wait and general acceptance first. Oxford's James Maynard called a proof no human fully understands slightly unsatisfying.",
@@ -384,6 +772,133 @@
     "would_change": [
      "The institute amending its rules for AI-assisted proofs.",
      "A published decision on the prize."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "claude-aws-ai-factories",
+   "title": "Claude can now run in a customer's own data centre, built and operated by AWS",
+   "content_text": "Anthropic and AWS announced Claude via AWS AI Factories: enterprises provide the building, power and cooling, AWS builds and operates the machines, and prompts and answers stay on the premises. It is the first time Claude runs outside AWS's and Anthropic's own facilities. TechCrunch notes the move takes Claude where companies have been turning to open-weight models they can run themselves; AWS still operates the deployment, with operator nationality agreed with the customer.",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "claude-aws-ai-factories",
+    "title": "Claude can now run in a customer's own data centre, built and operated by AWS",
+    "date": "2026-12-02",
+    "summary": "Anthropic and AWS announced Claude via AWS AI Factories: enterprises provide the building, power and cooling, AWS builds and operates the machines, and prompts and answers stay on the premises. It is the first time Claude runs outside AWS's and Anthropic's own facilities. TechCrunch notes the move takes Claude where companies have been turning to open-weight models they can run themselves; AWS still operates the deployment, with operator nationality agreed with the customer.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A closed model moves into the customer's building."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Claude via AWS AI Factories lets enterprises run Claude in their own data centre on a dedicated deployment that AWS builds and operates, with inference on infrastructure in the customer's data centre so inputs and outputs stay on premises.",
+      "who": "Anthropic",
+      "status": "read",
+      "sources": [
+       "claude"
+      ]
+     },
+     {
+      "text": "Customers provide the data centre space, power and cooling; AWS deploys and operates it, and customer and AWS jointly agree on operator nationality and security clearance.",
+      "who": "Anthropic",
+      "status": "read",
+      "sources": [
+       "claude"
+      ]
+     },
+     {
+      "text": "TechCrunch reports this is the first time enterprise customers can run Claude in their own data centers.",
+      "who": "TechCrunch",
+      "status": "read",
+      "sources": [
+       "techcrunch"
+      ]
+     },
+     {
+      "text": "Anthropic says customers working in a highly regulated industry, or under strict data sovereignty laws that require keeping data on premises, want to run the most capable models in their own data centers.",
+      "who": "Anthropic",
+      "status": "read",
+      "sources": [
+       "claude"
+      ]
+     },
+     {
+      "text": "Amazon says its Nitro v7 isolation, which keeps the model provider and AWS from accessing prompts and outputs, is one reason Anthropic allowed it.",
+      "who": "Amazon, via TechCrunch",
+      "status": "read",
+      "sources": [
+       "techcrunch"
+      ]
+     },
+     {
+      "text": "TechCrunch notes that enterprises are increasingly adopting open-weight models they can run on their own hardware without trusting a lab, and that the deal puts Claude where it otherwise could not go.",
+      "who": "TechCrunch",
+      "status": "read",
+      "sources": [
+       "techcrunch"
+      ]
+     },
+     {
+      "text": "It is available only in approved geographies, and access to Claude Fable models varies by geography.",
+      "who": "Anthropic",
+      "status": "read",
+      "sources": [
+       "claude"
+      ]
+     },
+     {
+      "text": "Price and the first customers live were not in what was read.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "claude",
+       "techcrunch"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "claude",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "publisher": "Anthropic",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "publisher": "TechCrunch (Julie Bort)",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+      "publisher": "The Register",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     }
+    ],
+    "to_find": [
+     "Price and the first customers live.",
+     "Whether OpenAI's or Google's closed models follow."
+    ],
+    "would_change": [
+     "An independent audit of the isolation claim."
     ],
     "trend": {
      "hn": null,
@@ -592,6 +1107,109 @@
     ],
     "trend": {
      "hn": 27,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "apple-watch-recap-bystanders",
+   "title": "A reporter's Apple Watch summarised strangers' conversations; Apple says it is built to focus on the wearer's",
+   "content_text": "Apple's Siri Recap on Apple Watch Series 12 and Ultra 4 takes notes on conversations through the day and makes summaries; Live Rewind shows the last 15 seconds of speech as text. Apple says audio is never recorded, speakers are not identified, and Recap is designed to summarise the conversation most audible to the wearer. Joseph Cox of 404 Media reports that in his tests at a cafe the watch summarised a barista's talk with him, who did not know, and conversations he was not part of.",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "apple-watch-recap-bystanders",
+    "title": "A reporter's Apple Watch summarised strangers' conversations; Apple says it is built to focus on the wearer's",
+    "date": "2026-12-02",
+    "summary": "Apple's Siri Recap on Apple Watch Series 12 and Ultra 4 takes notes on conversations through the day and makes summaries; Live Rewind shows the last 15 seconds of speech as text. Apple says audio is never recorded, speakers are not identified, and Recap is designed to summarise the conversation most audible to the wearer. Joseph Cox of 404 Media reports that in his tests at a cafe the watch summarised a barista's talk with him, who did not know, and conversations he was not part of.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A wrist that takes notes on everyone in the room."
+     }
+    ],
+    "claims": [
+     {
+      "text": "On Apple Watch Series 12 and Apple Watch Ultra 4, Siri Recap ambiently takes notes on your conversations throughout your day and creates high-level summaries; Live Rewind shows the last 15 seconds of speech as text when you double-press the Digital Crown.",
+      "who": "Apple",
+      "status": "read",
+      "sources": [
+       "apple"
+      ]
+     },
+     {
+      "text": "Apple says Audio Intelligence features don't create audio recordings and don't identify and attribute speakers, and that each feature is opt-in: the wearer turns it on.",
+      "who": "Apple",
+      "status": "read",
+      "sources": [
+       "apple"
+      ]
+     },
+     {
+      "text": "Apple says Siri Recap is designed to summarize the conversation most audible to you, focusing on yours in noisy or group settings.",
+      "who": "Apple",
+      "status": "read",
+      "sources": [
+       "apple"
+      ]
+     },
+     {
+      "text": "Joseph Cox reports that a barista he chatted with had no idea his Apple Watch was transcribing the conversation, and that the watch also captured multiple conversations he was not part of.",
+      "who": "Joseph Cox, 404 Media",
+      "status": "read",
+      "sources": [
+       "404"
+      ]
+     },
+     {
+      "text": "Apple advises users to be mindful of those around them where conversations might be private or sensitive.",
+      "who": "Apple",
+      "status": "read",
+      "sources": [
+       "apple"
+      ]
+     },
+     {
+      "text": "How often Recap summarises people who are not talking to the wearer has not been measured.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "404",
+       "apple"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "apple",
+      "url": "https://support.apple.com/148354",
+      "publisher": "Apple Support",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     },
+     {
+      "id": "404",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "publisher": "404 Media (Joseph Cox), opening paragraphs read; the rest is for paying members",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-02"
+     }
+    ],
+    "to_find": [
+     "Apple's answer to 404 Media's test.",
+     "How recording-consent laws apply to summaries without audio."
+    ],
+    "would_change": [
+     "A test across many settings showing Recap rarely captures bystanders."
+    ],
+    "trend": {
+     "hn": 60,
      "lobsters": null,
      "x": null
     },

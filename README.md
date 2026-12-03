@@ -52,6 +52,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 2 December 2026:** [The Clay institute has not decided whether its Riemann prize can go to a proof made with Claude](stories/clay-prize-riemann-ai.json) · [Shared AI mistakes come from the answer keys, teachers and graders, a paper argues](stories/taught-alike-graded-alike.json) · [Tencent, Alibaba and ByteDance move part of their Nvidia budgets to Chinese chips, Reuters reports](stories/china-giants-nvidia-budgets.json) · [The NHS may use an AI heart-risk reading of CT scans, not yet shown to prevent heart attacks](stories/nhs-cari-heart-nice.json) · [Baidu’s open model redraws pictures as editable drawings](stories/baidu-unlimited-svg.json)
 
+**Evening, 2 December 2026:** [Lawmakers say Jensen Huang now agrees some Nvidia chips reached China](stories/nvidia-huang-diversion-testimony.json) · [The NSA says move to post-quantum encryption now, after AI companies disclosed discoveries](stories/nsa-pqc-ai-discoveries.json) · [Claude can run in a customer’s own data centre, operated by AWS](stories/claude-aws-ai-factories.json) · [A reporter’s Apple Watch summarised strangers’ conversations](stories/apple-watch-recap-bystanders.json) · [Ai2’s MolmoWeb 2, open web agents that run on your own machine](stories/molmoweb-2-open-agents.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

@@ -1,0 +1,94 @@
+{
+ "id": "apple-watch-recap-bystanders",
+ "title": "A reporter's Apple Watch summarised strangers' conversations; Apple says it is built to focus on the wearer's",
+ "date": "2026-12-02",
+ "summary": "Apple's Siri Recap on Apple Watch Series 12 and Ultra 4 takes notes on conversations through the day and makes summaries; Live Rewind shows the last 15 seconds of speech as text. Apple says audio is never recorded, speakers are not identified, and Recap is designed to summarise the conversation most audible to the wearer. Joseph Cox of 404 Media reports that in his tests at a cafe the watch summarised a barista's talk with him, who did not know, and conversations he was not part of.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A wrist that takes notes on everyone in the room."
+  }
+ ],
+ "claims": [
+  {
+   "text": "On Apple Watch Series 12 and Apple Watch Ultra 4, Siri Recap ambiently takes notes on your conversations throughout your day and creates high-level summaries; Live Rewind shows the last 15 seconds of speech as text when you double-press the Digital Crown.",
+   "who": "Apple",
+   "status": "read",
+   "sources": [
+    "apple"
+   ]
+  },
+  {
+   "text": "Apple says Audio Intelligence features don't create audio recordings and don't identify and attribute speakers, and that each feature is opt-in: the wearer turns it on.",
+   "who": "Apple",
+   "status": "read",
+   "sources": [
+    "apple"
+   ]
+  },
+  {
+   "text": "Apple says Siri Recap is designed to summarize the conversation most audible to you, focusing on yours in noisy or group settings.",
+   "who": "Apple",
+   "status": "read",
+   "sources": [
+    "apple"
+   ]
+  },
+  {
+   "text": "Joseph Cox reports that a barista he chatted with had no idea his Apple Watch was transcribing the conversation, and that the watch also captured multiple conversations he was not part of.",
+   "who": "Joseph Cox, 404 Media",
+   "status": "read",
+   "sources": [
+    "404"
+   ]
+  },
+  {
+   "text": "Apple advises users to be mindful of those around them where conversations might be private or sensitive.",
+   "who": "Apple",
+   "status": "read",
+   "sources": [
+    "apple"
+   ]
+  },
+  {
+   "text": "How often Recap summarises people who are not talking to the wearer has not been measured.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "404",
+    "apple"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "apple",
+   "url": "https://support.apple.com/148354",
+   "publisher": "Apple Support",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  },
+  {
+   "id": "404",
+   "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+   "publisher": "404 Media (Joseph Cox), opening paragraphs read; the rest is for paying members",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-02"
+  }
+ ],
+ "to_find": [
+  "Apple's answer to 404 Media's test.",
+  "How recording-consent laws apply to summaries without audio."
+ ],
+ "would_change": [
+  "A test across many settings showing Recap rarely captures bystanders."
+ ],
+ "trend": {
+  "hn": 60,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
