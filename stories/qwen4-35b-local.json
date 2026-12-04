@@ -1,0 +1,110 @@
+{
+ "id": "qwen4-35b-local",
+ "title": "Alibaba's Qwen 4 opens with a 35-billion-parameter model built to run at home",
+ "date": "2026-12-03",
+ "summary": "Alibaba's Qwen team released Qwen4-35B-A3B under the Apache 2.0 licence, the first open model of its Qwen 4 series. It reads text, images and video, holds a million tokens of context, and is a mixture of experts: about 35 billion parameters, of which about 3.8 billion work on each token, plus a 20.5-billion-parameter lookup table. Hugging Face shipped day-one support in llama.cpp and Apple's MLX, with 4-, 6- and 8-bit builds, and measured 22% faster generation on an Apple M5 with draft tokens. The benchmarks are Qwen's own. In Hugging Face's own fine-tuning example, more training made results on held-out tasks worse, 6 of 12 then 3 of 12.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A large open model that only wakes a small part of itself per word."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Qwen4-35B-A3B is a natively multimodal mixture-of-experts model with about 35B main parameters, about 3.8B active per token and about 20.5B per-layer n-gram embedding parameters, with a 1M-token context window, under Apache-2.0.",
+   "who": "Hugging Face",
+   "status": "read",
+   "sources": [
+    "hf",
+    "card"
+   ]
+  },
+  {
+   "text": "Hugging Face shipped day-0 support across transformers, llama.cpp, vLLM, SGLang and MLX, with Q4_K_M, Q6_K and Q8_0 quantized versions.",
+   "who": "Hugging Face",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Hugging Face says three draft tokens increased generation speed 22% on an Apple Silicon M5 with the Q4 quant.",
+   "who": "Hugging Face",
+   "status": "said",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Qwen says Qwen4-35B-A3B performs comparably to the larger Qwen 3.8 Flash Next on its benchmarks.",
+   "who": "Qwen, via Hugging Face",
+   "status": "said",
+   "sources": [
+    "hf",
+    "card"
+   ]
+  },
+  {
+   "text": "On 12 held-out CyberDefense Bench tasks in Hugging Face's fine-tuning example, the base model passed 4, the update-50 adapter 6 and the update-100 adapter 3.",
+   "who": "Hugging Face",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Qwen cautions that lower reasoning effort does not always shorten multi-turn agent tasks.",
+   "who": "Qwen",
+   "status": "read",
+   "sources": [
+    "card"
+   ]
+  },
+  {
+   "text": "No outside test of the model was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Qwen says the Qwen4 open model series is now on its way, and that llama.cpp, ollama, unsloth and mlx-vlm support the Qwen4 architecture for local deployment.",
+   "who": "Qwen",
+   "status": "read",
+   "sources": [
+    "card"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/blog/qwen4",
+   "publisher": "Hugging Face",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "card",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "publisher": "Qwen (model card)",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "Independent benchmarks, and memory needs measured on a home machine."
+ ],
+ "would_change": [
+  "Outside tests that do not reproduce Qwen's scores."
+ ],
+ "trend": {
+  "hn": 248,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

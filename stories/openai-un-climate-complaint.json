@@ -1,0 +1,128 @@
+{
+ "id": "openai-un-climate-complaint",
+ "title": "ClientEarth and Leitmotiv take OpenAI's climate pollution to UN human rights experts",
+ "date": "2026-12-03",
+ "summary": "The environmental law group ClientEarth and the think tank Leitmotiv have filed a complaint with the Special Procedures of the UN Human Rights Council, the independent experts who investigate rights abuses, saying OpenAI is failing to prevent human rights harms its data centres contribute to through climate change. Leitmotiv's modelling says OpenAI's emissions over the next four years could exceed the yearly emissions of Norway and Ireland combined. The complaint is not legally binding; ClientEarth hopes a UN view could be used in future lawsuits. OpenAI told The Verge it has a responsibility to reduce its impact and wants to help utilities add clean energy. Columbia's Michael Gerrard says the council's findings are only advisory.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A rights complaint about an AI company's electricity, aimed at future courts."
+  }
+ ],
+ "claims": [
+  {
+   "text": "ClientEarth says it filed a complaint with the Special Procedures of the UN Human Rights Council, asking for clarification of OpenAI's responsibilities on climate change and what it must disclose.",
+   "who": "ClientEarth",
+   "status": "said",
+   "sources": [
+    "ce"
+   ]
+  },
+  {
+   "text": "ClientEarth cites Leitmotiv's research that OpenAI's emissions over the next four years could exceed the annual emissions of Norway and Ireland combined.",
+   "who": "ClientEarth, citing Leitmotiv",
+   "status": "said",
+   "sources": [
+    "ce",
+    "verge"
+   ]
+  },
+  {
+   "text": "The complaint is not legally binding and does not require OpenAI to appear in court; it could lead UN experts to send OpenAI a letter.",
+   "who": "The Verge",
+   "status": "read",
+   "sources": [
+    "verge"
+   ]
+  },
+  {
+   "text": "ClientEarth says a UN view backing its arguments would give it a new tool for holding AI companies to account in courtrooms.",
+   "who": "ClientEarth",
+   "status": "said",
+   "sources": [
+    "ce"
+   ]
+  },
+  {
+   "text": "OpenAI spokesperson Aaron McLear told The Verge the company has a responsibility to reduce its impact on the climate, and wants to use its purchasing power to help utilities add clean energy.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "verge"
+   ]
+  },
+  {
+   "text": "Michael Gerrard of Columbia's Sabin Center told The Verge the complaint makes a strong factual case, but the UN Human Rights Council cannot issue binding decisions; its findings are advisory.",
+   "who": "Michael Gerrard",
+   "status": "said",
+   "sources": [
+    "verge"
+   ]
+  },
+  {
+   "text": "The Verge says the complaint was sent on 1 December; ClientEarth's page says it was submitted on 3 December.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "verge",
+    "ce"
+   ]
+  },
+  {
+   "text": "ClientEarth and Leitmotiv allege OpenAI is failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.",
+   "who": "ClientEarth and Leitmotiv",
+   "status": "said",
+   "sources": [
+    "verge",
+    "ce"
+   ]
+  },
+  {
+   "text": "Whether the UN experts take up the complaint is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "ce",
+    "verge"
+   ]
+  },
+  {
+   "text": "ClientEarth says climate change threatens human rights such as food and water, health and livelihoods.",
+   "who": "ClientEarth",
+   "status": "said",
+   "sources": [
+    "ce"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ce",
+   "url": "https://www.clientearth.org/latest/legal-actions/see-latest-legal-work/we-re-targeting-open-ai-in-a-new-legal-action/",
+   "publisher": "ClientEarth",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "publisher": "The Verge (Justine Calma)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "Whether the UN special rapporteurs take the complaint up."
+ ],
+ "would_change": [
+  "A UN letter to OpenAI, or OpenAI publishing its emissions."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

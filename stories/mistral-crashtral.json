@@ -1,0 +1,110 @@
+{
+ "id": "mistral-crashtral",
+ "title": "Mistral's Crashtral predicts a car's frontal crash in seconds instead of hours",
+ "date": "2026-12-03",
+ "summary": "Mistral previewed Crash Dynamics, called Crashtral, a model trained on about 40,000 computer crash simulations of eight vehicles. It predicts how a vehicle deforms in a frontal crash in seconds; Mistral says a conventional full-vehicle simulation takes hours on hundreds or thousands of processor cores. Mistral says one model trained on all eight vehicles beats eight specialist models at its largest size, and adapts to a finer mesh with 18 times less data. Weights are due on Hugging Face in January 2027. The limits: it covers frontal crashes only, the numbers are Mistral's own, Stellantis is still evaluating it, and CASRAI notes Mistral keeps conventional simulation, physical tests and engineering sign-off as the basis of certification.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Crash physics, learned the way language models learn text."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Mistral says Crashtral predicts in seconds how a vehicle structure deforms in a frontal impact and generalizes crash physics across vehicles; weights will be released in January 2027.",
+   "who": "Mistral",
+   "status": "said",
+   "sources": [
+    "mis"
+   ]
+  },
+  {
+   "text": "Mistral says a full-vehicle finite element run takes hours on hundreds or thousands of CPU cores, up to 24 hours for the most detailed models.",
+   "who": "Mistral",
+   "status": "said",
+   "sources": [
+    "mis"
+   ]
+  },
+  {
+   "text": "Crashtral was pre-trained on 40,000 full-vehicle crash simulations across eight vehicles; at 1.5 billion parameters one model beat eight specialists by 2.7% on displacement and 4.8% on plastic strain, and was on par for stress.",
+   "who": "Mistral",
+   "status": "said",
+   "sources": [
+    "mis",
+    "arxiv"
+   ]
+  },
+  {
+   "text": "Mistral says Crashtral needed 18 times less data on a mesh finer than any in its pre-training.",
+   "who": "Mistral",
+   "status": "said",
+   "sources": [
+    "mis"
+   ]
+  },
+  {
+   "text": "CASRAI reports Stellantis is evaluating Crashtral against its own crash data, according to Mistral, and that Mistral retains conventional simulation, physical testing and engineering sign-off for validation and certification.",
+   "who": "CASRAI",
+   "status": "said",
+   "sources": [
+    "casrai"
+   ]
+  },
+  {
+   "text": "No outside test of Crashtral was found; it covers frontal crashes only.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "mis",
+    "casrai"
+   ]
+  },
+  {
+   "text": "Mistral says that before physical crash tests, finite element analysis simulations evaluate the same safety metrics across thousands of design variants.",
+   "who": "Mistral",
+   "status": "said",
+   "sources": [
+    "mis"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "mis",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "publisher": "Mistral AI",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "arxiv",
+   "url": "https://arxiv.org/abs/2612.04257",
+   "publisher": "Holzschuh and others, arXiv",
+   "kind": "primary",
+   "published": "2026-12-02",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "casrai",
+   "url": "https://casrai.org/news/mistral-crashtral-vehicle-crash-simulation-preview-2026",
+   "publisher": "CASRAI",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "The Wall Street Journal's report, which refused the reader."
+ ],
+ "would_change": [
+  "A carmaker's own results on its crash data."
+ ],
+ "trend": {
+  "hn": 152,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

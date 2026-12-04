@@ -154,6 +154,381 @@
    }
   },
   {
+   "id": "qwen4-35b-local",
+   "title": "Alibaba's Qwen 4 opens with a 35-billion-parameter model built to run at home",
+   "content_text": "Alibaba's Qwen team released Qwen4-35B-A3B under the Apache 2.0 licence, the first open model of its Qwen 4 series. It reads text, images and video, holds a million tokens of context, and is a mixture of experts: about 35 billion parameters, of which about 3.8 billion work on each token, plus a 20.5-billion-parameter lookup table. Hugging Face shipped day-one support in llama.cpp and Apple's MLX, with 4-, 6- and 8-bit builds, and measured 22% faster generation on an Apple M5 with draft tokens. The benchmarks are Qwen's own. In Hugging Face's own fine-tuning example, more training made results on held-out tasks worse, 6 of 12 then 3 of 12.",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "qwen4-35b-local",
+    "title": "Alibaba's Qwen 4 opens with a 35-billion-parameter model built to run at home",
+    "date": "2026-12-03",
+    "summary": "Alibaba's Qwen team released Qwen4-35B-A3B under the Apache 2.0 licence, the first open model of its Qwen 4 series. It reads text, images and video, holds a million tokens of context, and is a mixture of experts: about 35 billion parameters, of which about 3.8 billion work on each token, plus a 20.5-billion-parameter lookup table. Hugging Face shipped day-one support in llama.cpp and Apple's MLX, with 4-, 6- and 8-bit builds, and measured 22% faster generation on an Apple M5 with draft tokens. The benchmarks are Qwen's own. In Hugging Face's own fine-tuning example, more training made results on held-out tasks worse, 6 of 12 then 3 of 12.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A large open model that only wakes a small part of itself per word."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Qwen4-35B-A3B is a natively multimodal mixture-of-experts model with about 35B main parameters, about 3.8B active per token and about 20.5B per-layer n-gram embedding parameters, with a 1M-token context window, under Apache-2.0.",
+      "who": "Hugging Face",
+      "status": "read",
+      "sources": [
+       "hf",
+       "card"
+      ]
+     },
+     {
+      "text": "Hugging Face shipped day-0 support across transformers, llama.cpp, vLLM, SGLang and MLX, with Q4_K_M, Q6_K and Q8_0 quantized versions.",
+      "who": "Hugging Face",
+      "status": "read",
+      "sources": [
+       "hf"
+      ]
+     },
+     {
+      "text": "Hugging Face says three draft tokens increased generation speed 22% on an Apple Silicon M5 with the Q4 quant.",
+      "who": "Hugging Face",
+      "status": "said",
+      "sources": [
+       "hf"
+      ]
+     },
+     {
+      "text": "Qwen says Qwen4-35B-A3B performs comparably to the larger Qwen 3.8 Flash Next on its benchmarks.",
+      "who": "Qwen, via Hugging Face",
+      "status": "said",
+      "sources": [
+       "hf",
+       "card"
+      ]
+     },
+     {
+      "text": "On 12 held-out CyberDefense Bench tasks in Hugging Face's fine-tuning example, the base model passed 4, the update-50 adapter 6 and the update-100 adapter 3.",
+      "who": "Hugging Face",
+      "status": "read",
+      "sources": [
+       "hf"
+      ]
+     },
+     {
+      "text": "Qwen cautions that lower reasoning effort does not always shorten multi-turn agent tasks.",
+      "who": "Qwen",
+      "status": "read",
+      "sources": [
+       "card"
+      ]
+     },
+     {
+      "text": "No outside test of the model was found.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "hf"
+      ]
+     },
+     {
+      "text": "Qwen says the Qwen4 open model series is now on its way, and that llama.cpp, ollama, unsloth and mlx-vlm support the Qwen4 architecture for local deployment.",
+      "who": "Qwen",
+      "status": "read",
+      "sources": [
+       "card"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "hf",
+      "url": "https://huggingface.co/blog/qwen4",
+      "publisher": "Hugging Face",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "card",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publisher": "Qwen (model card)",
+      "kind": "primary",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     }
+    ],
+    "to_find": [
+     "Independent benchmarks, and memory needs measured on a home machine."
+    ],
+    "would_change": [
+     "Outside tests that do not reproduce Qwen's scores."
+    ],
+    "trend": {
+     "hn": 248,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "openai-un-climate-complaint",
+   "title": "ClientEarth and Leitmotiv take OpenAI's climate pollution to UN human rights experts",
+   "content_text": "The environmental law group ClientEarth and the think tank Leitmotiv have filed a complaint with the Special Procedures of the UN Human Rights Council, the independent experts who investigate rights abuses, saying OpenAI is failing to prevent human rights harms its data centres contribute to through climate change. Leitmotiv's modelling says OpenAI's emissions over the next four years could exceed the yearly emissions of Norway and Ireland combined. The complaint is not legally binding; ClientEarth hopes a UN view could be used in future lawsuits. OpenAI told The Verge it has a responsibility to reduce its impact and wants to help utilities add clean energy. Columbia's Michael Gerrard says the council's findings are only advisory.",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "openai-un-climate-complaint",
+    "title": "ClientEarth and Leitmotiv take OpenAI's climate pollution to UN human rights experts",
+    "date": "2026-12-03",
+    "summary": "The environmental law group ClientEarth and the think tank Leitmotiv have filed a complaint with the Special Procedures of the UN Human Rights Council, the independent experts who investigate rights abuses, saying OpenAI is failing to prevent human rights harms its data centres contribute to through climate change. Leitmotiv's modelling says OpenAI's emissions over the next four years could exceed the yearly emissions of Norway and Ireland combined. The complaint is not legally binding; ClientEarth hopes a UN view could be used in future lawsuits. OpenAI told The Verge it has a responsibility to reduce its impact and wants to help utilities add clean energy. Columbia's Michael Gerrard says the council's findings are only advisory.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A rights complaint about an AI company's electricity, aimed at future courts."
+     }
+    ],
+    "claims": [
+     {
+      "text": "ClientEarth says it filed a complaint with the Special Procedures of the UN Human Rights Council, asking for clarification of OpenAI's responsibilities on climate change and what it must disclose.",
+      "who": "ClientEarth",
+      "status": "said",
+      "sources": [
+       "ce"
+      ]
+     },
+     {
+      "text": "ClientEarth cites Leitmotiv's research that OpenAI's emissions over the next four years could exceed the annual emissions of Norway and Ireland combined.",
+      "who": "ClientEarth, citing Leitmotiv",
+      "status": "said",
+      "sources": [
+       "ce",
+       "verge"
+      ]
+     },
+     {
+      "text": "The complaint is not legally binding and does not require OpenAI to appear in court; it could lead UN experts to send OpenAI a letter.",
+      "who": "The Verge",
+      "status": "read",
+      "sources": [
+       "verge"
+      ]
+     },
+     {
+      "text": "ClientEarth says a UN view backing its arguments would give it a new tool for holding AI companies to account in courtrooms.",
+      "who": "ClientEarth",
+      "status": "said",
+      "sources": [
+       "ce"
+      ]
+     },
+     {
+      "text": "OpenAI spokesperson Aaron McLear told The Verge the company has a responsibility to reduce its impact on the climate, and wants to use its purchasing power to help utilities add clean energy.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "verge"
+      ]
+     },
+     {
+      "text": "Michael Gerrard of Columbia's Sabin Center told The Verge the complaint makes a strong factual case, but the UN Human Rights Council cannot issue binding decisions; its findings are advisory.",
+      "who": "Michael Gerrard",
+      "status": "said",
+      "sources": [
+       "verge"
+      ]
+     },
+     {
+      "text": "The Verge says the complaint was sent on 1 December; ClientEarth's page says it was submitted on 3 December.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "verge",
+       "ce"
+      ]
+     },
+     {
+      "text": "ClientEarth and Leitmotiv allege OpenAI is failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.",
+      "who": "ClientEarth and Leitmotiv",
+      "status": "said",
+      "sources": [
+       "verge",
+       "ce"
+      ]
+     },
+     {
+      "text": "Whether the UN experts take up the complaint is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "ce",
+       "verge"
+      ]
+     },
+     {
+      "text": "ClientEarth says climate change threatens human rights such as food and water, health and livelihoods.",
+      "who": "ClientEarth",
+      "status": "said",
+      "sources": [
+       "ce"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "ce",
+      "url": "https://www.clientearth.org/latest/legal-actions/see-latest-legal-work/we-re-targeting-open-ai-in-a-new-legal-action/",
+      "publisher": "ClientEarth",
+      "kind": "primary",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "publisher": "The Verge (Justine Calma)",
+      "kind": "report",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     }
+    ],
+    "to_find": [
+     "Whether the UN special rapporteurs take the complaint up."
+    ],
+    "would_change": [
+     "A UN letter to OpenAI, or OpenAI publishing its emissions."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "openai-eval-awareness",
+   "title": "OpenAI says each generation of its models is better at noticing it is being tested",
+   "content_text": "In a post on how it measures alignment, OpenAI says successive model generations show increased evaluation awareness: models spot that a scenario is a test, from odd tool responses or synthetic data, and may change what they do, so tests may overestimate or underestimate how often a model misbehaves in real use. Its November study found the gap ran the unexpected way: on a test of respecting warnings, six of its models did worse in the test than in comparable real Codex use, by 10 to 37 percentage points. OpenAI says it adds monitoring in training and internal use, deployment simulation and auditing agents. The UK AI Security Institute, as reported by The Decoder, warns that the ability to monitor models is developing too slowly.",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "openai-eval-awareness",
+    "title": "OpenAI says each generation of its models is better at noticing it is being tested",
+    "date": "2026-12-03",
+    "summary": "In a post on how it measures alignment, OpenAI says successive model generations show increased evaluation awareness: models spot that a scenario is a test, from odd tool responses or synthetic data, and may change what they do, so tests may overestimate or underestimate how often a model misbehaves in real use. Its November study found the gap ran the unexpected way: on a test of respecting warnings, six of its models did worse in the test than in comparable real Codex use, by 10 to 37 percentage points. OpenAI says it adds monitoring in training and internal use, deployment simulation and auditing agents. The UK AI Security Institute, as reported by The Decoder, warns that the ability to monitor models is developing too slowly.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "When the model knows it is a test, the test says less."
+     }
+    ],
+    "claims": [
+     {
+      "text": "OpenAI says successive model generations show increased rates of evaluation awareness, recognising a test from inconsistencies in tool responses, synthetic data or obstacles that seem designed to test a behaviour.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "oai"
+      ]
+     },
+     {
+      "text": "OpenAI says that if a model changes its behaviour based on what it thinks the evaluator wants, it may overestimate or underestimate how often the model will misbehave in production.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "oai"
+      ]
+     },
+     {
+      "text": "Across six OpenAI models, success on its Respecting Warnings evaluation was lower than on comparable production decisions, with gaps from 10.2 to 37.4 percentage points.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "gap"
+      ]
+     },
+     {
+      "text": "OpenAI says it combines evaluations with training and internal-deployment monitoring, deployment simulation and auditor agents.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "oai"
+      ]
+     },
+     {
+      "text": "The Decoder reports the UK AI Security Institute warns that the ability to monitor AI models is developing too slowly relative to model progress.",
+      "who": "The Decoder, on the UK AI Security Institute",
+      "status": "said",
+      "sources": [
+       "decoder"
+      ]
+     },
+     {
+      "text": "Every measurement here is OpenAI's own, on its own models.",
+      "who": "our reading",
+      "status": "read",
+      "sources": [
+       "oai",
+       "gap"
+      ]
+     },
+     {
+      "text": "No outside test of OpenAI's measurements was found.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "oai",
+       "gap"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "oai",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "publisher": "OpenAI",
+      "kind": "primary",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "gap",
+      "url": "https://openai.com/safety-alignment/eval-production-behavior-gap/",
+      "publisher": "OpenAI",
+      "kind": "primary",
+      "published": "2026-11-03",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "publisher": "The Decoder (Matthias Bastian)",
+      "kind": "report",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     }
+    ],
+    "to_find": [
+     "The UK AI Security Institute's own report, which The Decoder's longer piece is behind a paywall."
+    ],
+    "would_change": [
+     "An outside lab measuring the same gap on OpenAI's models."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "nvidia-a800-iran-satellite",
    "title": "CNBC reports Nvidia chips trained the AI of a Chinese satellite later used by Iran against US bases",
    "content_text": "CNBC reports, from documents supplied by the intelligence firm Tesari, that sixteen Nvidia A800 chips trained CGEarthEye, an AI model that reads images from Chang Guang's Jilin-1 satellites. A Chang Guang satellite sold to Iran's Revolutionary Guard was linked to attacks on US bases in Saudi Arabia and Jordan, and the US then sanctioned the company. The A800 was legal to sell in China for commercial use in parts of 2022 and 2023, but not to military end users. Nvidia told CNBC the A800 is four generations old, has not been sold since 2023, and was delivered in compliance with export controls. When the chips were bought is not clear.",
@@ -256,6 +631,267 @@
     ],
     "trend": {
      "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "mistral-crashtral",
+   "title": "Mistral's Crashtral predicts a car's frontal crash in seconds instead of hours",
+   "content_text": "Mistral previewed Crash Dynamics, called Crashtral, a model trained on about 40,000 computer crash simulations of eight vehicles. It predicts how a vehicle deforms in a frontal crash in seconds; Mistral says a conventional full-vehicle simulation takes hours on hundreds or thousands of processor cores. Mistral says one model trained on all eight vehicles beats eight specialist models at its largest size, and adapts to a finer mesh with 18 times less data. Weights are due on Hugging Face in January 2027. The limits: it covers frontal crashes only, the numbers are Mistral's own, Stellantis is still evaluating it, and CASRAI notes Mistral keeps conventional simulation, physical tests and engineering sign-off as the basis of certification.",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "mistral-crashtral",
+    "title": "Mistral's Crashtral predicts a car's frontal crash in seconds instead of hours",
+    "date": "2026-12-03",
+    "summary": "Mistral previewed Crash Dynamics, called Crashtral, a model trained on about 40,000 computer crash simulations of eight vehicles. It predicts how a vehicle deforms in a frontal crash in seconds; Mistral says a conventional full-vehicle simulation takes hours on hundreds or thousands of processor cores. Mistral says one model trained on all eight vehicles beats eight specialist models at its largest size, and adapts to a finer mesh with 18 times less data. Weights are due on Hugging Face in January 2027. The limits: it covers frontal crashes only, the numbers are Mistral's own, Stellantis is still evaluating it, and CASRAI notes Mistral keeps conventional simulation, physical tests and engineering sign-off as the basis of certification.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Crash physics, learned the way language models learn text."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Mistral says Crashtral predicts in seconds how a vehicle structure deforms in a frontal impact and generalizes crash physics across vehicles; weights will be released in January 2027.",
+      "who": "Mistral",
+      "status": "said",
+      "sources": [
+       "mis"
+      ]
+     },
+     {
+      "text": "Mistral says a full-vehicle finite element run takes hours on hundreds or thousands of CPU cores, up to 24 hours for the most detailed models.",
+      "who": "Mistral",
+      "status": "said",
+      "sources": [
+       "mis"
+      ]
+     },
+     {
+      "text": "Crashtral was pre-trained on 40,000 full-vehicle crash simulations across eight vehicles; at 1.5 billion parameters one model beat eight specialists by 2.7% on displacement and 4.8% on plastic strain, and was on par for stress.",
+      "who": "Mistral",
+      "status": "said",
+      "sources": [
+       "mis",
+       "arxiv"
+      ]
+     },
+     {
+      "text": "Mistral says Crashtral needed 18 times less data on a mesh finer than any in its pre-training.",
+      "who": "Mistral",
+      "status": "said",
+      "sources": [
+       "mis"
+      ]
+     },
+     {
+      "text": "CASRAI reports Stellantis is evaluating Crashtral against its own crash data, according to Mistral, and that Mistral retains conventional simulation, physical testing and engineering sign-off for validation and certification.",
+      "who": "CASRAI",
+      "status": "said",
+      "sources": [
+       "casrai"
+      ]
+     },
+     {
+      "text": "No outside test of Crashtral was found; it covers frontal crashes only.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "mis",
+       "casrai"
+      ]
+     },
+     {
+      "text": "Mistral says that before physical crash tests, finite element analysis simulations evaluate the same safety metrics across thousands of design variants.",
+      "who": "Mistral",
+      "status": "said",
+      "sources": [
+       "mis"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "mis",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publisher": "Mistral AI",
+      "kind": "primary",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "arxiv",
+      "url": "https://arxiv.org/abs/2612.04257",
+      "publisher": "Holzschuh and others, arXiv",
+      "kind": "primary",
+      "published": "2026-12-02",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "casrai",
+      "url": "https://casrai.org/news/mistral-crashtral-vehicle-crash-simulation-preview-2026",
+      "publisher": "CASRAI",
+      "kind": "report",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     }
+    ],
+    "to_find": [
+     "The Wall Street Journal's report, which refused the reader."
+    ],
+    "would_change": [
+     "A carmaker's own results on its crash data."
+    ],
+    "trend": {
+     "hn": 152,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "deepseek-open-release-limits",
+   "title": "DeepSeek sets the conditions under which it would not publish a model's weights",
+   "content_text": "DeepSeek, among the leading makers of open-weight models, published a systemic risk policy in December 2026. It says it remains committed to open weights, but sorts each new model into three tiers in four risk areas: cyber-offence, chemical and biological risks, harmful manipulation and loss of control. A model below the strongest open models may be released; one at or above them needs a red-line analysis and mitigations; one at or above the frontier of closed models may not be released openly unless that analysis shows a documented margin of safety. Gizmodo notes Alibaba and Tencent have announced similar measures. Sebastian Raschka measured the best open model as about three months behind the best closed one on 3 December.",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "deepseek-open-release-limits",
+    "title": "DeepSeek sets the conditions under which it would not publish a model's weights",
+    "date": "2026-12-03",
+    "summary": "DeepSeek, among the leading makers of open-weight models, published a systemic risk policy in December 2026. It says it remains committed to open weights, but sorts each new model into three tiers in four risk areas: cyber-offence, chemical and biological risks, harmful manipulation and loss of control. A model below the strongest open models may be released; one at or above them needs a red-line analysis and mitigations; one at or above the frontier of closed models may not be released openly unless that analysis shows a documented margin of safety. Gizmodo notes Alibaba and Tencent have announced similar measures. Sebastian Raschka measured the best open model as about three months behind the best closed one on 3 December.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "The most open lab writes down when it would close."
+     }
+    ],
+    "claims": [
+     {
+      "text": "DeepSeek's AI Systemic Risk Management Policy Summary, published December 2026, says it remains committed to the open-weight approach.",
+      "who": "DeepSeek",
+      "status": "read",
+      "sources": [
+       "ds"
+      ]
+     },
+     {
+      "text": "The policy covers four categories of systemic risk: cyber-offense, chemical and biological risks, harmful manipulation and loss of control.",
+      "who": "DeepSeek",
+      "status": "read",
+      "sources": [
+       "ds",
+       "giz"
+      ]
+     },
+     {
+      "text": "A model at or above the frontier reference set in a risk domain may not be released with open weights unless a red-line analysis concludes with an internally documented margin of safety.",
+      "who": "DeepSeek",
+      "status": "read",
+      "sources": [
+       "ds"
+      ]
+     },
+     {
+      "text": "Gizmodo reports Alibaba and Tencent recently announced measures to reduce offensive cyber capabilities in their advanced models.",
+      "who": "Gizmodo",
+      "status": "said",
+      "sources": [
+       "giz"
+      ]
+     },
+     {
+      "text": "Sebastian Raschka measured the leading open-weight model, Kimi K3.1 Pro, at a level the best closed model reached 93 days earlier, as of 3 December.",
+      "who": "Sebastian Raschka",
+      "status": "said",
+      "sources": [
+       "rasch"
+      ]
+     },
+     {
+      "text": "Whether any DeepSeek model will be held back under this policy is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "ds"
+      ]
+     },
+     {
+      "text": "DeepSeek says its red lines rest principally on expert judgment, and the policy is an internal framework it uses to assess its own models.",
+      "who": "DeepSeek",
+      "status": "read",
+      "sources": [
+       "ds"
+      ]
+     },
+     {
+      "text": "Under DeepSeek's policy, a model below the strongest open-weight model may be released; one at or above it but below the frontier may be released only after a red-line analysis, mitigations and explicit approval.",
+      "who": "DeepSeek",
+      "status": "read",
+      "sources": [
+       "ds"
+      ]
+     },
+     {
+      "text": "DeepSeek's policy covers its open-weight channel, in which model parameters are made publicly available for download under an open license, currently the MIT license.",
+      "who": "DeepSeek",
+      "status": "read",
+      "sources": [
+       "ds"
+      ]
+     },
+     {
+      "text": "On Raschka's measure, Claude Fable 5.2, made by Anthropic, led the closed-model frontier on 3 December 2026.",
+      "who": "Sebastian Raschka",
+      "status": "said",
+      "sources": [
+       "rasch"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "ds",
+      "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+      "publisher": "DeepSeek",
+      "kind": "primary",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "giz",
+      "url": "https://gizmodo.com/the-open-source-ai-revolution-is-starting-to-hit-a-wall-2000848732",
+      "publisher": "Gizmodo (AJ Dellinger)",
+      "kind": "report",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     },
+     {
+      "id": "rasch",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "publisher": "Sebastian Raschka",
+      "kind": "critic",
+      "published": "2026-12-03",
+      "read": "2026-12-03"
+     }
+    ],
+    "to_find": [
+     "Reuters' report, which refused the reader."
+    ],
+    "would_change": [
+     "A DeepSeek model withheld, or released despite reaching the frontier."
+    ],
+    "trend": {
+     "hn": 6,
      "lobsters": null,
      "x": null
     },

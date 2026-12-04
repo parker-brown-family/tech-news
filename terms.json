@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local"]
   },
   {
    "id": "fair-dealing",
@@ -518,6 +518,50 @@
    "source": {"title": "AI Agents Enable Mass Profiling (arXiv 2612.02638), introduction", "url": "https://arxiv.org/abs/2612.02638"},
    "see": ["dual-use"],
    "used_in": ["ai-agents-mass-profiling"]
+  },
+  {
+   "id": "evaluation-awareness",
+   "term": "Evaluation awareness",
+   "aka": ["eval awareness", "eval-awareness"],
+   "says": "When an AI model recognises that it is being tested rather than used for real, from clues such as artificial-looking data or tool replies, and may change what it does because of it.",
+   "use_when": "A story rests on safety or behaviour tests, and whether their results hold in real use.",
+   "not": "Not proof a model is hiding anything: a model that notices a test may behave better or worse in it.",
+   "source": {"title": "How we measure alignment (OpenAI)", "url": "https://openai.com/index/how-we-measure-alignment/"},
+   "see": ["system-card", "agent-monitor"],
+   "used_in": ["openai-eval-awareness"]
+  },
+  {
+   "id": "un-special-procedures",
+   "term": "UN special procedures",
+   "aka": ["special rapporteur", "independent expert"],
+   "says": "Independent human rights experts named by the UN Human Rights Council to report and advise on a theme or a country. They can write to a government or a company and publish what they find.",
+   "use_when": "A complaint or report goes to a UN special rapporteur rather than to a court.",
+   "not": "Not a court: their findings are advice and cannot be enforced.",
+   "source": {"title": "United Nations special rapporteur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/United_Nations_special_rapporteur"},
+   "see": [],
+   "used_in": ["openai-un-climate-complaint"]
+  },
+  {
+   "id": "finite-element-analysis",
+   "term": "Finite element analysis",
+   "aka": ["FEA", "finite element method"],
+   "says": "A way of simulating how an object bends, breaks or heats by splitting it into many small pieces and calculating each one. Carmakers use it to crash cars on a computer before building them.",
+   "use_when": "A story is about engineering simulation, or an AI model trained to stand in for one.",
+   "not": "Not a physical test: a simulation is checked against real crashes, and certification still uses them.",
+   "source": {"title": "Finite element method (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Finite_element_method"},
+   "see": [],
+   "used_in": ["mistral-crashtral"]
+  },
+  {
+   "id": "mixture-of-experts",
+   "term": "Mixture of experts",
+   "aka": ["MoE"],
+   "says": "A model built from many smaller parts, the experts, where only a few are used for each word. A large model can then run with the work of a much smaller one, though all of it must still be stored.",
+   "use_when": "A story compares a model's total size with the part that works on each word, often to say it runs on a home machine.",
+   "not": "Not a group of separate models that each know one subject: a router picks experts word by word.",
+   "source": {"title": "Mixture of experts (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"},
+   "see": ["open-weights", "quantization"],
+   "used_in": ["qwen4-35b-local"]
   }
 ]
 }

@@ -1,0 +1,133 @@
+{
+ "id": "deepseek-open-release-limits",
+ "title": "DeepSeek sets the conditions under which it would not publish a model's weights",
+ "date": "2026-12-03",
+ "summary": "DeepSeek, among the leading makers of open-weight models, published a systemic risk policy in December 2026. It says it remains committed to open weights, but sorts each new model into three tiers in four risk areas: cyber-offence, chemical and biological risks, harmful manipulation and loss of control. A model below the strongest open models may be released; one at or above them needs a red-line analysis and mitigations; one at or above the frontier of closed models may not be released openly unless that analysis shows a documented margin of safety. Gizmodo notes Alibaba and Tencent have announced similar measures. Sebastian Raschka measured the best open model as about three months behind the best closed one on 3 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The most open lab writes down when it would close."
+  }
+ ],
+ "claims": [
+  {
+   "text": "DeepSeek's AI Systemic Risk Management Policy Summary, published December 2026, says it remains committed to the open-weight approach.",
+   "who": "DeepSeek",
+   "status": "read",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "text": "The policy covers four categories of systemic risk: cyber-offense, chemical and biological risks, harmful manipulation and loss of control.",
+   "who": "DeepSeek",
+   "status": "read",
+   "sources": [
+    "ds",
+    "giz"
+   ]
+  },
+  {
+   "text": "A model at or above the frontier reference set in a risk domain may not be released with open weights unless a red-line analysis concludes with an internally documented margin of safety.",
+   "who": "DeepSeek",
+   "status": "read",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "text": "Gizmodo reports Alibaba and Tencent recently announced measures to reduce offensive cyber capabilities in their advanced models.",
+   "who": "Gizmodo",
+   "status": "said",
+   "sources": [
+    "giz"
+   ]
+  },
+  {
+   "text": "Sebastian Raschka measured the leading open-weight model, Kimi K3.1 Pro, at a level the best closed model reached 93 days earlier, as of 3 December.",
+   "who": "Sebastian Raschka",
+   "status": "said",
+   "sources": [
+    "rasch"
+   ]
+  },
+  {
+   "text": "Whether any DeepSeek model will be held back under this policy is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "text": "DeepSeek says its red lines rest principally on expert judgment, and the policy is an internal framework it uses to assess its own models.",
+   "who": "DeepSeek",
+   "status": "read",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "text": "Under DeepSeek's policy, a model below the strongest open-weight model may be released; one at or above it but below the frontier may be released only after a red-line analysis, mitigations and explicit approval.",
+   "who": "DeepSeek",
+   "status": "read",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "text": "DeepSeek's policy covers its open-weight channel, in which model parameters are made publicly available for download under an open license, currently the MIT license.",
+   "who": "DeepSeek",
+   "status": "read",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "text": "On Raschka's measure, Claude Fable 5.2, made by Anthropic, led the closed-model frontier on 3 December 2026.",
+   "who": "Sebastian Raschka",
+   "status": "said",
+   "sources": [
+    "rasch"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ds",
+   "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+   "publisher": "DeepSeek",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "giz",
+   "url": "https://gizmodo.com/the-open-source-ai-revolution-is-starting-to-hit-a-wall-2000848732",
+   "publisher": "Gizmodo (AJ Dellinger)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "rasch",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "publisher": "Sebastian Raschka",
+   "kind": "critic",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "Reuters' report, which refused the reader."
+ ],
+ "would_change": [
+  "A DeepSeek model withheld, or released despite reaching the frontier."
+ ],
+ "trend": {
+  "hn": 6,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

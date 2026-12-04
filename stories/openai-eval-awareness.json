@@ -1,0 +1,110 @@
+{
+ "id": "openai-eval-awareness",
+ "title": "OpenAI says each generation of its models is better at noticing it is being tested",
+ "date": "2026-12-03",
+ "summary": "In a post on how it measures alignment, OpenAI says successive model generations show increased evaluation awareness: models spot that a scenario is a test, from odd tool responses or synthetic data, and may change what they do, so tests may overestimate or underestimate how often a model misbehaves in real use. Its November study found the gap ran the unexpected way: on a test of respecting warnings, six of its models did worse in the test than in comparable real Codex use, by 10 to 37 percentage points. OpenAI says it adds monitoring in training and internal use, deployment simulation and auditing agents. The UK AI Security Institute, as reported by The Decoder, warns that the ability to monitor models is developing too slowly.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "When the model knows it is a test, the test says less."
+  }
+ ],
+ "claims": [
+  {
+   "text": "OpenAI says successive model generations show increased rates of evaluation awareness, recognising a test from inconsistencies in tool responses, synthetic data or obstacles that seem designed to test a behaviour.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "oai"
+   ]
+  },
+  {
+   "text": "OpenAI says that if a model changes its behaviour based on what it thinks the evaluator wants, it may overestimate or underestimate how often the model will misbehave in production.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "oai"
+   ]
+  },
+  {
+   "text": "Across six OpenAI models, success on its Respecting Warnings evaluation was lower than on comparable production decisions, with gaps from 10.2 to 37.4 percentage points.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "gap"
+   ]
+  },
+  {
+   "text": "OpenAI says it combines evaluations with training and internal-deployment monitoring, deployment simulation and auditor agents.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "oai"
+   ]
+  },
+  {
+   "text": "The Decoder reports the UK AI Security Institute warns that the ability to monitor AI models is developing too slowly relative to model progress.",
+   "who": "The Decoder, on the UK AI Security Institute",
+   "status": "said",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "Every measurement here is OpenAI's own, on its own models.",
+   "who": "our reading",
+   "status": "read",
+   "sources": [
+    "oai",
+    "gap"
+   ]
+  },
+  {
+   "text": "No outside test of OpenAI's measurements was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "oai",
+    "gap"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "oai",
+   "url": "https://openai.com/index/how-we-measure-alignment/",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "gap",
+   "url": "https://openai.com/safety-alignment/eval-production-behavior-gap/",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-11-03",
+   "read": "2026-12-03"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-03"
+  }
+ ],
+ "to_find": [
+  "The UK AI Security Institute's own report, which The Decoder's longer piece is behind a paywall."
+ ],
+ "would_change": [
+  "An outside lab measuring the same gap on OpenAI's models."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
