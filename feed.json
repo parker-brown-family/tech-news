@@ -45,6 +45,671 @@
  },
  "items": [
   {
+   "id": "openai-funding-round-stalls",
+   "title": "OpenAI struggles to close a $20 billion funding round, the Financial Times reports",
+   "content_text": "The Financial Times reports that OpenAI is struggling to close a $20 billion funding round after cutting its original $30 billion target, set in September at a valuation above $1.4 trillion. Investors are said to worry about its valuation, the opacity of its finances and its cash burn; the FT says it posted an operating loss of $13.5 billion last quarter. The FT is paywalled; this is as The Decoder and Futurism read it. The reports differ on how much Anthropic raised at its listing. The OECD, the same day, raised its world growth forecast and called an AI-driven market crash a downside risk, not its baseline.",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "openai-funding-round-stalls",
+    "title": "OpenAI struggles to close a $20 billion funding round, the Financial Times reports",
+    "date": "2026-12-04",
+    "summary": "The Financial Times reports that OpenAI is struggling to close a $20 billion funding round after cutting its original $30 billion target, set in September at a valuation above $1.4 trillion. Investors are said to worry about its valuation, the opacity of its finances and its cash burn; the FT says it posted an operating loss of $13.5 billion last quarter. The FT is paywalled; this is as The Decoder and Futurism read it. The reports differ on how much Anthropic raised at its listing. The OECD, the same day, raised its world growth forecast and called an AI-driven market crash a downside risk, not its baseline.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "The best-known AI company finds money harder to raise."
+     }
+    ],
+    "claims": [
+     {
+      "text": "The Financial Times reports, as read by The Decoder and Futurism, that OpenAI is struggling to close a $20 billion funding round after lowering its original $30 billion target.",
+      "who": "Financial Times, as reported by The Decoder and Futurism",
+      "status": "said",
+      "sources": [
+       "decoder",
+       "futurism"
+      ]
+     },
+     {
+      "text": "Futurism, citing the FT, says OpenAI set out in September to raise $30 billion at a valuation above $1.4 trillion, and that investors worry about the opacity of its finances and how fast it burns cash.",
+      "who": "Futurism, citing the Financial Times",
+      "status": "said",
+      "sources": [
+       "futurism"
+      ]
+     },
+     {
+      "text": "OpenAI posted an operating loss of $13.5 billion last quarter, the FT reports.",
+      "who": "Financial Times, as reported by The Decoder and Futurism",
+      "status": "said",
+      "sources": [
+       "decoder",
+       "futurism"
+      ]
+     },
+     {
+      "text": "Futurism notes that struggling to raise money is not typical for OpenAI, which has historically raised more than it aimed for in funding rounds.",
+      "who": "Futurism",
+      "status": "read",
+      "sources": [
+       "futurism"
+      ]
+     },
+     {
+      "text": "Futurism and The Decoder both report that Anthropic recently went public, in what they describe as a record listing.",
+      "who": "Futurism and The Decoder",
+      "status": "read",
+      "sources": [
+       "futurism",
+       "decoder"
+      ]
+     },
+     {
+      "text": "An investor in both companies told the FT that the biggest loser from Anthropic's stock market listing is OpenAI.",
+      "who": "Financial Times, as reported by Futurism",
+      "status": "said",
+      "sources": [
+       "futurism"
+      ]
+     },
+     {
+      "text": "Futurism says Anthropic raised $81 billion in its listing; The Decoder says more than $100 billion.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "futurism",
+       "decoder"
+      ]
+     },
+     {
+      "text": "Futurism notes the report comes amid a broad downturn in AI shares, over spending worries and a possible regulatory crackdown.",
+      "who": "Futurism",
+      "status": "read",
+      "sources": [
+       "futurism"
+      ]
+     },
+     {
+      "text": "The OECD raised its world growth forecast to 3.2% for this year and said an AI-driven stock market crash is a downside risk, not in its baseline.",
+      "who": "OECD, as reported by The Guardian",
+      "status": "said",
+      "sources": [
+       "guardian"
+      ]
+     },
+     {
+      "text": "Whether OpenAI's round will close, and at what size, is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "publisher": "The Decoder (Matthias Bastian), reading the Financial Times",
+      "kind": "report",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "futurism",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "publisher": "Futurism (Frank Landymore), reading the Financial Times",
+      "kind": "report",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+      "publisher": "The Guardian (Richard Partington)",
+      "kind": "critic",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     }
+    ],
+    "to_find": [
+     "The Financial Times report itself, and any statement from OpenAI."
+    ],
+    "would_change": [
+     "OpenAI announcing the round closed, or a smaller target."
+    ],
+    "trend": {
+     "hn": 276,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "llama-cpp-background-tasks",
+   "title": "llama.cpp 1.1.1 lets its built-in agent run long commands in the background",
+   "content_text": "llama.cpp v1.1.1 adds background tasks for the built-in shell tool in llama-server: a long command can be moved to the background at start, while it runs or at its timeout, and the user and model can see, read and stop it. Each task belongs to the conversation that started it, and nothing is left running when the server exits. The release also adds Qwen4-35B-A3B, Amazon's Ergo, Apertus v1.5 and MiniCPM5 MoE. The built-in tools are marked experimental, are off by default, and the documentation warns not to enable them in untrusted environments; by default they run in the host environment.",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "llama-cpp-background-tasks",
+    "title": "llama.cpp 1.1.1 lets its built-in agent run long commands in the background",
+    "date": "2026-12-04",
+    "summary": "llama.cpp v1.1.1 adds background tasks for the built-in shell tool in llama-server: a long command can be moved to the background at start, while it runs or at its timeout, and the user and model can see, read and stop it. Each task belongs to the conversation that started it, and nothing is left running when the server exits. The release also adds Qwen4-35B-A3B, Amazon's Ergo, Apertus v1.5 and MiniCPM5 MoE. The built-in tools are marked experimental, are off by default, and the documentation warns not to enable them in untrusted environments; by default they run in the host environment.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "An agent on your own machine can now do slow work, with the same access you give it."
+     }
+    ],
+    "claims": [
+     {
+      "text": "ServeurpersoCom's change lets llama-server's agent move a long command, such as a dev server, build or download, to the background, and the user and the model can see what is running, read its output and stop it.",
+      "who": "ServeurpersoCom",
+      "status": "said",
+      "sources": [
+       "pr"
+      ]
+     },
+     {
+      "text": "Each background task belongs to the conversation that started it, conversations never see each other's tasks, and nothing is left running when the server exits.",
+      "who": "ServeurpersoCom",
+      "status": "said",
+      "sources": [
+       "pr"
+      ]
+     },
+     {
+      "text": "llama.cpp v1.1.1 adds background tasks for the built-in shell tool, and support for Qwen4-35B-A3B, Amazon's Ergo, Apertus v1.5 and MiniCPM5 MoE.",
+      "who": "llama.cpp",
+      "status": "read",
+      "sources": [
+       "release"
+      ]
+     },
+     {
+      "text": "llama.cpp's server documentation marks the built-in tools experimental, off by default, and warns not to enable them in untrusted environments.",
+      "who": "llama.cpp",
+      "status": "read",
+      "sources": [
+       "readme"
+      ]
+     },
+     {
+      "text": "By default the built-in tools run in the host environment; a --tools-runtime option can run them in a Docker or Podman container, or over SSH, instead.",
+      "who": "llama.cpp",
+      "status": "read",
+      "sources": [
+       "readme"
+      ]
+     },
+     {
+      "text": "The principle of least privilege says every process, user or program should be able to reach only the information and resources needed for its legitimate purpose.",
+      "who": "Wikipedia",
+      "status": "read",
+      "sources": [
+       "wp-lp"
+      ]
+     },
+     {
+      "text": "No outside security review of the background tasks was found.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "release",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "publisher": "llama.cpp",
+      "kind": "code",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "pr",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/33391",
+      "publisher": "ServeurpersoCom, llama.cpp",
+      "kind": "code",
+      "published": "2026-12-01",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "readme",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "publisher": "llama.cpp",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-04"
+     },
+     {
+      "id": "wp-lp",
+      "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": null,
+      "read": "2026-12-04"
+     }
+    ],
+    "to_find": [
+     "Whether people use the agent tools inside a container, and any security review of them."
+    ],
+    "would_change": [
+     "A reported escape or misuse of the shell tool, or the tools leaving experimental status."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "instagram-unlabeled-ai-reach",
+   "title": "Instagram stops recommending realistic AI posts that carry no AI label",
+   "content_text": "Meta says unlabeled realistic AI content on Instagram is no longer eligible for recommendations, and profiles that repeatedly post it may lose recommendations for all their content. Creators must now label photorealistic AI images as well as video and audio. Meta detects AI through disclosures and industry-standard signals such as C2PA and IPTC, warns creators before they post when it finds AI signals, and lets them request a review. Meta says its technology is not perfect; The Verge says Instagram both misses AI content and labels real posts.",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "instagram-unlabeled-ai-reach",
+    "title": "Instagram stops recommending realistic AI posts that carry no AI label",
+    "date": "2026-12-04",
+    "summary": "Meta says unlabeled realistic AI content on Instagram is no longer eligible for recommendations, and profiles that repeatedly post it may lose recommendations for all their content. Creators must now label photorealistic AI images as well as video and audio. Meta detects AI through disclosures and industry-standard signals such as C2PA and IPTC, warns creators before they post when it finds AI signals, and lets them request a review. Meta says its technology is not perfect; The Verge says Instagram both misses AI content and labels real posts.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A platform ties its reach to an AI label."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Meta says unlabeled realistic AI content on Instagram is now ineligible for recommendations until the creator adds an AI label, and creators must now also disclose photorealistic AI images.",
+      "who": "Meta",
+      "status": "said",
+      "sources": [
+       "meta"
+      ]
+     },
+     {
+      "text": "Meta says that if someone could reasonably mistake AI-generated content for a real photo, video or audio recording, it needs a label.",
+      "who": "Meta",
+      "status": "said",
+      "sources": [
+       "meta"
+      ]
+     },
+     {
+      "text": "Meta says creators who repeatedly share unlabeled AI content may have their profile and all their content made ineligible for recommendations.",
+      "who": "Meta",
+      "status": "said",
+      "sources": [
+       "meta"
+      ]
+     },
+     {
+      "text": "Meta says it has labeled content since 2024 when creators disclose AI or when it detects industry-standard signals such as C2PA and IPTC.",
+      "who": "Meta",
+      "status": "said",
+      "sources": [
+       "meta"
+      ]
+     },
+     {
+      "text": "Meta says Instagram and Edits now show creators an AI notice before they publish when AI signals are in the file, and a camera capture label marks posts it can confirm came from the Instagram camera.",
+      "who": "Meta",
+      "status": "said",
+      "sources": [
+       "meta"
+      ]
+     },
+     {
+      "text": "Meta says its technology isn't perfect: it can make mistakes and miss content that should be labeled; creators can request a review.",
+      "who": "Meta",
+      "status": "said",
+      "sources": [
+       "meta"
+      ]
+     },
+     {
+      "text": "The Verge says Instagram routinely fails to label content that should be labeled and wrongly labels posts made without generative tools.",
+      "who": "The Verge",
+      "status": "said",
+      "sources": [
+       "verge"
+      ]
+     },
+     {
+      "text": "No outside measure of how well Meta detects unlabeled AI content was found.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "meta",
+      "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+      "publisher": "Instagram (Meta)",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-04"
+     },
+     {
+      "id": "verge",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "publisher": "The Verge (Jess Weatherbed)",
+      "kind": "critic",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "c2pa",
+      "url": "https://c2pa.org/",
+      "publisher": "Coalition for Content Provenance and Authenticity",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-04"
+     }
+    ],
+    "to_find": [
+     "How often Instagram's detection is wrong, either way."
+    ],
+    "would_change": [
+     "Meta publishing error rates, or creators reporting real photos cut from recommendations."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "humanlean-unfaithful-proofs",
+   "title": "An ETH Zurich team finds AI-made computer proofs that prove something other than their papers, and builds a tool to fix them",
+   "content_text": "Yuhao Mao, Chenhao Sun, Yani Zhang and Martin Vechev audited the Lean formalizations that accompany AI-made mathematics, including OpenAI's, Axiom's and 29 projects listed on Papers with Lean, and found substantive differences in statements or proof arguments, including in all three OpenAI manuscripts they audited. Their tool, HumanLean, has AI agents audit and rebuild a formalization to match the paper; in their own test they report no mismatches. Axiom Math's Ashvin Swaminathan told Wired the differences in its proofs were intended and the statement errors already fixed; Leonardo de Moura of Lean FRO questions whether another AI tool is the answer.",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "humanlean-unfaithful-proofs",
+    "title": "An ETH Zurich team finds AI-made computer proofs that prove something other than their papers, and builds a tool to fix them",
+    "date": "2026-12-04",
+    "summary": "Yuhao Mao, Chenhao Sun, Yani Zhang and Martin Vechev audited the Lean formalizations that accompany AI-made mathematics, including OpenAI's, Axiom's and 29 projects listed on Papers with Lean, and found substantive differences in statements or proof arguments, including in all three OpenAI manuscripts they audited. Their tool, HumanLean, has AI agents audit and rebuild a formalization to match the paper; in their own test they report no mismatches. Axiom Math's Ashvin Swaminathan told Wired the differences in its proofs were intended and the statement errors already fixed; Leonardo de Moura of Lean FRO questions whether another AI tool is the answer.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A computer check is only a guarantee if it checks the claim the paper makes."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Martin Vechev, a computer science professor at ETH Zurich, leads the group that built HumanLean and audited AI-assisted maths proofs by OpenAI, Axiom Math and others, Wired reports.",
+      "who": "Wired",
+      "status": "read",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "Wired explains that labs translate, or formalize, maths problems into logical steps in the open-source language Lean so that a computer can verify the solution.",
+      "who": "Wired",
+      "status": "read",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "The HumanLean team found substantive differences in statements or proof arguments in all three Lean formalizations of OpenAI manuscripts it audited, and in 29 AI-assisted formalizations listed on Papers with Lean.",
+      "who": "the HumanLean team",
+      "status": "said",
+      "sources": [
+       "hl"
+      ]
+     },
+     {
+      "text": "HumanLean's authors write that formalization agents optimize for compilation, but compilation alone does not guarantee faithfulness to the original argument.",
+      "who": "the HumanLean team",
+      "status": "said",
+      "sources": [
+       "hl"
+      ]
+     },
+     {
+      "text": "In HumanLean, AI agents audit a proof's goal, assumptions and arguments, check for inconsistencies, and rebuild the proof with annotations; in the team's own test, reviewers found no mismatches.",
+      "who": "the HumanLean team, as Wired reports",
+      "status": "said",
+      "sources": [
+       "wired",
+       "hl"
+      ]
+     },
+     {
+      "text": "Wired reports the test covered nine papers; the HumanLean site says twelve publications and one further proof.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "wired",
+       "hl"
+      ]
+     },
+     {
+      "text": "Ashvin Swaminathan of Axiom Math told Wired the differences were intentional, the theorems proved are the same, and the statement mismatches had already been corrected.",
+      "who": "Ashvin Swaminathan",
+      "status": "said",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "Leonardo de Moura, co-founder of the Lean FRO, told Wired that mistakes in stating problems are serious, but questioned whether adding another AI tool is the solution, and said humans will be in the loop.",
+      "who": "Leonardo de Moura",
+      "status": "said",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "OpenAI did not respond to Wired's request for comment.",
+      "who": "Wired",
+      "status": "read",
+      "sources": [
+       "wired"
+      ]
+     },
+     {
+      "text": "No outside test of HumanLean was found.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "hl",
+      "url": "https://humanlean.ai/",
+      "publisher": "HumanLean (Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev)",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-04"
+     },
+     {
+      "id": "wired",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "publisher": "Wired (Isabella Ward)",
+      "kind": "report",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     }
+    ],
+    "to_find": [
+     "An outside test of HumanLean, and OpenAI's answer to the audit."
+    ],
+    "would_change": [
+     "OpenAI or Axiom correcting the formalizations, or another group failing to reproduce the mismatches."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "claude-threat-police-korea",
+   "title": "Anthropic passed a Claude user's bomb threat to the FBI, and Korean police found a man who said it was a joke",
+   "content_text": "A man in his forties in South Korea, angry at Claude's answers, wrote in a chat on 24 November that he would blow up Anthropic's headquarters and send explosives as cargo, Digital Daily reports, citing police. Anthropic passed the message and his user information to the FBI, which alerted Korean police. On 2 December officers went to his flat with a tactical unit on standby, found no explosives, and ended the operation after he said he had written it as a joke. Anthropic's privacy policy allows it to share data with law enforcement when it believes in good faith that this is needed to prevent serious harm. In August Anthropic reported another Claude chat, about a rifle and its chief executive, to San Francisco police, The San Francisco Standard found. A law professor told the Standard that companies face pressure to over-disclose.",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "claude-threat-police-korea",
+    "title": "Anthropic passed a Claude user's bomb threat to the FBI, and Korean police found a man who said it was a joke",
+    "date": "2026-12-04",
+    "summary": "A man in his forties in South Korea, angry at Claude's answers, wrote in a chat on 24 November that he would blow up Anthropic's headquarters and send explosives as cargo, Digital Daily reports, citing police. Anthropic passed the message and his user information to the FBI, which alerted Korean police. On 2 December officers went to his flat with a tactical unit on standby, found no explosives, and ended the operation after he said he had written it as a joke. Anthropic's privacy policy allows it to share data with law enforcement when it believes in good faith that this is needed to prevent serious harm. In August Anthropic reported another Claude chat, about a rifle and its chief executive, to San Francisco police, The San Francisco Standard found. A law professor told the Standard that companies face pressure to over-disclose.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "What a chat with an AI company's model can lead to when the company reads it as a threat."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Digital Daily reports, citing police, that a man in his forties in South Korea wrote in a chat with Claude on 24 November that he would blow up Anthropic's headquarters, and that Anthropic passed the message and his user information to the FBI, which alerted Korean police.",
+      "who": "Digital Daily, citing police",
+      "status": "said",
+      "sources": [
+       "ddaily",
+       "decoder"
+      ]
+     },
+     {
+      "text": "Police went to the man's flat on 2 December with a tactical unit on standby, found no explosives, and ended the operation after he said he was angry at Claude's answers and wrote it as a joke.",
+      "who": "Digital Daily, citing police",
+      "status": "said",
+      "sources": [
+       "ddaily",
+       "decoder"
+      ]
+     },
+     {
+      "text": "Anthropic's privacy policy says it may share personal data with law enforcement when it has a good-faith belief that disclosure is reasonably necessary to prevent serious harm to any person or to property.",
+      "who": "Anthropic",
+      "status": "read",
+      "sources": [
+       "privacy"
+      ]
+     },
+     {
+      "text": "In August Anthropic reported to San Francisco police a Claude chat in which a man wrote that he had bought an AR-15 rifle and had its chief executive in his sights; the man, never arrested or charged, told The Standard he was joking.",
+      "who": "The San Francisco Standard, citing a police report",
+      "status": "said",
+      "sources": [
+       "sfs"
+      ]
+     },
+     {
+      "text": "An Anthropic spokesperson told The Standard it banned the account and referred the case to law enforcement, and that this was its safeguards process working as intended.",
+      "who": "Anthropic",
+      "status": "said",
+      "sources": [
+       "sfs"
+      ]
+     },
+     {
+      "text": "Eric Goldman, a law professor at Santa Clara University, told The Standard that companies face liability if they do not report, but face pressure to over-disclose people who should not be targeted at all.",
+      "who": "Eric Goldman",
+      "status": "said",
+      "sources": [
+       "sfs"
+      ]
+     },
+     {
+      "text": "OpenAI says it notifies law enforcement when conversations indicate an imminent and credible risk of harm to others.",
+      "who": "OpenAI",
+      "status": "said",
+      "sources": [
+       "openai"
+      ]
+     },
+     {
+      "text": "Whether Anthropic handles threats against its own staff differently from other threats is not known; it declined to tell The Standard.",
+      "who": "our reading",
+      "status": "open",
+      "sources": [
+       "sfs"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "ddaily",
+      "url": "https://www.ddaily.co.kr/page/view/2026120215263633171",
+      "publisher": "Digital Daily",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "publisher": "The Decoder (Matthias Bastian)",
+      "kind": "report",
+      "published": "2026-12-04",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "privacy",
+      "url": "https://www.anthropic.com/legal/privacy",
+      "publisher": "Anthropic",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-04"
+     },
+     {
+      "id": "sfs",
+      "url": "https://sfstandard.com/2026/09/04/anthropic-threat-claude-sfpd/",
+      "publisher": "The San Francisco Standard (Rachyl Jones)",
+      "kind": "report",
+      "published": "2026-09-04",
+      "read": "2026-12-04"
+     },
+     {
+      "id": "openai",
+      "url": "https://openai.com/index/our-commitment-to-community-safety/",
+      "publisher": "OpenAI",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-04"
+     }
+    ],
+    "to_find": [
+     "What threshold Anthropic uses before it reports a chat to police, and how often it has done so."
+    ],
+    "would_change": [
+     "Anthropic publishing its reporting threshold or a count of referrals."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "visionpsy2-phone-vision",
    "title": "Tether's VisionPsy2, an open image-reading model under a billion parameters that runs on a phone",
    "content_text": "Tether AI Research released VisionPsy2, two open models that read pictures, documents and charts, in sizes of about 850 million and 490 million parameters, under the Apache 2.0 licence, with builds for llama.cpp. Tether says the larger answers in under four seconds using 1.2 GB of memory on a Galaxy S26+, and outscores models up to 5.3 times its size across 26 benchmarks. Every figure is Tether's own, with another AI model as judge for open answers. To make the smaller one, Tether removed tokens for Chinese, Arabic, Cyrillic and other non-Latin scripts. Tether says the models are for research and education.",

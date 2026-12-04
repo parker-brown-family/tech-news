@@ -1,0 +1,124 @@
+{
+ "id": "humanlean-unfaithful-proofs",
+ "title": "An ETH Zurich team finds AI-made computer proofs that prove something other than their papers, and builds a tool to fix them",
+ "date": "2026-12-04",
+ "summary": "Yuhao Mao, Chenhao Sun, Yani Zhang and Martin Vechev audited the Lean formalizations that accompany AI-made mathematics, including OpenAI's, Axiom's and 29 projects listed on Papers with Lean, and found substantive differences in statements or proof arguments, including in all three OpenAI manuscripts they audited. Their tool, HumanLean, has AI agents audit and rebuild a formalization to match the paper; in their own test they report no mismatches. Axiom Math's Ashvin Swaminathan told Wired the differences in its proofs were intended and the statement errors already fixed; Leonardo de Moura of Lean FRO questions whether another AI tool is the answer.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A computer check is only a guarantee if it checks the claim the paper makes."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Martin Vechev, a computer science professor at ETH Zurich, leads the group that built HumanLean and audited AI-assisted maths proofs by OpenAI, Axiom Math and others, Wired reports.",
+   "who": "Wired",
+   "status": "read",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "Wired explains that labs translate, or formalize, maths problems into logical steps in the open-source language Lean so that a computer can verify the solution.",
+   "who": "Wired",
+   "status": "read",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "The HumanLean team found substantive differences in statements or proof arguments in all three Lean formalizations of OpenAI manuscripts it audited, and in 29 AI-assisted formalizations listed on Papers with Lean.",
+   "who": "the HumanLean team",
+   "status": "said",
+   "sources": [
+    "hl"
+   ]
+  },
+  {
+   "text": "HumanLean's authors write that formalization agents optimize for compilation, but compilation alone does not guarantee faithfulness to the original argument.",
+   "who": "the HumanLean team",
+   "status": "said",
+   "sources": [
+    "hl"
+   ]
+  },
+  {
+   "text": "In HumanLean, AI agents audit a proof's goal, assumptions and arguments, check for inconsistencies, and rebuild the proof with annotations; in the team's own test, reviewers found no mismatches.",
+   "who": "the HumanLean team, as Wired reports",
+   "status": "said",
+   "sources": [
+    "wired",
+    "hl"
+   ]
+  },
+  {
+   "text": "Wired reports the test covered nine papers; the HumanLean site says twelve publications and one further proof.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "wired",
+    "hl"
+   ]
+  },
+  {
+   "text": "Ashvin Swaminathan of Axiom Math told Wired the differences were intentional, the theorems proved are the same, and the statement mismatches had already been corrected.",
+   "who": "Ashvin Swaminathan",
+   "status": "said",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "Leonardo de Moura, co-founder of the Lean FRO, told Wired that mistakes in stating problems are serious, but questioned whether adding another AI tool is the solution, and said humans will be in the loop.",
+   "who": "Leonardo de Moura",
+   "status": "said",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "OpenAI did not respond to Wired's request for comment.",
+   "who": "Wired",
+   "status": "read",
+   "sources": [
+    "wired"
+   ]
+  },
+  {
+   "text": "No outside test of HumanLean was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "hl",
+   "url": "https://humanlean.ai/",
+   "publisher": "HumanLean (Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev)",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-04"
+  },
+  {
+   "id": "wired",
+   "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "publisher": "Wired (Isabella Ward)",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "An outside test of HumanLean, and OpenAI's answer to the audit."
+ ],
+ "would_change": [
+  "OpenAI or Axiom correcting the formalizations, or another group failing to reproduce the mismatches."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

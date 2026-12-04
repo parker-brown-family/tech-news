@@ -1,0 +1,134 @@
+{
+ "id": "claude-threat-police-korea",
+ "title": "Anthropic passed a Claude user's bomb threat to the FBI, and Korean police found a man who said it was a joke",
+ "date": "2026-12-04",
+ "summary": "A man in his forties in South Korea, angry at Claude's answers, wrote in a chat on 24 November that he would blow up Anthropic's headquarters and send explosives as cargo, Digital Daily reports, citing police. Anthropic passed the message and his user information to the FBI, which alerted Korean police. On 2 December officers went to his flat with a tactical unit on standby, found no explosives, and ended the operation after he said he had written it as a joke. Anthropic's privacy policy allows it to share data with law enforcement when it believes in good faith that this is needed to prevent serious harm. In August Anthropic reported another Claude chat, about a rifle and its chief executive, to San Francisco police, The San Francisco Standard found. A law professor told the Standard that companies face pressure to over-disclose.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "What a chat with an AI company's model can lead to when the company reads it as a threat."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Digital Daily reports, citing police, that a man in his forties in South Korea wrote in a chat with Claude on 24 November that he would blow up Anthropic's headquarters, and that Anthropic passed the message and his user information to the FBI, which alerted Korean police.",
+   "who": "Digital Daily, citing police",
+   "status": "said",
+   "sources": [
+    "ddaily",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Police went to the man's flat on 2 December with a tactical unit on standby, found no explosives, and ended the operation after he said he was angry at Claude's answers and wrote it as a joke.",
+   "who": "Digital Daily, citing police",
+   "status": "said",
+   "sources": [
+    "ddaily",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Anthropic's privacy policy says it may share personal data with law enforcement when it has a good-faith belief that disclosure is reasonably necessary to prevent serious harm to any person or to property.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "privacy"
+   ]
+  },
+  {
+   "text": "In August Anthropic reported to San Francisco police a Claude chat in which a man wrote that he had bought an AR-15 rifle and had its chief executive in his sights; the man, never arrested or charged, told The Standard he was joking.",
+   "who": "The San Francisco Standard, citing a police report",
+   "status": "said",
+   "sources": [
+    "sfs"
+   ]
+  },
+  {
+   "text": "An Anthropic spokesperson told The Standard it banned the account and referred the case to law enforcement, and that this was its safeguards process working as intended.",
+   "who": "Anthropic",
+   "status": "said",
+   "sources": [
+    "sfs"
+   ]
+  },
+  {
+   "text": "Eric Goldman, a law professor at Santa Clara University, told The Standard that companies face liability if they do not report, but face pressure to over-disclose people who should not be targeted at all.",
+   "who": "Eric Goldman",
+   "status": "said",
+   "sources": [
+    "sfs"
+   ]
+  },
+  {
+   "text": "OpenAI says it notifies law enforcement when conversations indicate an imminent and credible risk of harm to others.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "openai"
+   ]
+  },
+  {
+   "text": "Whether Anthropic handles threats against its own staff differently from other threats is not known; it declined to tell The Standard.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "sfs"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ddaily",
+   "url": "https://www.ddaily.co.kr/page/view/2026120215263633171",
+   "publisher": "Digital Daily",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "privacy",
+   "url": "https://www.anthropic.com/legal/privacy",
+   "publisher": "Anthropic",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-04"
+  },
+  {
+   "id": "sfs",
+   "url": "https://sfstandard.com/2026/09/04/anthropic-threat-claude-sfpd/",
+   "publisher": "The San Francisco Standard (Rachyl Jones)",
+   "kind": "report",
+   "published": "2026-09-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "openai",
+   "url": "https://openai.com/index/our-commitment-to-community-safety/",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "What threshold Anthropic uses before it reports a chat to police, and how often it has done so."
+ ],
+ "would_change": [
+  "Anthropic publishing its reporting threshold or a count of referrals."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,114 @@
+{
+ "id": "llama-cpp-background-tasks",
+ "title": "llama.cpp 1.1.1 lets its built-in agent run long commands in the background",
+ "date": "2026-12-04",
+ "summary": "llama.cpp v1.1.1 adds background tasks for the built-in shell tool in llama-server: a long command can be moved to the background at start, while it runs or at its timeout, and the user and model can see, read and stop it. Each task belongs to the conversation that started it, and nothing is left running when the server exits. The release also adds Qwen4-35B-A3B, Amazon's Ergo, Apertus v1.5 and MiniCPM5 MoE. The built-in tools are marked experimental, are off by default, and the documentation warns not to enable them in untrusted environments; by default they run in the host environment.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An agent on your own machine can now do slow work, with the same access you give it."
+  }
+ ],
+ "claims": [
+  {
+   "text": "ServeurpersoCom's change lets llama-server's agent move a long command, such as a dev server, build or download, to the background, and the user and the model can see what is running, read its output and stop it.",
+   "who": "ServeurpersoCom",
+   "status": "said",
+   "sources": [
+    "pr"
+   ]
+  },
+  {
+   "text": "Each background task belongs to the conversation that started it, conversations never see each other's tasks, and nothing is left running when the server exits.",
+   "who": "ServeurpersoCom",
+   "status": "said",
+   "sources": [
+    "pr"
+   ]
+  },
+  {
+   "text": "llama.cpp v1.1.1 adds background tasks for the built-in shell tool, and support for Qwen4-35B-A3B, Amazon's Ergo, Apertus v1.5 and MiniCPM5 MoE.",
+   "who": "llama.cpp",
+   "status": "read",
+   "sources": [
+    "release"
+   ]
+  },
+  {
+   "text": "llama.cpp's server documentation marks the built-in tools experimental, off by default, and warns not to enable them in untrusted environments.",
+   "who": "llama.cpp",
+   "status": "read",
+   "sources": [
+    "readme"
+   ]
+  },
+  {
+   "text": "By default the built-in tools run in the host environment; a --tools-runtime option can run them in a Docker or Podman container, or over SSH, instead.",
+   "who": "llama.cpp",
+   "status": "read",
+   "sources": [
+    "readme"
+   ]
+  },
+  {
+   "text": "The principle of least privilege says every process, user or program should be able to reach only the information and resources needed for its legitimate purpose.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wp-lp"
+   ]
+  },
+  {
+   "text": "No outside security review of the background tasks was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "release",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+   "publisher": "llama.cpp",
+   "kind": "code",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "pr",
+   "url": "https://github.com/ggml-org/llama.cpp/pull/33391",
+   "publisher": "ServeurpersoCom, llama.cpp",
+   "kind": "code",
+   "published": "2026-12-01",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "readme",
+   "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+   "publisher": "llama.cpp",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-04"
+  },
+  {
+   "id": "wp-lp",
+   "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "Whether people use the agent tools inside a container, and any security review of them."
+ ],
+ "would_change": [
+  "A reported escape or misuse of the shell tool, or the tools leaving experimental status."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

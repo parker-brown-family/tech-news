@@ -58,6 +58,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 3 December 2026:** [ClientEarth takes OpenAI's climate pollution to UN human rights experts](stories/openai-un-climate-complaint.json) · [OpenAI says its models are getting better at noticing tests](stories/openai-eval-awareness.json) · [DeepSeek writes down when it would not publish a model](stories/deepseek-open-release-limits.json) · [Mistral's Crashtral predicts a frontal crash in seconds](stories/mistral-crashtral.json) · [Qwen 4 opens with a model built to run at home](stories/qwen4-35b-local.json)
 
+**Morning, 4 December 2026:** [Anthropic passed a Claude user's bomb threat to the FBI, and Korean police found a man who said it was a joke](stories/claude-threat-police-korea.json) · [An ETH Zurich team finds AI-made computer proofs that prove something other than their papers](stories/humanlean-unfaithful-proofs.json) · [OpenAI struggles to close a $20 billion funding round, the Financial Times reports](stories/openai-funding-round-stalls.json) · [Instagram stops recommending realistic AI posts that carry no AI label](stories/instagram-unlabeled-ai-reach.json) · [llama.cpp 1.1.1 lets its built-in agent run long commands in the background](stories/llama-cpp-background-tasks.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

@@ -1,0 +1,114 @@
+{
+ "id": "instagram-unlabeled-ai-reach",
+ "title": "Instagram stops recommending realistic AI posts that carry no AI label",
+ "date": "2026-12-04",
+ "summary": "Meta says unlabeled realistic AI content on Instagram is no longer eligible for recommendations, and profiles that repeatedly post it may lose recommendations for all their content. Creators must now label photorealistic AI images as well as video and audio. Meta detects AI through disclosures and industry-standard signals such as C2PA and IPTC, warns creators before they post when it finds AI signals, and lets them request a review. Meta says its technology is not perfect; The Verge says Instagram both misses AI content and labels real posts.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A platform ties its reach to an AI label."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Meta says unlabeled realistic AI content on Instagram is now ineligible for recommendations until the creator adds an AI label, and creators must now also disclose photorealistic AI images.",
+   "who": "Meta",
+   "status": "said",
+   "sources": [
+    "meta"
+   ]
+  },
+  {
+   "text": "Meta says that if someone could reasonably mistake AI-generated content for a real photo, video or audio recording, it needs a label.",
+   "who": "Meta",
+   "status": "said",
+   "sources": [
+    "meta"
+   ]
+  },
+  {
+   "text": "Meta says creators who repeatedly share unlabeled AI content may have their profile and all their content made ineligible for recommendations.",
+   "who": "Meta",
+   "status": "said",
+   "sources": [
+    "meta"
+   ]
+  },
+  {
+   "text": "Meta says it has labeled content since 2024 when creators disclose AI or when it detects industry-standard signals such as C2PA and IPTC.",
+   "who": "Meta",
+   "status": "said",
+   "sources": [
+    "meta"
+   ]
+  },
+  {
+   "text": "Meta says Instagram and Edits now show creators an AI notice before they publish when AI signals are in the file, and a camera capture label marks posts it can confirm came from the Instagram camera.",
+   "who": "Meta",
+   "status": "said",
+   "sources": [
+    "meta"
+   ]
+  },
+  {
+   "text": "Meta says its technology isn't perfect: it can make mistakes and miss content that should be labeled; creators can request a review.",
+   "who": "Meta",
+   "status": "said",
+   "sources": [
+    "meta"
+   ]
+  },
+  {
+   "text": "The Verge says Instagram routinely fails to label content that should be labeled and wrongly labels posts made without generative tools.",
+   "who": "The Verge",
+   "status": "said",
+   "sources": [
+    "verge"
+   ]
+  },
+  {
+   "text": "No outside measure of how well Meta detects unlabeled AI content was found.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "meta",
+   "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+   "publisher": "Instagram (Meta)",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-04"
+  },
+  {
+   "id": "verge",
+   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "publisher": "The Verge (Jess Weatherbed)",
+   "kind": "critic",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "c2pa",
+   "url": "https://c2pa.org/",
+   "publisher": "Coalition for Content Provenance and Authenticity",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "How often Instagram's detection is wrong, either way."
+ ],
+ "would_change": [
+  "Meta publishing error rates, or creators reporting real photos cut from recommendations."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

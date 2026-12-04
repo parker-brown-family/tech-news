@@ -1,0 +1,134 @@
+{
+ "id": "openai-funding-round-stalls",
+ "title": "OpenAI struggles to close a $20 billion funding round, the Financial Times reports",
+ "date": "2026-12-04",
+ "summary": "The Financial Times reports that OpenAI is struggling to close a $20 billion funding round after cutting its original $30 billion target, set in September at a valuation above $1.4 trillion. Investors are said to worry about its valuation, the opacity of its finances and its cash burn; the FT says it posted an operating loss of $13.5 billion last quarter. The FT is paywalled; this is as The Decoder and Futurism read it. The reports differ on how much Anthropic raised at its listing. The OECD, the same day, raised its world growth forecast and called an AI-driven market crash a downside risk, not its baseline.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The best-known AI company finds money harder to raise."
+  }
+ ],
+ "claims": [
+  {
+   "text": "The Financial Times reports, as read by The Decoder and Futurism, that OpenAI is struggling to close a $20 billion funding round after lowering its original $30 billion target.",
+   "who": "Financial Times, as reported by The Decoder and Futurism",
+   "status": "said",
+   "sources": [
+    "decoder",
+    "futurism"
+   ]
+  },
+  {
+   "text": "Futurism, citing the FT, says OpenAI set out in September to raise $30 billion at a valuation above $1.4 trillion, and that investors worry about the opacity of its finances and how fast it burns cash.",
+   "who": "Futurism, citing the Financial Times",
+   "status": "said",
+   "sources": [
+    "futurism"
+   ]
+  },
+  {
+   "text": "OpenAI posted an operating loss of $13.5 billion last quarter, the FT reports.",
+   "who": "Financial Times, as reported by The Decoder and Futurism",
+   "status": "said",
+   "sources": [
+    "decoder",
+    "futurism"
+   ]
+  },
+  {
+   "text": "Futurism notes that struggling to raise money is not typical for OpenAI, which has historically raised more than it aimed for in funding rounds.",
+   "who": "Futurism",
+   "status": "read",
+   "sources": [
+    "futurism"
+   ]
+  },
+  {
+   "text": "Futurism and The Decoder both report that Anthropic recently went public, in what they describe as a record listing.",
+   "who": "Futurism and The Decoder",
+   "status": "read",
+   "sources": [
+    "futurism",
+    "decoder"
+   ]
+  },
+  {
+   "text": "An investor in both companies told the FT that the biggest loser from Anthropic's stock market listing is OpenAI.",
+   "who": "Financial Times, as reported by Futurism",
+   "status": "said",
+   "sources": [
+    "futurism"
+   ]
+  },
+  {
+   "text": "Futurism says Anthropic raised $81 billion in its listing; The Decoder says more than $100 billion.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "futurism",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Futurism notes the report comes amid a broad downturn in AI shares, over spending worries and a possible regulatory crackdown.",
+   "who": "Futurism",
+   "status": "read",
+   "sources": [
+    "futurism"
+   ]
+  },
+  {
+   "text": "The OECD raised its world growth forecast to 3.2% for this year and said an AI-driven stock market crash is a downside risk, not in its baseline.",
+   "who": "OECD, as reported by The Guardian",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "Whether OpenAI's round will close, and at what size, is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+   "publisher": "The Decoder (Matthias Bastian), reading the Financial Times",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "futurism",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "publisher": "Futurism (Frank Landymore), reading the Financial Times",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+   "publisher": "The Guardian (Richard Partington)",
+   "kind": "critic",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "The Financial Times report itself, and any statement from OpenAI."
+ ],
+ "would_change": [
+  "OpenAI announcing the round closed, or a smaller target."
+ ],
+ "trend": {
+  "hn": 276,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

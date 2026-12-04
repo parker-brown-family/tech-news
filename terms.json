@@ -186,7 +186,7 @@
    "not": "It does not stop every mistake: an account allowed to delete rows can still delete the wrong ones. Backups are a separate guard.",
    "source": {"title": "Principle of least privilege (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Principle_of_least_privilege"},
    "see": [],
-   "used_in": ["agent-database-damage", "cisa-agentic-offensive-frameworks"]
+   "used_in": ["agent-database-damage", "cisa-agentic-offensive-frameworks", "llama-cpp-background-tasks"]
   },
   {
    "id": "quantization",
@@ -562,6 +562,28 @@
    "source": {"title": "Mixture of experts (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"},
    "see": ["open-weights", "quantization"],
    "used_in": ["qwen4-35b-local"]
+  },
+  {
+   "id": "formal-proof",
+   "term": "Formal proof",
+   "aka": ["formalization", "Lean proof"],
+   "says": "A proof written in a precise computer language, such as Lean, so that a program can check every step. The check shows the written statement follows; it does not show that the statement is the one the paper meant.",
+   "use_when": "A story turns on whether maths or software has been checked by a computer, and on what exactly was checked.",
+   "not": "Not a proof that is simply careful or peer reviewed: it is the machine-checkable version, and it can be faithful or unfaithful to the human paper.",
+   "source": {"title": "Formal proof (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Formal_proof"},
+   "see": ["millennium-prize-problems"],
+   "used_in": ["humanlean-unfaithful-proofs"]
+  },
+  {
+   "id": "content-credentials",
+   "term": "Content Credentials (C2PA)",
+   "aka": ["C2PA", "content provenance"],
+   "says": "An open standard for recording, inside a picture, video or sound file, where it came from and how it was edited, including whether an AI tool made it. A platform can read the record to label a post.",
+   "use_when": "A story is about labelling or detecting AI-made media from information carried in the file.",
+   "not": "Not a detector that looks at the picture itself: if the record is missing or stripped, it says nothing.",
+   "source": {"title": "C2PA: Coalition for Content Provenance and Authenticity", "url": "https://c2pa.org/"},
+   "see": [],
+   "used_in": ["instagram-unlabeled-ai-reach"]
   }
 ]
 }
