@@ -1,0 +1,166 @@
+{
+ "id": "openai-apollo-evaluator-access",
+ "title": "Apollo Research says OpenAI has narrowed its safety evaluation, and OpenAI calls that a mischaracterization",
+ "date": "2026-12-04",
+ "summary": "Apollo Research, one of four outside groups OpenAI hired in November to check its models from inside the company, says OpenAI has read the whole scope of Apollo's assessment as one part of one model's training. OpenAI's head of research, Mark Chen, calls that a mischaracterization and says Apollo has the entire reinforcement learning lineage of OpenAI's largest training run, with transcripts, monitors and staff, and can ask for more. Researchers at Nightingale, a non-profit safety group, write that the access is less than OpenAI promised. Apollo's own announcement had said the pilot fell short of its criteria for credible embedded evaluations.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The first outside check from inside an AI lab is already fighting over what it may see."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Alex Meinke, head of research at Apollo Research, wrote that OpenAI has interpreted the full scope of Apollo's assessment to be one part of one model's training.",
+   "who": "Alex Meinke (Apollo Research)",
+   "status": "read",
+   "sources": [
+    "meinke",
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "OpenAI said on 16 November that it had signed agreements with four independent assessors, Apollo Research, METR, Transluce and Goodfire, for its first phase of embedded assessments.",
+   "who": "OpenAI",
+   "status": "read",
+   "sources": [
+    "openai"
+   ]
+  },
+  {
+   "text": "OpenAI says embedded assessments give independent experts deep access to a lab's internal models and systems to assess model alignment and the effectiveness of safeguards over an extended period of time.",
+   "who": "OpenAI",
+   "status": "read",
+   "sources": [
+    "openai"
+   ]
+  },
+  {
+   "text": "Apollo Research says a team of six will work within OpenAI for four months to investigate whether models attempt to subvert their own or their successors' alignment or control mechanisms.",
+   "who": "Apollo Research",
+   "status": "read",
+   "sources": [
+    "apollo"
+   ]
+  },
+  {
+   "text": "For the first stage of Apollo's assessment, OpenAI said it would provide selected public and unreleased models and training checkpoints, training data and evaluation results, training intervention records, monitoring systems and flagged behaviors, and researchers who can provide context.",
+   "who": "OpenAI",
+   "status": "read",
+   "sources": [
+    "openai"
+   ]
+  },
+  {
+   "text": "Mark Chen, OpenAI's head of research, called Meinke's statement a mischaracterization of the initial access OpenAI intended to give Apollo, and said OpenAI was disappointed at this attempt to influence decision making while discussions are still ongoing.",
+   "who": "Mark Chen (OpenAI), as reported by TechCrunch",
+   "status": "said",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "Chen said Apollo has access to OpenAI's entire RL training lineage of its highest-compute RL run to date, with all training transcripts, access to its monitors and access to staff, and that Apollo can request additional access.",
+   "who": "Mark Chen (OpenAI), on X and as reported by TechCrunch",
+   "status": "said",
+   "sources": [
+    "chen",
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "Researchers at Nightingale, a non-profit AI safety group, wrote that this access is less than OpenAI promised in its announcement and insufficient to assess the claims scoped for Apollo's assessment, and that Apollo will probably have to report it could not reach a conclusion.",
+   "who": "Nightingale, as reported by TechCrunch",
+   "status": "said",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "Apollo Research's announcement said the pilot does not yet fulfil its criteria for credible embedded evaluations, that OpenAI may withhold some in-scope information for technical infeasibility, security risks or IP protection, and that OpenAI agreed not to withhold information simply because it is unfavorable.",
+   "who": "Apollo Research",
+   "status": "read",
+   "sources": [
+    "apollo"
+   ]
+  },
+  {
+   "text": "OpenAI's chief financial officer, Sarah Friar, told Axios that OpenAI has leaned into safety and walked the walk on it.",
+   "who": "Sarah Friar (OpenAI), as reported by TechCrunch",
+   "status": "said",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "TechCrunch says OpenAI has resisted publicly led AI regulation and argues the industry can ensure safe practices by hosting third-party organizations like Apollo, and that failure to establish confidence in such pilots could invite further skepticism from lawmakers.",
+   "who": "TechCrunch",
+   "status": "read",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "What access Apollo will end up with, and whether its report will reach a conclusion, is not known; Chen says discussions are ongoing.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "techcrunch"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "techcrunch",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "publisher": "TechCrunch (Tim Fernholz)",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "meinke",
+   "url": "https://x.com/AlexMeinke/status/2128595130068152706",
+   "publisher": "Alex Meinke, Apollo Research, on X",
+   "kind": "post",
+   "published": "2026-12-03",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "chen",
+   "url": "https://x.com/markchen90/status/2128970794877526406",
+   "publisher": "Mark Chen, OpenAI, on X",
+   "kind": "post",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "apollo",
+   "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+   "publisher": "Apollo Research",
+   "kind": "primary",
+   "published": "2026-11-16",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "openai",
+   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-11-16",
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "Nightingale's memo itself, and what Apollo says it was promised in writing."
+ ],
+ "would_change": [
+  "Apollo publishing the access it finally gets, or a report that reaches a conclusion."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

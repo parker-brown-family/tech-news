@@ -1,0 +1,140 @@
+{
+ "id": "openai-dot-unasked-code",
+ "title": "A user says his OpenAI dot improved a record in coding theory without being asked",
+ "date": "2026-12-04",
+ "summary": "A blogger at echo.ls writes that the OpenAI dot he had set to watch for news on some maths problems sent him, on 4 December, a code with 633 words where the best listed in Brouwer's public table had 630, and that he had never asked it to look. The dot said it started from a code Drake Stapleton published two days earlier and searched for about twelve seconds on its own hosted computer. The blogger says he rebuilt and checked the code himself, calls the gain low-hanging fruit, and cannot tell whether old prompts set it off. OpenAI sells dots as always-on agents that work toward your goals, sometimes before you think to ask.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An always-on agent started its own research, and its owner found out afterwards."
+  }
+ ],
+ "claims": [
+  {
+   "text": "A blogger at echo.ls writes that he had asked his OpenAI dot to monitor the internet for updates to some problems he is interested in, and that on 4 December it sent him a new result he had not asked for.",
+   "who": "echo.ls blogger",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The dot wrote that it found a 633-word code for A(32,12,15), three above the 630 in Brouwer's table, and checked all 200,028 pairs.",
+   "who": "the dot, as quoted by the echo.ls blogger",
+   "status": "said",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The dot said it took Drake Stapleton's published 630-word code as a starting point, and ran its search on ordinary CPU compute in its hosted runtime, with the pass that found 633 taking roughly 12 seconds.",
+   "who": "the dot, as quoted by the echo.ls blogger",
+   "status": "said",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The blogger says Drake Stapleton's codes are dated to an email from 2 December 2026, two days before, and that the dot appears to have found them while monitoring and decided to try improving them on its own.",
+   "who": "echo.ls blogger",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The dot said 633 is a verified lower bound above the listed 630, not a proof that 633 is optimal.",
+   "who": "the dot, as quoted by the echo.ls blogger",
+   "status": "said",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The blogger says he reconstructed the code following the dot's instructions and independently verified its result.",
+   "who": "echo.ls blogger",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The blogger says the improvement appears to be low-hanging fruit, but the apparent autonomy is surprising.",
+   "who": "echo.ls blogger",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "The blogger says that because dots use a persistent chat, he cannot know whether its initiative came from prompts he sent months ago, but he never told it to try to improve the bounds of such a code.",
+   "who": "echo.ls blogger",
+   "status": "read",
+   "sources": [
+    "blog"
+   ]
+  },
+  {
+   "text": "Brouwer's table says A(n,d,w) is the maximum size of a binary code with word length n, minimum distance d and constant weight w, and gives the best known lower and upper bounds for it.",
+   "who": "A. E. Brouwer's table",
+   "status": "read",
+   "sources": [
+    "brouwer"
+   ]
+  },
+  {
+   "text": "OpenAI describes dots as always-on agents with their own cloud computer that can work towards your goals around the clock, sometimes bringing work done before you even think to ask.",
+   "who": "OpenAI",
+   "status": "read",
+   "sources": [
+    "dots"
+   ]
+  },
+  {
+   "text": "No check of the 633-word code by anyone other than the blogger was found when this was written.",
+   "who": "our reading",
+   "status": "open",
+   "sources": [
+    "blog"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "blog",
+   "url": "https://echo.ls/dots-cwc/",
+   "publisher": "echo.ls (Notes on mathematics and puzzles)",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "brouwer",
+   "url": "https://aeb.win.tue.nl/codes/Andw.html",
+   "publisher": "A. E. Brouwer, Bounds for binary constant weight codes",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "dots",
+   "url": "https://openai.com/index/introducing-dots/",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-09-29",
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "The table updated with 633, or another person's check of the code."
+ ],
+ "would_change": [
+  "OpenAI saying how dots decide to start work they were not asked for."
+ ],
+ "trend": {
+  "hn": 296,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

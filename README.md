@@ -60,6 +60,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 4 December 2026:** [Anthropic passed a Claude user's bomb threat to the FBI, and Korean police found a man who said it was a joke](stories/claude-threat-police-korea.json) · [An ETH Zurich team finds AI-made computer proofs that prove something other than their papers](stories/humanlean-unfaithful-proofs.json) · [OpenAI struggles to close a $20 billion funding round, the Financial Times reports](stories/openai-funding-round-stalls.json) · [Instagram stops recommending realistic AI posts that carry no AI label](stories/instagram-unlabeled-ai-reach.json) · [llama.cpp 1.1.1 lets its built-in agent run long commands in the background](stories/llama-cpp-background-tasks.json)
 
+**Evening, 4 December 2026:** [Apollo Research says OpenAI has narrowed its safety evaluation, and OpenAI calls that a mischaracterization](stories/openai-apollo-evaluator-access.json) · [Outside researchers find a harder problem solved inside OpenAI's matrix multiplication paper](stories/matmul-hidden-lower-bound.json) · [Nvidia files its quarterly report late and says its financial controls have material weaknesses](stories/nvidia-late-filing-controls.json) · [A user says his OpenAI dot improved a record in coding theory without being asked](stories/openai-dot-unasked-code.json). No local AI story: the window held routine llama.cpp builds, a browser tools site and a report on Hugging Face's fall report, told on 30 November.
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

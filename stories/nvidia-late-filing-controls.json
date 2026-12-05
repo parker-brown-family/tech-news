@@ -1,0 +1,148 @@
+{
+ "id": "nvidia-late-filing-controls",
+ "title": "Nvidia files its quarterly report late and says its financial controls have material weaknesses",
+ "date": "2026-12-04",
+ "summary": "Nvidia told the US Securities and Exchange Commission it cannot file its quarterly report on time. It says it found material weaknesses in its internal control over financial reporting, because senior management failed to set an appropriate tone at the top and did not report possible conflicts of interest as its policy requires, and that its earlier finding that those controls worked, and its auditor PwC's report on them, should no longer be relied upon. It says no past financial statement was misstated. The board's investigation, begun on 8 November, also reviews possible export control violations, and Nvidia is re-evaluating some shipments in Taiwan. CNBC says it is Nvidia's first late quarterly filing since 2006. Nvidia expects to file by 9 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The company that sells the AI industry its chips says it cannot yet vouch for its own books."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Nvidia told the SEC it is unable to file its quarterly report for the period ended 25 October 2026 by the due date without unreasonable effort or expense, and intends to file it within the extension period.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "TechCrunch says Nvidia expects to file the quarterly report within a five-day extension, by Wednesday 9 December.",
+   "who": "TechCrunch",
+   "status": "read",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "Nvidia says it identified material weaknesses in its internal control over financial reporting, because senior management failed to set an appropriate tone at the top and failed to report their relationships as its Code of Conduct and Conflict of Interest Policy require.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "Nvidia's filing defines a material weakness as a deficiency in internal control such that there is a reasonable possibility that a material misstatement of its financial statements will not be prevented or detected on a timely basis.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "Nvidia says management's conclusion that its internal control over financial reporting was effective as of 25 January 2026, and PricewaterhouseCoopers' report on that control, should no longer be relied upon.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "Nvidia says these material weaknesses did not result in a misstatement of its previously issued financial statements, but could result in a material misstatement that would not be caught in time.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "Nvidia says its board began an independent investigation of its chief executive, Jensen Huang, on 8 November, that it also covers a former executive vice president, and that it is reviewing whether there have been violations of export control rules.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "Nvidia says it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules, and reviewing its disclosures following recent hearings before US Congressional committees.",
+   "who": "Nvidia",
+   "status": "read",
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "text": "CNBC says it is the first time Nvidia has failed to submit its quarterly filing on time since September 2006.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "TechCrunch says the delay should shock no one in the financial community, and that a quarterly report, unlike an annual one, is not audited.",
+   "who": "TechCrunch",
+   "status": "read",
+   "sources": [
+    "techcrunch"
+   ]
+  },
+  {
+   "text": "CNBC says Nvidia shares fell 25% in November, their worst month since 2022.",
+   "who": "CNBC",
+   "status": "read",
+   "sources": [
+    "cnbc"
+   ]
+  },
+  {
+   "text": "What the investigation will find, and whether more weaknesses will surface, is not known; Nvidia's filing lists both as risks.",
+   "who": "Nvidia, and our reading",
+   "status": "open",
+   "sources": [
+    "sec"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+   "publisher": "Nvidia, Form 12b-25 notification of late filing, to the SEC",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "techcrunch",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "publisher": "TechCrunch",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "cnbc",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "publisher": "CNBC (Jordan Novet)",
+   "kind": "critic",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "The quarterly report itself, when it is filed."
+ ],
+ "would_change": [
+  "A restatement of past results, or the filing missing its extension."
+ ],
+ "trend": {
+  "hn": 145,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

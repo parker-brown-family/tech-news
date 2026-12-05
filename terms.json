@@ -584,6 +584,39 @@
    "source": {"title": "C2PA: Coalition for Content Provenance and Authenticity", "url": "https://c2pa.org/"},
    "see": [],
    "used_in": ["instagram-unlabeled-ai-reach"]
+  },
+  {
+   "id": "embedded-assessment",
+   "term": "Embedded assessment",
+   "aka": ["embedded evaluation"],
+   "says": "An outside safety group works inside an AI company for months, with access to models while they are still being trained, to their data and records and to the staff, to check the company's safety claims, and may say publicly what it could and could not see.",
+   "use_when": "A story is about an independent group checking an AI lab's models from inside the lab, and how much access it gets.",
+   "not": "Not a government inspection, and not a test of a finished model shortly before release: the company and the group agree the access between them.",
+   "source": {"title": "OpenAI: Our first phase of embedded assessments", "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/"},
+   "see": ["system-card", "evaluation-awareness"],
+   "used_in": ["openai-apollo-evaluator-access"]
+  },
+  {
+   "id": "lower-bound",
+   "term": "Lower bound",
+   "aka": ["superlinear lower bound"],
+   "says": "A proven floor: the true answer is at least this much. For a problem, it says no method can solve it in fewer than so many steps; for a record, an example that works proves the best possible is at least that big.",
+   "use_when": "A story turns on proving that something cannot be done faster or smaller, or on a found example that raises the best known value.",
+   "not": "Not the best possible answer itself: a lower bound can still be beaten from above, and a better example only raises the floor.",
+   "source": {"title": "Circuit complexity (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Circuit_complexity"},
+   "see": ["formal-proof"],
+   "used_in": ["matmul-hidden-lower-bound", "openai-dot-unasked-code"]
+  },
+  {
+   "id": "material-weakness",
+   "term": "Material weakness",
+   "aka": ["internal control over financial reporting"],
+   "says": "A flaw in the checks a listed company runs on its own accounts, serious enough that a large mistake in its financial reports could get through without being caught in time.",
+   "use_when": "A company tells its regulator or investors that its own financial controls cannot be relied on.",
+   "not": "Not a finding that the accounts are wrong: it says a mistake could be missed, not that one was made.",
+   "source": {"title": "Nvidia, notification of late filing (Form 12b-25), 4 December 2026", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"},
+   "see": [],
+   "used_in": ["nvidia-late-filing-controls"]
   }
 ]
 }

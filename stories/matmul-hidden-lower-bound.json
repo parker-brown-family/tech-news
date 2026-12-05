@@ -1,0 +1,165 @@
+{
+ "id": "matmul-hidden-lower-bound",
+ "title": "Outside researchers find a harder problem solved inside OpenAI's matrix multiplication paper",
+ "date": "2026-12-04",
+ "summary": "New Scientist reports that the AI-written OpenAI paper of November, The matrix multiplication exponent is nine fourths, contains on the way to its result the first known superlinear lower bound for a problem on Boolean circuits: checking whether every item in a list is different. Or Zamir of Tel Aviv University and Ryan Williams of MIT noticed it after release. Zamir says the paper is poorly written and obfuscated and that researchers do not yet understand how the bound was found; the matrix result has a Lean proof and he is confident the extra step is correct. OpenAI did not comment. OpenAI calls the manuscripts raw research data. The same day OpenAI posted papers claiming the smooth four-dimensional Poincare conjecture is false, unchecked by anyone outside when this was written.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An AI solved a decades-old problem on the way to another, and nobody at the lab said so."
+  }
+ ],
+ "claims": [
+  {
+   "text": "New Scientist reports that OpenAI's AI-generated paper on the number of steps needed to multiply matrices turns out to contain a solution to a much more difficult problem, spotted only by independent researchers after the fact.",
+   "who": "New Scientist",
+   "status": "read",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "OpenAI's paper The matrix multiplication exponent is nine fourths, dated 24 November, says the exponent of square matrix multiplication is 9/4 and proves a matching lower bound for formal arithmetic circuits.",
+   "who": "OpenAI",
+   "status": "read",
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "text": "New Scientist reports that the AI showed a lower bound for element distinctness, checking whether a list of objects are all different, using Boolean circuits, and that this is the first known superlinear lower bound, larger than proportional to the size of the input.",
+   "who": "New Scientist",
+   "status": "read",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "Wikipedia's article on circuit complexity says complexity theorists had so far been unable to prove a superlinear lower bound for any explicit function.",
+   "who": "Wikipedia",
+   "status": "read",
+   "sources": [
+    "wiki"
+   ]
+  },
+  {
+   "text": "Ryan Williams of MIT told New Scientist this sort of problem was considered essentially a black hole for research since the early 1970s.",
+   "who": "Ryan Williams, as reported by New Scientist",
+   "status": "said",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "Or Zamir of Tel Aviv University told New Scientist that the sub-result might be bigger than the entire set of problems OpenAI has posted solutions for.",
+   "who": "Or Zamir, as reported by New Scientist",
+   "status": "said",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "Zamir told New Scientist that because the AI-generated paper is poorly written, long and obfuscated, researchers do not yet understand the way the lower bound was arrived at.",
+   "who": "Or Zamir, as reported by New Scientist",
+   "status": "said",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "New Scientist reports that the matrix multiplication result is proved in Lean, and that Zamir is confident the small amount of extra maths that extends it to the Boolean circuit result is correct.",
+   "who": "New Scientist",
+   "status": "read",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "New Scientist says the paper was released with little fanfare and draws little attention to the discovery, which suggests nobody within OpenAI knew what its model had achieved; OpenAI did not respond to its request for comment.",
+   "who": "New Scientist",
+   "status": "read",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "OpenAI's repository says its manuscripts were produced by an unnamed internal model, are best understood as raw research data rather than polished papers, and that some unformalized results could have issues.",
+   "who": "OpenAI",
+   "status": "read",
+   "sources": [
+    "repo"
+   ]
+  },
+  {
+   "text": "Zamir told New Scientist that AI is very good at solving exactly the explicit task it is given, and not very good at noticing something interesting it was not asked about, which leaves space for human researchers.",
+   "who": "Or Zamir, as reported by New Scientist",
+   "status": "said",
+   "sources": [
+    "newscientist"
+   ]
+  },
+  {
+   "text": "On 4 December OpenAI posted papers saying they construct exotic four-spheres that disprove the smooth four-dimensional Poincare conjecture; no outside check of them was found when this was written.",
+   "who": "OpenAI, and our reading",
+   "status": "open",
+   "sources": [
+    "poincare"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "newscientist",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "publisher": "New Scientist",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "paper",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-11-24",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "repo",
+   "url": "https://github.com/openai/math",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Circuit_complexity",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  },
+  {
+   "id": "poincare",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "publisher": "OpenAI",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-04"
+  }
+ ],
+ "to_find": [
+  "A write-up of the lower bound by Zamir or Williams themselves.",
+  "Any outside reading of the exotic four-spheres papers."
+ ],
+ "would_change": [
+  "A flaw found in the step from the matrix result to the circuit bound."
+ ],
+ "trend": {
+  "hn": 111,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
