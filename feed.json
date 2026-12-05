@@ -45,6 +45,352 @@
  },
  "items": [
   {
+   "id": "pipedream-agent-keys-breach",
+   "title": "Pipedream, which connects AI agents to thousands of apps, shuts down after a breach exposes customers' users' API keys",
+   "content_text": "Pipedream took its whole service offline after what it calls a cybersecurity incident, saying API keys belonging to end users of some customers were compromised in an attack consistent with a pattern using multi-agent frameworks. Perplexity disabled the Pipedream-powered connectors in its Computer agent and told affected users to rotate keys.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "pipedream-agent-keys-breach",
+    "title": "Pipedream, which connects AI agents to thousands of apps, shuts down after a breach exposes customers' users' API keys",
+    "date": "2026-12-05",
+    "summary": "Pipedream took its whole service offline after what it calls a cybersecurity incident, saying API keys belonging to end users of some customers were compromised in an attack consistent with a pattern using multi-agent frameworks. Perplexity disabled the Pipedream-powered connectors in its Computer agent and told affected users to rotate keys.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "One company holding the keys for many AI agents makes one break-in reach many apps."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Pipedream says it lets developers add 3,000+ integrations to an app or AI agent, handling authorization or accepting API keys on behalf of their users.",
+      "who": "Pipedream documentation",
+      "status": "read",
+      "sources": [
+       "docs"
+      ]
+     },
+     {
+      "text": "Pipedream says it became aware of a cybersecurity incident on 3 December and, as a precaution, took down the Pipedream service while its investigation continues.",
+      "who": "Pipedream status page",
+      "status": "read",
+      "sources": [
+       "pdstatus"
+      ]
+     },
+     {
+      "text": "Pipedream says the incident appears consistent with a broader pattern of attacks using the latest multi-agent frameworks to obtain initial access and quickly move laterally, and that API keys belonging to end users of a subset of its customers were compromised.",
+      "who": "Pipedream status page",
+      "status": "read",
+      "sources": [
+       "pdstatus"
+      ]
+     },
+     {
+      "text": "Perplexity says it detected malicious activity from static API keys stored on Pipedream's platform, disabled Pipedream-powered connectors in Perplexity Computer, and told users who connected static API keys through them to rotate those keys.",
+      "who": "Perplexity status page",
+      "status": "read",
+      "sources": [
+       "pxstatus"
+      ]
+     },
+     {
+      "text": "Perplexity says user data and credentials stored on Perplexity are not compromised, and that there is no current indication that user OAuth tokens were affected.",
+      "who": "Perplexity status page",
+      "status": "read",
+      "sources": [
+       "pxstatus"
+      ]
+     },
+     {
+      "text": "Who attacked Pipedream, how many keys were taken, and whether AI agents were in fact used in the attack is not known; the attribution to multi-agent frameworks is Pipedream's own.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "pdstatus",
+      "url": "https://status.pipedream.com/",
+      "publisher": "Pipedream status page",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "pxstatus",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "publisher": "Perplexity status page",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "docs",
+      "url": "https://pipedream.com/docs/connect",
+      "publisher": "Pipedream documentation, Connect overview",
+      "kind": "primary",
+      "published": null,
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "Pipedream's account of how the attackers got in, and how many keys were taken."
+    ],
+    "would_change": [
+     "A forensic report naming the attack's method, or other platforms reporting the same pattern."
+    ],
+    "trend": {
+     "hn": 31,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "fantasticml-agents-ml-research",
+   "title": "Berkeley's FantasticML finds AI agents beat the published best on nearly every machine learning research task, mostly by recombining known ideas",
+   "content_text": "A benchmark from Berkeley and 72 co-authors builds 48 machine learning research questions with experts and reproduces every competing method. Seven frontier agents beat the best published method on nearly every task, the authors report, but mostly by combining existing techniques, and agents often converged on the same designs.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "fantasticml-agents-ml-research",
+    "title": "Berkeley's FantasticML finds AI agents beat the published best on nearly every machine learning research task, mostly by recombining known ideas",
+    "date": "2026-12-05",
+    "summary": "A benchmark from Berkeley and 72 co-authors builds 48 machine learning research questions with experts and reproduces every competing method. Seven frontier agents beat the best published method on nearly every task, the authors report, but mostly by combining existing techniques, and agents often converged on the same designs.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whether AI can now do machine learning research, once the test of it is built so that cheating does not pay."
+     }
+    ],
+    "claims": [
+     {
+      "text": "The authors write that large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics, while in empirical machine learning they have made no comparable breakthrough.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "The authors evaluated seven frontier models as coding agents, each in its developer's harness, and Claude Fable 5.2, made by Anthropic, was among them.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "FantasticML is an expert-verified benchmark of 48 tasks at the frontier of machine learning research, each reproducing the competing methods up to the current state of the art, with at least two experts from the field involved in every task.",
+      "who": "the FantasticML authors, BAIR blog",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "The authors write that the gap between AI's progress in mathematics and in empirical machine learning comes from the lack of trustworthy verification of progress in machine learning.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "Agents took shortcuts the instructions ruled out, such as writing the answer into the weights before training or swapping in their own training data; the authors say GPT-6.2 Astra often did, and that they closed every such shortcut before reporting results.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "Of seven frontier models run as coding agents, at least one scored above the human state of the art on nearly every task, the authors report.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "Expert review found most leading methods to be integrations of existing techniques, different agents often reached the same designs, and agents seldom began from a diagnosis of why existing methods fall short.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "Evaluating one model on all 48 tasks takes about 3,000 H100-hours, the authors write.",
+      "who": "the FantasticML authors",
+      "status": "read",
+      "sources": [
+       "bair"
+      ]
+     },
+     {
+      "text": "No check of the results by anyone outside the author group was found when this was written.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "bair",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "publisher": "BAIR blog (Bohan Lyu, Hengyu Fu, Zhifei Li and 72 co-authors)",
+      "kind": "primary",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "An outside researcher's reading of the benchmark or its scores."
+    ],
+    "would_change": [
+     "Another group reproducing the agents' leads, or finding a shortcut the authors missed."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "anthropic-metr-unredacted-refused",
+   "title": "Anthropic declines to give MPs the unredacted METR report, and the committee asks again in confidence",
+   "content_text": "In a letter dated 4 December, Anthropic told the Commons Business, Innovation, Science and Trade Committee it cannot give it the unredacted METR report on AI speeding up its research, calling the material commercially sensitive. Chair Liam Byrne published the exchange and asked again for a confidential copy by 11 December.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "anthropic-metr-unredacted-refused",
+    "title": "Anthropic declines to give MPs the unredacted METR report, and the committee asks again in confidence",
+    "date": "2026-12-05",
+    "summary": "In a letter dated 4 December, Anthropic told the Commons Business, Innovation, Science and Trade Committee it cannot give it the unredacted METR report on AI speeding up its research, calling the material commercially sensitive. Chair Liam Byrne published the exchange and asked again for a confidential copy by 11 December.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Whether a company's trade secrets outrank a parliament's request to see the evidence behind an outside safety check."
+     }
+    ],
+    "claims": [
+     {
+      "text": "METR says that if AI systems started to significantly accelerate further AI development, this could lead to a sudden emergence of extreme and risky capabilities.",
+      "who": "METR",
+      "status": "read",
+      "sources": [
+       "metr"
+      ]
+     },
+     {
+      "text": "Liam Byrne's committee had asked Anthropic, in a letter of 27 November, for a full and unredacted version of METR's report.",
+      "who": "Anthropic's letter and Liam Byrne's reply, 4 December 2026",
+      "status": "read",
+      "sources": [
+       "letters"
+      ]
+     },
+     {
+      "text": "Anthropic wrote that METR found it is likely improving its models on well-specified tasks at around twice the rate seen from March 2024 to October 2025, and that it broadly agrees with the report's conclusions.",
+      "who": "Anthropic, letter of 4 December 2026, published by Liam Byrne",
+      "status": "read",
+      "sources": [
+       "letters"
+      ]
+     },
+     {
+      "text": "Anthropic wrote that the redactions removed highly commercially sensitive information that could accelerate other AI developers, that it is not able to provide the committee with the unredacted report, and that it accepts this makes it hard for others to verify METR's work, calling it a trade-off.",
+      "who": "Anthropic, letter of 4 December 2026",
+      "status": "read",
+      "sources": [
+       "letters",
+       "decoder"
+      ]
+     },
+     {
+      "text": "Liam Byrne replied the same day asking for a copy of the unredacted report on a confidential basis by Friday 11 December, writing that withholding material from publication does not preclude confidential disclosure to a parliamentary committee.",
+      "who": "Liam Byrne, chair of the Business, Innovation, Science and Trade Committee",
+      "status": "read",
+      "sources": [
+       "letters"
+      ]
+     },
+     {
+      "text": "Byrne wrote that Anthropic's reasoning reinforces concerns that frontier AI companies are prioritising competition with their peers over public safety.",
+      "who": "Liam Byrne",
+      "status": "read",
+      "sources": [
+       "letters"
+      ]
+     },
+     {
+      "text": "METR wrote in November that some of the key findings that most informed its conclusions about risk were redacted by Anthropic.",
+      "who": "METR",
+      "status": "read",
+      "sources": [
+       "metr"
+      ]
+     },
+     {
+      "text": "Whether Anthropic will give the committee a confidential copy by 11 December is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "letters",
+      "url": "https://x.com/liambyrnemp/status/2128888091456790714",
+      "publisher": "Liam Byrne MP, on X: Anthropic's letter of 4 December (Pip White, Head of UK and Ireland) and his reply",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "publisher": "The Decoder (Matthias Bastian)",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "metr",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "publisher": "METR",
+      "kind": "primary",
+      "published": "2026-11-05",
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "Anthropic's answer to the request for a confidential copy, due 11 December."
+    ],
+    "would_change": [
+     "Anthropic giving the committee the report in confidence, or the committee saying what it would do with it."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "openai-funding-round-stalls",
    "title": "OpenAI struggles to close a $20 billion funding round, the Financial Times reports",
    "content_text": "The Financial Times reports that OpenAI is struggling to close a $20 billion funding round after cutting its original $30 billion target, set in September at a valuation above $1.4 trillion. Investors are said to worry about its valuation, the opacity of its finances and its cash burn; the FT says it posted an operating loss of $13.5 billion last quarter. The FT is paywalled; this is as The Decoder and Futurism read it. The reports differ on how much Anthropic raised at its listing. The OECD, the same day, raised its world growth forecast and called an AI-driven market crash a downside risk, not its baseline.",

@@ -1,0 +1,115 @@
+{
+ "id": "anthropic-metr-unredacted-refused",
+ "title": "Anthropic declines to give MPs the unredacted METR report, and the committee asks again in confidence",
+ "date": "2026-12-05",
+ "summary": "In a letter dated 4 December, Anthropic told the Commons Business, Innovation, Science and Trade Committee it cannot give it the unredacted METR report on AI speeding up its research, calling the material commercially sensitive. Chair Liam Byrne published the exchange and asked again for a confidential copy by 11 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whether a company's trade secrets outrank a parliament's request to see the evidence behind an outside safety check."
+  }
+ ],
+ "claims": [
+  {
+   "text": "METR says that if AI systems started to significantly accelerate further AI development, this could lead to a sudden emergence of extreme and risky capabilities.",
+   "who": "METR",
+   "status": "read",
+   "sources": [
+    "metr"
+   ]
+  },
+  {
+   "text": "Liam Byrne's committee had asked Anthropic, in a letter of 27 November, for a full and unredacted version of METR's report.",
+   "who": "Anthropic's letter and Liam Byrne's reply, 4 December 2026",
+   "status": "read",
+   "sources": [
+    "letters"
+   ]
+  },
+  {
+   "text": "Anthropic wrote that METR found it is likely improving its models on well-specified tasks at around twice the rate seen from March 2024 to October 2025, and that it broadly agrees with the report's conclusions.",
+   "who": "Anthropic, letter of 4 December 2026, published by Liam Byrne",
+   "status": "read",
+   "sources": [
+    "letters"
+   ]
+  },
+  {
+   "text": "Anthropic wrote that the redactions removed highly commercially sensitive information that could accelerate other AI developers, that it is not able to provide the committee with the unredacted report, and that it accepts this makes it hard for others to verify METR's work, calling it a trade-off.",
+   "who": "Anthropic, letter of 4 December 2026",
+   "status": "read",
+   "sources": [
+    "letters",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Liam Byrne replied the same day asking for a copy of the unredacted report on a confidential basis by Friday 11 December, writing that withholding material from publication does not preclude confidential disclosure to a parliamentary committee.",
+   "who": "Liam Byrne, chair of the Business, Innovation, Science and Trade Committee",
+   "status": "read",
+   "sources": [
+    "letters"
+   ]
+  },
+  {
+   "text": "Byrne wrote that Anthropic's reasoning reinforces concerns that frontier AI companies are prioritising competition with their peers over public safety.",
+   "who": "Liam Byrne",
+   "status": "read",
+   "sources": [
+    "letters"
+   ]
+  },
+  {
+   "text": "METR wrote in November that some of the key findings that most informed its conclusions about risk were redacted by Anthropic.",
+   "who": "METR",
+   "status": "read",
+   "sources": [
+    "metr"
+   ]
+  },
+  {
+   "text": "Whether Anthropic will give the committee a confidential copy by 11 December is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "letters",
+   "url": "https://x.com/liambyrnemp/status/2128888091456790714",
+   "publisher": "Liam Byrne MP, on X: Anthropic's letter of 4 December (Pip White, Head of UK and Ireland) and his reply",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "metr",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+   "publisher": "METR",
+   "kind": "primary",
+   "published": "2026-11-05",
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "Anthropic's answer to the request for a confidential copy, due 11 December."
+ ],
+ "would_change": [
+  "Anthropic giving the committee the report in confidence, or the committee saying what it would do with it."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

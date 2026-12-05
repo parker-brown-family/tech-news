@@ -1,0 +1,98 @@
+{
+ "id": "pipedream-agent-keys-breach",
+ "title": "Pipedream, which connects AI agents to thousands of apps, shuts down after a breach exposes customers' users' API keys",
+ "date": "2026-12-05",
+ "summary": "Pipedream took its whole service offline after what it calls a cybersecurity incident, saying API keys belonging to end users of some customers were compromised in an attack consistent with a pattern using multi-agent frameworks. Perplexity disabled the Pipedream-powered connectors in its Computer agent and told affected users to rotate keys.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "One company holding the keys for many AI agents makes one break-in reach many apps."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Pipedream says it lets developers add 3,000+ integrations to an app or AI agent, handling authorization or accepting API keys on behalf of their users.",
+   "who": "Pipedream documentation",
+   "status": "read",
+   "sources": [
+    "docs"
+   ]
+  },
+  {
+   "text": "Pipedream says it became aware of a cybersecurity incident on 3 December and, as a precaution, took down the Pipedream service while its investigation continues.",
+   "who": "Pipedream status page",
+   "status": "read",
+   "sources": [
+    "pdstatus"
+   ]
+  },
+  {
+   "text": "Pipedream says the incident appears consistent with a broader pattern of attacks using the latest multi-agent frameworks to obtain initial access and quickly move laterally, and that API keys belonging to end users of a subset of its customers were compromised.",
+   "who": "Pipedream status page",
+   "status": "read",
+   "sources": [
+    "pdstatus"
+   ]
+  },
+  {
+   "text": "Perplexity says it detected malicious activity from static API keys stored on Pipedream's platform, disabled Pipedream-powered connectors in Perplexity Computer, and told users who connected static API keys through them to rotate those keys.",
+   "who": "Perplexity status page",
+   "status": "read",
+   "sources": [
+    "pxstatus"
+   ]
+  },
+  {
+   "text": "Perplexity says user data and credentials stored on Perplexity are not compromised, and that there is no current indication that user OAuth tokens were affected.",
+   "who": "Perplexity status page",
+   "status": "read",
+   "sources": [
+    "pxstatus"
+   ]
+  },
+  {
+   "text": "Who attacked Pipedream, how many keys were taken, and whether AI agents were in fact used in the attack is not known; the attribution to multi-agent frameworks is Pipedream's own.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "pdstatus",
+   "url": "https://status.pipedream.com/",
+   "publisher": "Pipedream status page",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "pxstatus",
+   "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+   "publisher": "Perplexity status page",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "docs",
+   "url": "https://pipedream.com/docs/connect",
+   "publisher": "Pipedream documentation, Connect overview",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "Pipedream's account of how the attackers got in, and how many keys were taken."
+ ],
+ "would_change": [
+  "A forensic report naming the attack's method, or other platforms reporting the same pattern."
+ ],
+ "trend": {
+  "hn": 31,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

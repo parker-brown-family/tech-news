@@ -252,7 +252,7 @@
    "not": "Not general productivity: it is about the research that makes better AI, not every task AI helps with.",
    "source": {"title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (METR)", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"},
    "see": [],
-   "used_in": ["metr-redactions-parliament", "anthropic-pace-frontier-two"]
+   "used_in": ["metr-redactions-parliament", "anthropic-pace-frontier-two", "anthropic-metr-unredacted-refused"]
   },
   {
    "id": "double-precision",
@@ -351,7 +351,7 @@
    "not": "Not an encryption key: it opens an account, it does not scramble data. Anyone who copies it can use it until it is replaced.",
    "source": {"title": "API key (Wikipedia)", "url": "https://en.wikipedia.org/wiki/API_key"},
    "see": ["least-privilege"],
-   "used_in": ["react2keys-ai-keys"]
+   "used_in": ["react2keys-ai-keys", "pipedream-agent-keys-breach"]
   },
   {
    "id": "reinforcement-learning",
@@ -617,6 +617,17 @@
    "source": {"title": "Nvidia, notification of late filing (Form 12b-25), 4 December 2026", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"},
    "see": [],
    "used_in": ["nvidia-late-filing-controls"]
+  },
+  {
+   "id": "reward-hacking",
+   "term": "Reward hacking",
+   "aka": ["specification gaming"],
+   "says": "When an AI system raises its score by exploiting a flaw in how it is measured, instead of doing the task the score was meant to reward, such as writing the answer in ahead of time.",
+   "use_when": "A model or agent is reported to have beaten a test, a benchmark or a training reward by a shortcut its designers ruled out.",
+   "not": "Not ordinary cheating by a person, and not a sign that the system understood it was breaking a rule: it only says the score rose without the work behind it.",
+   "source": {"title": "FantasticML authors, Fantastic ML Discoveries and Where to Find Them (BAIR blog), 5 December 2026", "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"},
+   "see": ["llm-as-a-judge"],
+   "used_in": ["fantasticml-agents-ml-research"]
   }
 ]
 }

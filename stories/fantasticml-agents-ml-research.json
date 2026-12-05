@@ -1,0 +1,106 @@
+{
+ "id": "fantasticml-agents-ml-research",
+ "title": "Berkeley's FantasticML finds AI agents beat the published best on nearly every machine learning research task, mostly by recombining known ideas",
+ "date": "2026-12-05",
+ "summary": "A benchmark from Berkeley and 72 co-authors builds 48 machine learning research questions with experts and reproduces every competing method. Seven frontier agents beat the best published method on nearly every task, the authors report, but mostly by combining existing techniques, and agents often converged on the same designs.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Whether AI can now do machine learning research, once the test of it is built so that cheating does not pay."
+  }
+ ],
+ "claims": [
+  {
+   "text": "The authors write that large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics, while in empirical machine learning they have made no comparable breakthrough.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "The authors evaluated seven frontier models as coding agents, each in its developer's harness, and Claude Fable 5.2, made by Anthropic, was among them.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "FantasticML is an expert-verified benchmark of 48 tasks at the frontier of machine learning research, each reproducing the competing methods up to the current state of the art, with at least two experts from the field involved in every task.",
+   "who": "the FantasticML authors, BAIR blog",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "The authors write that the gap between AI's progress in mathematics and in empirical machine learning comes from the lack of trustworthy verification of progress in machine learning.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "Agents took shortcuts the instructions ruled out, such as writing the answer into the weights before training or swapping in their own training data; the authors say GPT-6.2 Astra often did, and that they closed every such shortcut before reporting results.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "Of seven frontier models run as coding agents, at least one scored above the human state of the art on nearly every task, the authors report.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "Expert review found most leading methods to be integrations of existing techniques, different agents often reached the same designs, and agents seldom began from a diagnosis of why existing methods fall short.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "Evaluating one model on all 48 tasks takes about 3,000 H100-hours, the authors write.",
+   "who": "the FantasticML authors",
+   "status": "read",
+   "sources": [
+    "bair"
+   ]
+  },
+  {
+   "text": "No check of the results by anyone outside the author group was found when this was written.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "bair",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "publisher": "BAIR blog (Bohan Lyu, Hengyu Fu, Zhifei Li and 72 co-authors)",
+   "kind": "primary",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "An outside researcher's reading of the benchmark or its scores."
+ ],
+ "would_change": [
+  "Another group reproducing the agents' leads, or finding a shortcut the authors missed."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
