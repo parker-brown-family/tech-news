@@ -1,0 +1,116 @@
+{
+ "id": "pangram-mixed-text-errors",
+ "title": "Pangram's chief executive says its AI-writing detector is often wrong on text that people and AI wrote together",
+ "date": "2026-12-06",
+ "summary": "After Eric S. Raymond said a LessWrong rejection showed the AI-writing detector Pangram to be useless, Pangram's chief executive, Max Spero, posted its accuracy by kind of text: a false-positive rate he puts at one in 10,000 on wholly human writing, under 2 percent missed on wholly AI writing, and weaker results on mixed text, where he says Pangram has a lot of room to improve. The Decoder reports that in Pangram's own test it classed only about 65 percent of mixed texts as mixed. Spero asks people not to treat Pangram as infallible.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A detector used to accuse people is weakest on the writing most people now produce."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Max Spero writes that on text that is wholly human, Pangram's false-positive rate is one in 10,000, and that on wholly AI text its miss rate was under 2 percent in its own test, though detailed prompting or feedback loops can lower its score.",
+   "who": "Max Spero, Pangram, on X",
+   "status": "said",
+   "sources": [
+    "spero"
+   ]
+  },
+  {
+   "text": "Spero writes that mixed human and AI text is where Pangram has a lot of room to improve, and that on text interleaving AI and human sentences its word-level accuracy is 75 percent, by its own technical report.",
+   "who": "Max Spero, Pangram, on X",
+   "status": "said",
+   "sources": [
+    "spero"
+   ]
+  },
+  {
+   "text": "Spero asks people not to pretend Pangram is infallible.",
+   "who": "Max Spero, Pangram, on X",
+   "status": "read",
+   "sources": [
+    "spero"
+   ]
+  },
+  {
+   "text": "The Decoder reports that in Pangram's own WildChat Edits test, it classed 65.17 percent of mixed texts as mixed, nearly 28 percent as human and about 7 percent as wholly AI.",
+   "who": "The Decoder (Matthias Bastian), from an image posted by Spero",
+   "status": "read",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "Eric S. Raymond writes that LessWrong rejected a post he says he wrote himself after a Pangram check, and calls Pangram useless; Spero's post replies that errors can happen and mixed text is its biggest area of focus.",
+   "who": "Eric S. Raymond, on X",
+   "status": "said",
+   "sources": [
+    "esr",
+    "spero"
+   ]
+  },
+  {
+   "text": "The Decoder reports that Pangram is an AI-writing detector, and that Spero posted Pangram's accuracy after Raymond criticised it.",
+   "who": "The Decoder (Matthias Bastian)",
+   "status": "read",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "Raymond writes that he had a research conversation with an AI model before writing and used none of its text directly; Spero writes that it is easy for someone to underestimate the degree of influence AI had on their final text.",
+   "who": "Eric S. Raymond and Max Spero, on X",
+   "status": "said",
+   "sources": [
+    "esr",
+    "spero"
+   ]
+  },
+  {
+   "text": "Whether the flags on Raymond's post were wrong cannot be checked from outside.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "spero",
+   "url": "https://x.com/max_spero_/status/2129245174878396507",
+   "publisher": "Max Spero (Pangram) on X",
+   "kind": "primary",
+   "published": "2026-12-05",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "esr",
+   "url": "https://x.com/esrtweet/status/2129184823176511696",
+   "publisher": "Eric S. Raymond on X",
+   "kind": "primary",
+   "published": "2026-12-05",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+   "publisher": "The Decoder (Matthias Bastian)",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "An outside test of Pangram on mixed human and AI writing."
+ ],
+ "would_change": [
+  "An independent benchmark that puts Pangram's mixed-text accuracy well above or below its own figure."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

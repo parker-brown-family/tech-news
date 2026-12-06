@@ -1,0 +1,124 @@
+{
+ "id": "dr-tulu-2-open-research-agent",
+ "title": "Ai2 releases DR Tulu 2, a small open research agent trained on a copy of the web it built for under twenty dollars",
+ "date": "2026-12-06",
+ "summary": "Ai2 released DR Tulu 2, a 4-billion-parameter research agent under the Apache 2.0 licence, with its training tools and environments. Instead of paying a search company for about nine million training searches, Ai2 built a local search environment for $17.52 against an estimated $4,548, and says agents trained this way did slightly better on the real web than agents trained on it. By Ai2's own tests, DR Tulu 2 beat every other open research agent it compared on nine of ten tests; on its own nine-test average it scored 48.8 with search, against 65.7 for OpenAI's GPT-6.1 Sol.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A research agent small enough for a home computer, trained without paying a search engine, by its makers' own measure."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Ai2 says it is releasing DR Tulu 2's model weights, methodology, DR-Anything training tools and simulated environments.",
+   "who": "Ai2",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "DR-Tulu2-4B is a 4-billion-parameter model built on Qwen3.5-4B, licensed under Apache 2.0.",
+   "who": "Hugging Face model card (Ai2)",
+   "status": "read",
+   "sources": [
+    "hf"
+   ]
+  },
+  {
+   "text": "Ai2 says search costs were $17.52 in simulation against $4,548 on the live web, and that rollouts waited 0.8 seconds on search rather than 186.",
+   "who": "Ai2",
+   "status": "said",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "Ai2 says agents trained in simulation matched or beat agents trained on the live web, scoring for example 37.3 against 34.4 on BrowseComp after 200 updates.",
+   "who": "Ai2",
+   "status": "said",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "Ai2 says DR-Tulu2-4B outperforms the other open research agents it evaluated on nine of ten benchmarks.",
+   "who": "Ai2",
+   "status": "said",
+   "sources": [
+    "ai2",
+    "decoder"
+   ]
+  },
+  {
+   "text": "By Ai2's own nine-benchmark average, DR-Tulu2-4B scores 48.8 with search, against 65.7 for GPT-6.1 Sol.",
+   "who": "Ai2",
+   "status": "said",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "Ai2's model card says DR-Tulu2-4B answers questions over multiple turns by searching for sources, reading documents and reasoning; The Decoder notes that at 4 billion parameters it is unusually small for a research agent.",
+   "who": "Hugging Face model card (Ai2) and The Decoder",
+   "status": "read",
+   "sources": [
+    "hf",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Ai2 says a single training run can generate roughly 10 million search queries through commercial search APIs, and that DR-Anything instead collects pages ahead of time and serves them locally during training.",
+   "who": "Ai2",
+   "status": "read",
+   "sources": [
+    "ai2"
+   ]
+  },
+  {
+   "text": "No outside test of DR Tulu 2 was found when this was written.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "ai2",
+   "url": "https://allenai.org/blog/dr-tulu2",
+   "publisher": "Ai2",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+   "publisher": "Hugging Face (Ai2 model card)",
+   "kind": "primary",
+   "published": "2026-12-01",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "publisher": "The Decoder (Jonathan Kemper)",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "An outside benchmark of DR-Tulu2-4B."
+ ],
+ "would_change": [
+  "An independent test finding the simulation-trained agent worse on the real web than Ai2 reports."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

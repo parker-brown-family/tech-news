@@ -1,0 +1,107 @@
+{
+ "id": "openai-poincare-four-spheres",
+ "title": "OpenAI says its AI disproved the smooth four-dimensional Poincaré conjecture; mathematicians have only started checking",
+ "date": "2026-12-06",
+ "summary": "OpenAI posted six manuscripts on 4 December saying an AI model built infinitely many four-dimensional spheres that cannot be smoothly reshaped into the ordinary one, which would make the smooth four-dimensional Poincaré conjecture, the last open case of a question from 1904, false. Nature reports the work is not yet independently verified: Paul Wedrich of the University of Hamburg says mathematicians have just started on the details, and that one of two constructions appears to have been checked in the proof language Lean. Nature also reports that Levent Alpöge, a mathematician at Anthropic, obtained similar results and did not post them.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "An AI lab claims the last open case of Poincaré's question; checking it is a human job that has only begun."
+  }
+ ],
+ "claims": [
+  {
+   "text": "OpenAI's preprint, dated 4 December 2026, says it constructs smooth homotopy four-spheres that disprove the smooth four-dimensional Poincaré conjecture, detected by Khovanov homology.",
+   "who": "OpenAI",
+   "status": "said",
+   "sources": [
+    "oai"
+   ]
+  },
+  {
+   "text": "Nature reports that OpenAI announced on 4 December that an AI model had shown the conjecture false, in six manuscripts, and that the findings are yet to be independently verified.",
+   "who": "Nature (Davide Castelvecchi)",
+   "status": "read",
+   "sources": [
+    "nature"
+   ]
+  },
+  {
+   "text": "Paul Wedrich, a mathematician at the University of Hamburg, told Nature that mathematicians have just started to look at the details, that there are two proposed proofs, and that one construction appeared to have been verified in the formal language Lean.",
+   "who": "Nature (Davide Castelvecchi)",
+   "status": "read",
+   "sources": [
+    "nature"
+   ]
+  },
+  {
+   "text": "Ciprian Manolescu of Stanford told Nature the proof involves some new ideas and builds in part on his own work.",
+   "who": "Nature (Davide Castelvecchi)",
+   "status": "read",
+   "sources": [
+    "nature"
+   ]
+  },
+  {
+   "text": "Nature reports that Levent Alpöge, a mathematician at Anthropic, obtained similar results on the conjecture but opted not to post them online.",
+   "who": "Nature (Davide Castelvecchi)",
+   "status": "read",
+   "sources": [
+    "nature",
+    "decoder"
+   ]
+  },
+  {
+   "text": "Nature reports that OpenAI says its model constructed infinitely many four-dimensional spaces that are spherical in shape but cannot be mapped onto one another without developing kinks, and that the smooth version was the last remaining analogue of a question Henri Poincaré asked in 1904.",
+   "who": "Nature (Davide Castelvecchi)",
+   "status": "read",
+   "sources": [
+    "nature"
+   ]
+  },
+  {
+   "text": "Whether the proofs hold is not known until mathematicians outside OpenAI finish checking them.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "oai",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "publisher": "OpenAI (openai/math on GitHub)",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "nature",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "publisher": "Nature (Davide Castelvecchi)",
+   "kind": "report",
+   "published": null,
+   "read": "2026-12-06"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "publisher": "The Decoder (Matthias Bastian), citing Nature",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "An outside mathematician's verdict on either construction."
+ ],
+ "would_change": [
+  "A published check, or a flaw found, by topologists outside OpenAI."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

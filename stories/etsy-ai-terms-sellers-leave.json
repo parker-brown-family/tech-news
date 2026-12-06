@@ -1,0 +1,90 @@
+{
+ "id": "etsy-ai-terms-sellers-leave",
+ "title": "Etsy sellers close their shops before Christmas over new terms that let Etsy train AI on their work",
+ "date": "2026-12-06",
+ "summary": "Etsy's terms of use, effective 16 December 2026, let Etsy and its partners and vendors use sellers' content to develop, train, test and improve AI and machine-learning technology, while forbidding anyone else to use content from the site to train AI without Etsy's permission. The Guardian reports that artists and makers, among them the webcomic War and Peas, are closing their shops in the Christmas selling season in protest. Etsy says it will not use their content to train models designed to replace their creativity or to make copies of what they sell.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A marketplace writes AI training into its sellers' licence, and some of them walk out at the worst time of year."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Etsy's terms of use, effective 16 December 2026, say that Etsy and its partners and vendors may use sellers' content to develop, train, test and improve artificial intelligence and machine-learning technologies, for purposes such as helping buyers find items, giving sellers tools, customer support, advertising and fraud protection.",
+   "who": "Etsy terms of use",
+   "status": "read",
+   "sources": [
+    "terms"
+   ]
+  },
+  {
+   "text": "The same terms forbid anyone from using content or data obtained from Etsy to develop, train or otherwise contribute to any AI model without Etsy's express permission.",
+   "who": "Etsy terms of use",
+   "status": "read",
+   "sources": [
+    "terms"
+   ]
+  },
+  {
+   "text": "The Guardian reports that artists and makers, including Elizabeth Pich and Jonathan Kunz of the webcomic War and Peas, are closing their Etsy shops in the Christmas season over the new terms, which the pair called a 'stab in the back'.",
+   "who": "The Guardian (Nicola Davis and Zoe Wood)",
+   "status": "read",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "Etsy told the Guardian it will not use sellers' content to train AI models designed to replace their creativity or to create copycat versions of the items they sell.",
+   "who": "Etsy, quoted by the Guardian",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "Sellers quoted by the Guardian say the wording on AI training is not specific enough, and that changing the terms before Christmas makes leaving hardest.",
+   "who": "Sellers quoted by the Guardian",
+   "status": "said",
+   "sources": [
+    "guardian"
+   ]
+  },
+  {
+   "text": "How many sellers have left is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "terms",
+   "url": "https://www.etsy.com/legal/terms-of-use",
+   "publisher": "Etsy (read through the Internet Archive copy of 6 December 2026)",
+   "kind": "primary",
+   "published": "2026-11-23",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "guardian",
+   "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+   "publisher": "The Guardian (Nicola Davis and Zoe Wood)",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "How many sellers have closed their shops."
+ ],
+ "would_change": [
+  "Etsy narrowing the clause, or a count of closures from Etsy or a seller group."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

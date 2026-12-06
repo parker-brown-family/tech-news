@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local", "minimax-m4-huawei-chips"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local", "minimax-m4-huawei-chips", "dr-tulu-2-open-research-agent"]
   },
   {
    "id": "fair-dealing",
@@ -395,7 +395,7 @@
    "not": "Not its miss rate: a test can raise few false alarms and still miss most real cases.",
    "source": {"title": "False positive rate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/False_positive_rate"},
    "see": ["base-rate"],
-   "used_in": ["watermarks-false-flags"]
+   "used_in": ["watermarks-false-flags", "pangram-mixed-text-errors"]
   },
   {
    "id": "cyber-range",
@@ -572,7 +572,7 @@
    "not": "Not a proof that is simply careful or peer reviewed: it is the machine-checkable version, and it can be faithful or unfaithful to the human paper.",
    "source": {"title": "Formal proof (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Formal_proof"},
    "see": ["millennium-prize-problems"],
-   "used_in": ["humanlean-unfaithful-proofs"]
+   "used_in": ["humanlean-unfaithful-proofs", "openai-poincare-four-spheres"]
   },
   {
    "id": "content-credentials",
