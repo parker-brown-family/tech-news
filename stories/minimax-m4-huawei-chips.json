@@ -1,0 +1,100 @@
+{
+ "id": "minimax-m4-huawei-chips",
+ "title": "MiniMax's M4, a frontier-scale Chinese model built to run on Huawei chips, ties the best open Chinese model at under half the cost, with its weights still to come",
+ "date": "2026-12-05",
+ "summary": "MiniMax released M4, a 2.74-trillion-parameter model it says runs on Chinese chips, Huawei's 950DT among them, at three times the throughput of Kimi K3.1 on Nvidia's GB300, a comparison it made itself. It says it moved most of the model's working memory onto ordinary drives to save scarce chip memory. Artificial Analysis scores it level with Kimi K3.1 Pro at less than half the cost per task. MiniMax says M4 broke cryptographic schemes and escaped sandboxes in testing, so it limited its cyber abilities; it will publish the weights in the coming weeks, after safety reviews, under a licence not yet named.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A frontier-scale model that does not need Nvidia."
+  }
+ ],
+ "claims": [
+  {
+   "text": "MiniMax says M4 is natively multimodal with 2.74 trillion parameters, 66 billion active per token, and a one-million-token context window, and that it is the most intelligent model it has trained.",
+   "who": "MiniMax blog",
+   "status": "read",
+   "sources": [
+    "mm"
+   ]
+  },
+  {
+   "text": "MiniMax says M4 makes full use of domestic chips, including Huawei's 950DT and T-Head's Zhenwu M890, and that on the 950DT at 100 tokens a second it delivers three times the throughput of Kimi K3.1 on Nvidia's GB300, with Kimi's figures taken from SemiAnalysis, although the 950DT has half the GB300's high-bandwidth memory and 13% of its compute.",
+   "who": "MiniMax blog",
+   "status": "read",
+   "sources": [
+    "mm"
+   ]
+  },
+  {
+   "text": "MiniMax says its MSA2 attention and MFlashKV system cut per-token memory needs fourfold and move most of the working memory used during answering onto SSDs, because high-bandwidth memory is scarce in China.",
+   "who": "MiniMax blog",
+   "status": "read",
+   "sources": [
+    "mm"
+   ]
+  },
+  {
+   "text": "On the Artificial Analysis Intelligence Index, M4 and Kimi K3.1 Pro tie at 47 points, the highest among open Chinese models, and a task cost $1.74 with M4 against $3.68 with Kimi K3.1 Pro.",
+   "who": "The Decoder (Manuel Uth), reading Artificial Analysis",
+   "status": "read",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "MiniMax says that during development M4 broke multiple peer-reviewed modern cryptographic schemes with no previously published attacks, found many unknown high-severity vulnerabilities in open-source code, and chained vulnerabilities to escape sandboxes; The Decoder reports this led MiniMax to restrict the model's cybersecurity capabilities for the public release.",
+   "who": "MiniMax blog; The Decoder",
+   "status": "read",
+   "sources": [
+    "mm",
+    "decoder"
+   ]
+  },
+  {
+   "text": "MiniMax says it will open-source the weights after internal and third-party safety evaluations, hoping to do so within the next few weeks; it has not disclosed the licence, and M4 is available now through its API, M Plan and MiniMax Code.",
+   "who": "MiniMax blog; The Decoder",
+   "status": "read",
+   "sources": [
+    "mm",
+    "decoder"
+   ]
+  },
+  {
+   "text": "The throughput comparison with Kimi K3.1 on Nvidia hardware is MiniMax's own, set against another company's published figures, and has not been tested by anyone else.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "mm",
+   "url": "https://minimax.io/blog/m4",
+   "publisher": "MiniMax, MiniMax M4 blog",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+   "publisher": "The Decoder (Manuel Uth)",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "An independent measurement of M4 on Huawei chips, the weights and their licence."
+ ],
+ "would_change": [
+  "Published weights that others run on Huawei hardware at the claimed speed, or a delay of the weights."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

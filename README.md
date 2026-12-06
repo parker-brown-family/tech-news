@@ -64,6 +64,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 5 December 2026:** [Anthropic declines to give MPs the unredacted METR report, and the committee asks again in confidence](stories/anthropic-metr-unredacted-refused.json) · [AI agents beat the published best on nearly every machine learning research task, mostly by recombining known ideas](stories/fantasticml-agents-ml-research.json) · [Pipedream, which connects AI agents to thousands of apps, shuts down after a breach exposes API keys](stories/pipedream-agent-keys-breach.json). No corporate story: the window held reports whose companies had said nothing on record (SK Hynix's New York factory, read only through blocked Reuters) and an old Micron move. No local AI story: only routine llama.cpp builds.
 
+**Evening, 5 December 2026:** [OpenAI and Anthropic say their unreleased models found the cryptography weaknesses behind the NSA's warning, and will not say which](stories/openai-anthropic-crypto-weaknesses.json) · [A São Paulo court orders Google to pay for YouTube channels where AI-made fake doctors sold cures](stories/brazil-google-ai-fake-doctors.json) · [MiniMax's M4, built to run on Huawei chips, ties the best open Chinese model at under half the cost](stories/minimax-m4-huawei-chips.json) · [DoorDash says attackers used AI tools to reach its users' contact details](stories/doordash-ai-tools-breach.json). No local AI story: the window held routine llama.cpp and Ollama builds, and an inference engine whose claim that a model wrote it appears only in a Hacker News title; MiniMax M4's weights are not yet out.
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

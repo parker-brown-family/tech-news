@@ -1,0 +1,90 @@
+{
+ "id": "doordash-ai-tools-breach",
+ "title": "DoorDash says attackers used automated AI tools to get at its users' contact details in four countries",
+ "date": "2026-12-05",
+ "summary": "DoorDash says it discovered in November that unauthorised actors used automated AI tools to reach information about its users, mostly names, email addresses, phone numbers and delivery addresses, with no full bank or card details or passwords. It shut off the access, patched, called in law enforcement and an outside firm, and says it was already using AI to find its own flaws. Bloomberg, read through The Decoder, reports users were notified in the US, Canada, Australia and New Zealand, and that DoorDash would not say how many. How the AI tools were used is not said.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A household app says the people who broke in used AI tools, and says little else."
+  }
+ ],
+ "claims": [
+  {
+   "text": "DoorDash says that in November it discovered that unauthorised actors used automated AI tools to gain access to information about its users, and that it shut down the access, launched an investigation and patched the affected systems.",
+   "who": "DoorDash help centre notice",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash says the vast majority of the data was contact information, such as names, email addresses, phone numbers and delivery addresses, and that no full bank account information, payment card information or passwords were accessed.",
+   "who": "DoorDash help centre notice",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash says it has contacted law enforcement, engaged an independent cybersecurity firm, has no evidence of the attackers' identity or motive, and was already using AI to find and fix vulnerabilities and is expanding that work.",
+   "who": "DoorDash help centre notice",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "DoorDash warns that scammers may use a person's name, phone number or address to look real, that AI can make scam messages more polished so a clean message is not proof it is real, and says it will never ask for a password or sign-in code.",
+   "who": "DoorDash help centre notice",
+   "status": "read",
+   "sources": [
+    "dd"
+   ]
+  },
+  {
+   "text": "According to Bloomberg, as read by The Decoder, DoorDash notified users in the US, Canada, Australia and New Zealand, the attackers probed its systems between 22 October and 25 November, and DoorDash declined to say how many customers were affected.",
+   "who": "The Decoder (Manuel Uth), citing Bloomberg",
+   "status": "read",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "How many people were affected, and how the attackers used AI tools, is not known; the description of AI tools is DoorDash's own.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "dd",
+   "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+   "publisher": "DoorDash help centre",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+   "publisher": "The Decoder (Manuel Uth), citing Bloomberg",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "How many users were affected, and what the AI tools did."
+ ],
+ "would_change": [
+  "A forensic account of the attack, or regulators' filings with the number affected."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local", "minimax-m4-huawei-chips"]
   },
   {
    "id": "fair-dealing",
@@ -484,7 +484,7 @@
    "not": "Not encryption that uses a quantum computer; it runs on ordinary machines. 'Thought to be secure' is not a proof.",
    "source": {"title": "Post-quantum cryptography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"},
    "see": ["public-key-cryptography", "lattice-based-cryptography"],
-   "used_in": ["nsa-pqc-ai-discoveries", "cloudflare-post-quantum-2027"]
+   "used_in": ["nsa-pqc-ai-discoveries", "cloudflare-post-quantum-2027", "openai-anthropic-crypto-weaknesses"]
   },
   {
    "id": "on-premises",
@@ -628,6 +628,17 @@
    "source": {"title": "FantasticML authors, Fantastic ML Discoveries and Where to Find Them (BAIR blog), 5 December 2026", "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"},
    "see": ["llm-as-a-judge"],
    "used_in": ["fantasticml-agents-ml-research"]
+  },
+  {
+   "id": "notice-and-takedown",
+   "term": "Notice and takedown",
+   "aka": ["platform liability after notice", "Article 19 of the Marco Civil da Internet"],
+   "says": "A rule under which a website is not answerable for what its users post until it has been told about something unlawful; if it then leaves it up, it can be held responsible. In Brazil, the Supreme Court's reading of Article 19 of the Marco Civil da Internet makes platforms answer for illegal content they do not remove within a reasonable time after notice.",
+   "use_when": "A court or regulator holds a platform responsible for content it was told about and did not take down.",
+   "not": "Not a duty to check everything before it is posted, and not proof that what was reported is unlawful: a court still decides that.",
+   "source": {"title": "Justice condemns Google to pay R$2 million for channels with fake doctors on YouTube (JuriNews)", "url": "https://jurinews.com.br/en/destaques-ultimas/justice-condemns-google-to-pay-r-2-million-for-channels-with-fake-doctors-on-youtube"},
+   "see": [],
+   "used_in": ["brazil-google-ai-fake-doctors"]
   }
 ]
 }

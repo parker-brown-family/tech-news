@@ -1,0 +1,155 @@
+{
+ "id": "openai-anthropic-crypto-weaknesses",
+ "title": "OpenAI and Anthropic say their unreleased models found weaknesses in the cryptography that protects the internet, and that these prompted the NSA's warning",
+ "date": "2026-12-05",
+ "summary": "In a joint statement, OpenAI and Anthropic say researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models, reported them to the US government, and that the government's 2 December announcement referred to them. They say the weaknesses are not an immediate threat, do not affect NIST's post-quantum standards and are unrelated to Anthropic's lattice papers. They are moving their own systems to post-quantum cryptography by the first half of 2027, have restricted access to the findings and are not publishing their methods. Neither names the algorithms. Continues 'The NSA says move to post-quantum encryption now' (2 December) with what is new: who found it.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The AI labs say they are the source of the week's cryptography warning, and still will not say what broke."
+  }
+ ],
+ "claims": [
+  {
+   "text": "OpenAI and Anthropic say that in recent months, while testing unreleased models, researchers at the two companies separately found weaknesses in some of the cryptography that protects the internet; the weaknesses are in the underlying mathematics and have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public.",
+   "who": "Joint statement from OpenAI and Anthropic",
+   "status": "read",
+   "sources": [
+    "joint",
+    "jointa"
+   ]
+  },
+  {
+   "text": "The companies say they promptly reported the weaknesses to the US government, have consulted with it on what to disclose and when, and that the government referred to these discoveries in its 2 December announcement.",
+   "who": "Joint statement from OpenAI and Anthropic",
+   "status": "read",
+   "sources": [
+    "joint",
+    "jointa"
+   ]
+  },
+  {
+   "text": "OpenAI and Anthropic say they are bringing forward the move of their own systems to post-quantum cryptography from several years out to the first half of 2027, with critical systems finishing earlier.",
+   "who": "Joint statement from OpenAI and Anthropic",
+   "status": "read",
+   "sources": [
+    "joint",
+    "reuters",
+    "jointa"
+   ]
+  },
+  {
+   "text": "The companies say they have restricted access to the findings, tightened security around their most capable models, are not publishing their methods or exact discovery timelines, and are increasing safeguards to stop their models helping develop new attacks on widely used cryptography.",
+   "who": "Joint statement from OpenAI and Anthropic",
+   "status": "read",
+   "sources": [
+    "joint",
+    "reuters",
+    "jointa"
+   ]
+  },
+  {
+   "text": "The statement says the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography.",
+   "who": "Joint statement from OpenAI and Anthropic",
+   "status": "read",
+   "sources": [
+    "joint",
+    "jointa"
+   ]
+  },
+  {
+   "text": "The companies did not identify the affected algorithms; Google has announced that Chrome will stop trusting certificates from authorities using ECDSA P-256 keys from 15 March 2027, and whether that is related is unclear.",
+   "who": "BleepingComputer (Lawrence Abrams); BBC News",
+   "status": "read",
+   "sources": [
+    "bleep",
+    "bbc"
+   ]
+  },
+  {
+   "text": "Bruce Schneier wrote that a reliable source told him ECC P-256 was broken, cautioning that cryptographers mean something different by 'broken' than other people do and that he does not know the details.",
+   "who": "Bruce Schneier, quoted by int08h and BleepingComputer",
+   "status": "read",
+   "sources": [
+    "int08h",
+    "bleep"
+   ]
+  },
+  {
+   "text": "The int08h blog writes that no public paper spells out what is happening to P-256 or to elliptic curves in general, so far only hints and second-hand reports, and that how badly it is weakened is unknown.",
+   "who": "int08h",
+   "status": "read",
+   "sources": [
+    "int08h"
+   ]
+  },
+  {
+   "text": "Which algorithms are weakened, and by how much, is not known; P-256 is named only by others, never by the companies.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "joint",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "publisher": "OpenAI and Anthropic, joint statement",
+   "kind": "primary",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "jointa",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "publisher": "Anthropic, joint statement with OpenAI",
+   "kind": "primary",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "reuters",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+   "publisher": "Reuters, in the Guardian",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "bleep",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "publisher": "BleepingComputer (Lawrence Abrams)",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "int08h",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "publisher": "int08h, Yes, P-256 is probably cooked",
+   "kind": "critic",
+   "published": "2026-12-04",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+   "publisher": "BBC News",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "Which algorithms the labs' models weakened, and how much work an attack now takes."
+ ],
+ "would_change": [
+  "A published paper or a government notice naming the algorithm and the cost of the attack."
+ ],
+ "trend": {
+  "hn": 967,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

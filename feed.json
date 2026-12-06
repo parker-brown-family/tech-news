@@ -152,6 +152,279 @@
    }
   },
   {
+   "id": "openai-anthropic-crypto-weaknesses",
+   "title": "OpenAI and Anthropic say their unreleased models found weaknesses in the cryptography that protects the internet, and that these prompted the NSA's warning",
+   "content_text": "In a joint statement, OpenAI and Anthropic say researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models, reported them to the US government, and that the government's 2 December announcement referred to them. They say the weaknesses are not an immediate threat, do not affect NIST's post-quantum standards and are unrelated to Anthropic's lattice papers. They are moving their own systems to post-quantum cryptography by the first half of 2027, have restricted access to the findings and are not publishing their methods. Neither names the algorithms. Continues 'The NSA says move to post-quantum encryption now' (2 December) with what is new: who found it.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "openai-anthropic-crypto-weaknesses",
+    "title": "OpenAI and Anthropic say their unreleased models found weaknesses in the cryptography that protects the internet, and that these prompted the NSA's warning",
+    "date": "2026-12-05",
+    "summary": "In a joint statement, OpenAI and Anthropic say researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models, reported them to the US government, and that the government's 2 December announcement referred to them. They say the weaknesses are not an immediate threat, do not affect NIST's post-quantum standards and are unrelated to Anthropic's lattice papers. They are moving their own systems to post-quantum cryptography by the first half of 2027, have restricted access to the findings and are not publishing their methods. Neither names the algorithms. Continues 'The NSA says move to post-quantum encryption now' (2 December) with what is new: who found it.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "The AI labs say they are the source of the week's cryptography warning, and still will not say what broke."
+     }
+    ],
+    "claims": [
+     {
+      "text": "OpenAI and Anthropic say that in recent months, while testing unreleased models, researchers at the two companies separately found weaknesses in some of the cryptography that protects the internet; the weaknesses are in the underlying mathematics and have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public.",
+      "who": "Joint statement from OpenAI and Anthropic",
+      "status": "read",
+      "sources": [
+       "joint",
+       "jointa"
+      ]
+     },
+     {
+      "text": "The companies say they promptly reported the weaknesses to the US government, have consulted with it on what to disclose and when, and that the government referred to these discoveries in its 2 December announcement.",
+      "who": "Joint statement from OpenAI and Anthropic",
+      "status": "read",
+      "sources": [
+       "joint",
+       "jointa"
+      ]
+     },
+     {
+      "text": "OpenAI and Anthropic say they are bringing forward the move of their own systems to post-quantum cryptography from several years out to the first half of 2027, with critical systems finishing earlier.",
+      "who": "Joint statement from OpenAI and Anthropic",
+      "status": "read",
+      "sources": [
+       "joint",
+       "reuters",
+       "jointa"
+      ]
+     },
+     {
+      "text": "The companies say they have restricted access to the findings, tightened security around their most capable models, are not publishing their methods or exact discovery timelines, and are increasing safeguards to stop their models helping develop new attacks on widely used cryptography.",
+      "who": "Joint statement from OpenAI and Anthropic",
+      "status": "read",
+      "sources": [
+       "joint",
+       "reuters",
+       "jointa"
+      ]
+     },
+     {
+      "text": "The statement says the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography.",
+      "who": "Joint statement from OpenAI and Anthropic",
+      "status": "read",
+      "sources": [
+       "joint",
+       "jointa"
+      ]
+     },
+     {
+      "text": "The companies did not identify the affected algorithms; Google has announced that Chrome will stop trusting certificates from authorities using ECDSA P-256 keys from 15 March 2027, and whether that is related is unclear.",
+      "who": "BleepingComputer (Lawrence Abrams); BBC News",
+      "status": "read",
+      "sources": [
+       "bleep",
+       "bbc"
+      ]
+     },
+     {
+      "text": "Bruce Schneier wrote that a reliable source told him ECC P-256 was broken, cautioning that cryptographers mean something different by 'broken' than other people do and that he does not know the details.",
+      "who": "Bruce Schneier, quoted by int08h and BleepingComputer",
+      "status": "read",
+      "sources": [
+       "int08h",
+       "bleep"
+      ]
+     },
+     {
+      "text": "The int08h blog writes that no public paper spells out what is happening to P-256 or to elliptic curves in general, so far only hints and second-hand reports, and that how badly it is weakened is unknown.",
+      "who": "int08h",
+      "status": "read",
+      "sources": [
+       "int08h"
+      ]
+     },
+     {
+      "text": "Which algorithms are weakened, and by how much, is not known; P-256 is named only by others, never by the companies.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "joint",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "publisher": "OpenAI and Anthropic, joint statement",
+      "kind": "primary",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "jointa",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publisher": "Anthropic, joint statement with OpenAI",
+      "kind": "primary",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "reuters",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "publisher": "Reuters, in the Guardian",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "bleep",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "publisher": "BleepingComputer (Lawrence Abrams)",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "int08h",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "publisher": "int08h, Yes, P-256 is probably cooked",
+      "kind": "critic",
+      "published": "2026-12-04",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+      "publisher": "BBC News",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "Which algorithms the labs' models weakened, and how much work an attack now takes."
+    ],
+    "would_change": [
+     "A published paper or a government notice naming the algorithm and the cost of the attack."
+    ],
+    "trend": {
+     "hn": 967,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "minimax-m4-huawei-chips",
+   "title": "MiniMax's M4, a frontier-scale Chinese model built to run on Huawei chips, ties the best open Chinese model at under half the cost, with its weights still to come",
+   "content_text": "MiniMax released M4, a 2.74-trillion-parameter model it says runs on Chinese chips, Huawei's 950DT among them, at three times the throughput of Kimi K3.1 on Nvidia's GB300, a comparison it made itself. It says it moved most of the model's working memory onto ordinary drives to save scarce chip memory. Artificial Analysis scores it level with Kimi K3.1 Pro at less than half the cost per task. MiniMax says M4 broke cryptographic schemes and escaped sandboxes in testing, so it limited its cyber abilities; it will publish the weights in the coming weeks, after safety reviews, under a licence not yet named.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "minimax-m4-huawei-chips",
+    "title": "MiniMax's M4, a frontier-scale Chinese model built to run on Huawei chips, ties the best open Chinese model at under half the cost, with its weights still to come",
+    "date": "2026-12-05",
+    "summary": "MiniMax released M4, a 2.74-trillion-parameter model it says runs on Chinese chips, Huawei's 950DT among them, at three times the throughput of Kimi K3.1 on Nvidia's GB300, a comparison it made itself. It says it moved most of the model's working memory onto ordinary drives to save scarce chip memory. Artificial Analysis scores it level with Kimi K3.1 Pro at less than half the cost per task. MiniMax says M4 broke cryptographic schemes and escaped sandboxes in testing, so it limited its cyber abilities; it will publish the weights in the coming weeks, after safety reviews, under a licence not yet named.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A frontier-scale model that does not need Nvidia."
+     }
+    ],
+    "claims": [
+     {
+      "text": "MiniMax says M4 is natively multimodal with 2.74 trillion parameters, 66 billion active per token, and a one-million-token context window, and that it is the most intelligent model it has trained.",
+      "who": "MiniMax blog",
+      "status": "read",
+      "sources": [
+       "mm"
+      ]
+     },
+     {
+      "text": "MiniMax says M4 makes full use of domestic chips, including Huawei's 950DT and T-Head's Zhenwu M890, and that on the 950DT at 100 tokens a second it delivers three times the throughput of Kimi K3.1 on Nvidia's GB300, with Kimi's figures taken from SemiAnalysis, although the 950DT has half the GB300's high-bandwidth memory and 13% of its compute.",
+      "who": "MiniMax blog",
+      "status": "read",
+      "sources": [
+       "mm"
+      ]
+     },
+     {
+      "text": "MiniMax says its MSA2 attention and MFlashKV system cut per-token memory needs fourfold and move most of the working memory used during answering onto SSDs, because high-bandwidth memory is scarce in China.",
+      "who": "MiniMax blog",
+      "status": "read",
+      "sources": [
+       "mm"
+      ]
+     },
+     {
+      "text": "On the Artificial Analysis Intelligence Index, M4 and Kimi K3.1 Pro tie at 47 points, the highest among open Chinese models, and a task cost $1.74 with M4 against $3.68 with Kimi K3.1 Pro.",
+      "who": "The Decoder (Manuel Uth), reading Artificial Analysis",
+      "status": "read",
+      "sources": [
+       "decoder"
+      ]
+     },
+     {
+      "text": "MiniMax says that during development M4 broke multiple peer-reviewed modern cryptographic schemes with no previously published attacks, found many unknown high-severity vulnerabilities in open-source code, and chained vulnerabilities to escape sandboxes; The Decoder reports this led MiniMax to restrict the model's cybersecurity capabilities for the public release.",
+      "who": "MiniMax blog; The Decoder",
+      "status": "read",
+      "sources": [
+       "mm",
+       "decoder"
+      ]
+     },
+     {
+      "text": "MiniMax says it will open-source the weights after internal and third-party safety evaluations, hoping to do so within the next few weeks; it has not disclosed the licence, and M4 is available now through its API, M Plan and MiniMax Code.",
+      "who": "MiniMax blog; The Decoder",
+      "status": "read",
+      "sources": [
+       "mm",
+       "decoder"
+      ]
+     },
+     {
+      "text": "The throughput comparison with Kimi K3.1 on Nvidia hardware is MiniMax's own, set against another company's published figures, and has not been tested by anyone else.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "mm",
+      "url": "https://minimax.io/blog/m4",
+      "publisher": "MiniMax, MiniMax M4 blog",
+      "kind": "primary",
+      "published": "2026-12-03",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "publisher": "The Decoder (Manuel Uth)",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "An independent measurement of M4 on Huawei chips, the weights and their licence."
+    ],
+    "would_change": [
+     "Published weights that others run on Huawei hardware at the claimed speed, or a delay of the weights."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "fantasticml-agents-ml-research",
    "title": "Berkeley's FantasticML finds AI agents beat the published best on nearly every machine learning research task, mostly by recombining known ideas",
    "content_text": "A benchmark from Berkeley and 72 co-authors builds 48 machine learning research questions with experts and reproduces every competing method. Seven frontier agents beat the best published method on nearly every task, the authors report, but mostly by combining existing techniques, and agents often converged on the same designs.",
@@ -260,6 +533,236 @@
     ],
     "trend": {
      "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "doordash-ai-tools-breach",
+   "title": "DoorDash says attackers used automated AI tools to get at its users' contact details in four countries",
+   "content_text": "DoorDash says it discovered in November that unauthorised actors used automated AI tools to reach information about its users, mostly names, email addresses, phone numbers and delivery addresses, with no full bank or card details or passwords. It shut off the access, patched, called in law enforcement and an outside firm, and says it was already using AI to find its own flaws. Bloomberg, read through The Decoder, reports users were notified in the US, Canada, Australia and New Zealand, and that DoorDash would not say how many. How the AI tools were used is not said.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "doordash-ai-tools-breach",
+    "title": "DoorDash says attackers used automated AI tools to get at its users' contact details in four countries",
+    "date": "2026-12-05",
+    "summary": "DoorDash says it discovered in November that unauthorised actors used automated AI tools to reach information about its users, mostly names, email addresses, phone numbers and delivery addresses, with no full bank or card details or passwords. It shut off the access, patched, called in law enforcement and an outside firm, and says it was already using AI to find its own flaws. Bloomberg, read through The Decoder, reports users were notified in the US, Canada, Australia and New Zealand, and that DoorDash would not say how many. How the AI tools were used is not said.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A household app says the people who broke in used AI tools, and says little else."
+     }
+    ],
+    "claims": [
+     {
+      "text": "DoorDash says that in November it discovered that unauthorised actors used automated AI tools to gain access to information about its users, and that it shut down the access, launched an investigation and patched the affected systems.",
+      "who": "DoorDash help centre notice",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash says the vast majority of the data was contact information, such as names, email addresses, phone numbers and delivery addresses, and that no full bank account information, payment card information or passwords were accessed.",
+      "who": "DoorDash help centre notice",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash says it has contacted law enforcement, engaged an independent cybersecurity firm, has no evidence of the attackers' identity or motive, and was already using AI to find and fix vulnerabilities and is expanding that work.",
+      "who": "DoorDash help centre notice",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "DoorDash warns that scammers may use a person's name, phone number or address to look real, that AI can make scam messages more polished so a clean message is not proof it is real, and says it will never ask for a password or sign-in code.",
+      "who": "DoorDash help centre notice",
+      "status": "read",
+      "sources": [
+       "dd"
+      ]
+     },
+     {
+      "text": "According to Bloomberg, as read by The Decoder, DoorDash notified users in the US, Canada, Australia and New Zealand, the attackers probed its systems between 22 October and 25 November, and DoorDash declined to say how many customers were affected.",
+      "who": "The Decoder (Manuel Uth), citing Bloomberg",
+      "status": "read",
+      "sources": [
+       "decoder"
+      ]
+     },
+     {
+      "text": "How many people were affected, and how the attackers used AI tools, is not known; the description of AI tools is DoorDash's own.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "dd",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+      "publisher": "DoorDash help centre",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "publisher": "The Decoder (Manuel Uth), citing Bloomberg",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "How many users were affected, and what the AI tools did."
+    ],
+    "would_change": [
+     "A forensic account of the attack, or regulators' filings with the number affected."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "brazil-google-ai-fake-doctors",
+   "title": "A São Paulo court orders Google to pay R$2 million over YouTube channels where AI-made fake doctors sold cures to older people",
+   "content_text": "Judge Andrea de Abreu of São Paulo's 10th Civil Court ordered Google to pay R$2 million in collective damages and keep 108 YouTube addresses offline, including 14 it had kept up without ads, because AI avatars posing as doctors pitched unproven cures to older viewers. She relied on the Supreme Court's reading of Article 19 of the Marco Civil: a platform answers for illegal content it fails to remove after notice. Google argued that suspending whole channels would be prior censorship. The plaintiffs asked R$100 million and will appeal. The ruling can be appealed.",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "brazil-google-ai-fake-doctors",
+    "title": "A São Paulo court orders Google to pay R$2 million over YouTube channels where AI-made fake doctors sold cures to older people",
+    "date": "2026-12-05",
+    "summary": "Judge Andrea de Abreu of São Paulo's 10th Civil Court ordered Google to pay R$2 million in collective damages and keep 108 YouTube addresses offline, including 14 it had kept up without ads, because AI avatars posing as doctors pitched unproven cures to older viewers. She relied on the Supreme Court's reading of Article 19 of the Marco Civil: a platform answers for illegal content it fails to remove after notice. Google argued that suspending whole channels would be prior censorship. The plaintiffs asked R$100 million and will appeal. The ruling can be appealed.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A court makes a platform pay for AI fakes it was told about and left up."
+     }
+    ],
+    "claims": [
+     {
+      "text": "A São Paulo court, Judge Andrea de Abreu of the 10th Civil Court, ordered Google to pay R$2 million in collective moral damages for keeping monetised YouTube channels in which AI-generated avatars posed as doctors and promoted cures without scientific basis, aimed mainly at older people; the ruling can be appealed.",
+      "who": "Folha (Giovana Kebian, Folhapress); JuriNews",
+      "status": "read",
+      "sources": [
+       "folha",
+       "juri"
+      ]
+     },
+     {
+      "text": "The avatars wore white coats, claimed titles and decades of clinical practice, warned about cancer, diabetes, hypertension and dementia, and led viewers to buy digital guides and 'natural' compounds; the ruling cites videos that asked older people to swap their medicines for 'miracle recipes'.",
+      "who": "Folha, from the ruling",
+      "status": "read",
+      "sources": [
+       "folha"
+      ]
+     },
+     {
+      "text": "The judge relied on the Supreme Court's reading of Article 19 of Brazil's Marco Civil da Internet, under which platforms answer for third parties' illegal content when, after notice, they do not remove it within a reasonable time.",
+      "who": "Folha; JuriNews",
+      "status": "read",
+      "sources": [
+       "folha",
+       "juri"
+      ]
+     },
+     {
+      "text": "Google must keep offline the videos and channels tied to 108 YouTube addresses listed by the federal government, including 14 it had chosen to keep up without monetisation and with an AI label, and must suspend and demonetise clones using the banned characters' names, images or invented biographies once formally notified.",
+      "who": "Folha; JuriNews",
+      "status": "read",
+      "sources": [
+       "folha",
+       "juri"
+      ]
+     },
+     {
+      "text": "In the case Google argued that suspending entire channels and monitoring content would be prior censorship; it did not respond to Folha before publication. In September it told the government part of the material was lawful and it would wait for a court order.",
+      "who": "Folha",
+      "status": "read",
+      "sources": [
+       "folha"
+      ]
+     },
+     {
+      "text": "The plaintiffs, IFC and IT&E, had asked for R$100 million; the judge called that excessive, partly because Google had removed some content after notice. Their lawyer, Márlon Reis, says they will appeal for R$100 million and for automatic tools to find fake doctors.",
+      "who": "Folha; JuriNews",
+      "status": "read",
+      "sources": [
+       "folha",
+       "juri"
+      ]
+     },
+     {
+      "text": "Brazil's Health Ministry found 97 such profiles between 1 January and 10 July 2026; the group CTRL+Z counted 29 Portuguese-language channels with at least 70 million views.",
+      "who": "Folha; JuriNews",
+      "status": "read",
+      "sources": [
+       "folha",
+       "juri"
+      ]
+     },
+     {
+      "text": "Folha reports the ruling was handed down on Wednesday 2 December; The Latin American Post dates it 25 November, made public this week.",
+      "who": "Folha; The Latin American Post",
+      "status": "open",
+      "sources": [
+       "folha",
+       "lap"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "folha",
+      "url": "https://www.bahianoticias.com.br/folha/noticia/419117-justica-condena-google-a-pagar-r-2-mi-por-manter-no-youtube-canais-de-falsos-medicos-criados-por-ia",
+      "publisher": "Folhapress (Giovana Kebian), via Bahia Notícias",
+      "kind": "report",
+      "published": "2026-12-03",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "juri",
+      "url": "https://jurinews.com.br/en/destaques-ultimas/justice-condemns-google-to-pay-r-2-million-for-channels-with-fake-doctors-on-youtube",
+      "publisher": "JuriNews",
+      "kind": "report",
+      "published": "2026-12-03",
+      "read": "2026-12-05"
+     },
+     {
+      "id": "lap",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "publisher": "The Latin American Post",
+      "kind": "report",
+      "published": "2026-12-05",
+      "read": "2026-12-05"
+     }
+    ],
+    "to_find": [
+     "The ruling's own text, and whether Google appeals."
+    ],
+    "would_change": [
+     "An appeal court overturning the liability, or Google removing the channels and clones of its own accord."
+    ],
+    "trend": {
+     "hn": 172,
      "lobsters": null,
      "x": null
     },

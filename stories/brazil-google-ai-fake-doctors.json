@@ -1,0 +1,122 @@
+{
+ "id": "brazil-google-ai-fake-doctors",
+ "title": "A São Paulo court orders Google to pay R$2 million over YouTube channels where AI-made fake doctors sold cures to older people",
+ "date": "2026-12-05",
+ "summary": "Judge Andrea de Abreu of São Paulo's 10th Civil Court ordered Google to pay R$2 million in collective damages and keep 108 YouTube addresses offline, including 14 it had kept up without ads, because AI avatars posing as doctors pitched unproven cures to older viewers. She relied on the Supreme Court's reading of Article 19 of the Marco Civil: a platform answers for illegal content it fails to remove after notice. Google argued that suspending whole channels would be prior censorship. The plaintiffs asked R$100 million and will appeal. The ruling can be appealed.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A court makes a platform pay for AI fakes it was told about and left up."
+  }
+ ],
+ "claims": [
+  {
+   "text": "A São Paulo court, Judge Andrea de Abreu of the 10th Civil Court, ordered Google to pay R$2 million in collective moral damages for keeping monetised YouTube channels in which AI-generated avatars posed as doctors and promoted cures without scientific basis, aimed mainly at older people; the ruling can be appealed.",
+   "who": "Folha (Giovana Kebian, Folhapress); JuriNews",
+   "status": "read",
+   "sources": [
+    "folha",
+    "juri"
+   ]
+  },
+  {
+   "text": "The avatars wore white coats, claimed titles and decades of clinical practice, warned about cancer, diabetes, hypertension and dementia, and led viewers to buy digital guides and 'natural' compounds; the ruling cites videos that asked older people to swap their medicines for 'miracle recipes'.",
+   "who": "Folha, from the ruling",
+   "status": "read",
+   "sources": [
+    "folha"
+   ]
+  },
+  {
+   "text": "The judge relied on the Supreme Court's reading of Article 19 of Brazil's Marco Civil da Internet, under which platforms answer for third parties' illegal content when, after notice, they do not remove it within a reasonable time.",
+   "who": "Folha; JuriNews",
+   "status": "read",
+   "sources": [
+    "folha",
+    "juri"
+   ]
+  },
+  {
+   "text": "Google must keep offline the videos and channels tied to 108 YouTube addresses listed by the federal government, including 14 it had chosen to keep up without monetisation and with an AI label, and must suspend and demonetise clones using the banned characters' names, images or invented biographies once formally notified.",
+   "who": "Folha; JuriNews",
+   "status": "read",
+   "sources": [
+    "folha",
+    "juri"
+   ]
+  },
+  {
+   "text": "In the case Google argued that suspending entire channels and monitoring content would be prior censorship; it did not respond to Folha before publication. In September it told the government part of the material was lawful and it would wait for a court order.",
+   "who": "Folha",
+   "status": "read",
+   "sources": [
+    "folha"
+   ]
+  },
+  {
+   "text": "The plaintiffs, IFC and IT&E, had asked for R$100 million; the judge called that excessive, partly because Google had removed some content after notice. Their lawyer, Márlon Reis, says they will appeal for R$100 million and for automatic tools to find fake doctors.",
+   "who": "Folha; JuriNews",
+   "status": "read",
+   "sources": [
+    "folha",
+    "juri"
+   ]
+  },
+  {
+   "text": "Brazil's Health Ministry found 97 such profiles between 1 January and 10 July 2026; the group CTRL+Z counted 29 Portuguese-language channels with at least 70 million views.",
+   "who": "Folha; JuriNews",
+   "status": "read",
+   "sources": [
+    "folha",
+    "juri"
+   ]
+  },
+  {
+   "text": "Folha reports the ruling was handed down on Wednesday 2 December; The Latin American Post dates it 25 November, made public this week.",
+   "who": "Folha; The Latin American Post",
+   "status": "open",
+   "sources": [
+    "folha",
+    "lap"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "folha",
+   "url": "https://www.bahianoticias.com.br/folha/noticia/419117-justica-condena-google-a-pagar-r-2-mi-por-manter-no-youtube-canais-de-falsos-medicos-criados-por-ia",
+   "publisher": "Folhapress (Giovana Kebian), via Bahia Notícias",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "juri",
+   "url": "https://jurinews.com.br/en/destaques-ultimas/justice-condemns-google-to-pay-r-2-million-for-channels-with-fake-doctors-on-youtube",
+   "publisher": "JuriNews",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-05"
+  },
+  {
+   "id": "lap",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "publisher": "The Latin American Post",
+   "kind": "report",
+   "published": "2026-12-05",
+   "read": "2026-12-05"
+  }
+ ],
+ "to_find": [
+  "The ruling's own text, and whether Google appeals."
+ ],
+ "would_change": [
+  "An appeal court overturning the liability, or Google removing the channels and clones of its own accord."
+ ],
+ "trend": {
+  "hn": 172,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
