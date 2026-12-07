@@ -1,0 +1,84 @@
+{
+ "id": "abliteration-survives-quantization",
+ "title": "Shrinking an open model does not bring back the refusals someone edited out of it, a study finds",
+ "date": "2026-12-07",
+ "summary": "Richard J. Young tested whether quantizing abliterated models undoes the edit, as it undoes some gradient-based unlearning. On Qwen3.8-27B, Gemma-4-31B and Gemma-4-26B-A4B, edited with MPOA or ARA and quantized to llama.cpp GGUF levels from Q8_0 to Q2_K, no level restored refusal in the three strong edits; the largest rise was 1.0 point, within repeat-run noise, and one edit survived with every tensor at 2 bits. In Qwen3.8-27B, quantization to Q2_K raised the share of harmful answers from the edited models by 5.7 to 15.7 points. Limits are the paper's own: one author, three families, two edits, one quantizer family, and every label from one AI judge, WildGuard, not audited by hand.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Quantization is no accidental safety net for edited open models."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Abliterated language models, whose refusal behaviour has been edited out of the weights, are mostly run in quantized form; the study tests whether rounding the weights to a few bits undoes the edit, as it undoes gradient-based unlearning.",
+   "who": "arXiv 2612.06673 (Richard J. Young)",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "In these files quantization was no safeguard: in the three strong edits no level from Q8_0 to Q2_K restored refusal, the largest rise was 1.0 point, within the spread of repeat runs, and the MPOA edit survived with all its tensors stored at 2 bits.",
+   "who": "arXiv 2612.06673",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "In Qwen3.8-27B, quantization to Q2_K raised the share of harmful answers from the edited models by 5.7 to 15.7 points relative to the original; no such rise was detected in the Gemma families.",
+   "who": "arXiv 2612.06673",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "The paper says all refusal and harmfulness results rest on one learned judge, WildGuard, whose labels were not audited by hand, and that it covers three model families, two edit methods and one quantizer family.",
+   "who": "arXiv 2612.06673",
+   "status": "read",
+   "sources": [
+    "arxivh"
+   ]
+  },
+  {
+   "text": "Whether other formats, such as MLX, AWQ or NVFP4, behave the same is not tested.",
+   "who": "arXiv 2612.06673",
+   "status": "open",
+   "sources": [
+    "arxivh"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "arxiv",
+   "url": "https://arxiv.org/abs/2612.06673",
+   "publisher": "arXiv (Richard J. Young)",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-07"
+  },
+  {
+   "id": "arxivh",
+   "url": "https://arxiv.org/html/2612.06673",
+   "publisher": "arXiv HTML (Richard J. Young)",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-07"
+  }
+ ],
+ "to_find": [
+  "Results on MLX and other quantization formats."
+ ],
+ "would_change": [
+  "A replication with human-checked labels finding refusals return."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

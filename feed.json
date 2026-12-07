@@ -45,6 +45,513 @@
  },
  "items": [
   {
+   "id": "nsa-crypto-clearances-altman",
+   "title": "The NSA weighs security clearances for AI cryptography work, Reuters reports, and Sam Altman says the government gets to decide",
+   "content_text": "Reuters reported on Sunday, from two unnamed people, that the NSA is weighing restrictions on AI-powered cryptography research, which could include US government security clearances for sensitive cryptography work by people in the AI industry and limits on commercial users finding weaknesses in algorithms. Reuters refused the page reader; it is cited through the BBC and the Oblomovka blog, which both read it. On The a16z Show the same day, Sam Altman said the government correctly decided it gets to make these decisions and will set the rules of engagement. The NSA had said there was no immediate and widespread threat. The Oblomovka post recalls the Crypto Wars and argues limits would hamper only researchers within US reach, noting the OpenAI and Anthropic statement quoted Shafi Goldwasser: slowing legitimate research will not prevent adversaries from making similar discoveries.",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "nsa-crypto-clearances-altman",
+    "title": "The NSA weighs security clearances for AI cryptography work, Reuters reports, and Sam Altman says the government gets to decide",
+    "date": "2026-12-07",
+    "summary": "Reuters reported on Sunday, from two unnamed people, that the NSA is weighing restrictions on AI-powered cryptography research, which could include US government security clearances for sensitive cryptography work by people in the AI industry and limits on commercial users finding weaknesses in algorithms. Reuters refused the page reader; it is cited through the BBC and the Oblomovka blog, which both read it. On The a16z Show the same day, Sam Altman said the government correctly decided it gets to make these decisions and will set the rules of engagement. The NSA had said there was no immediate and widespread threat. The Oblomovka post recalls the Crypto Wars and argues limits would hamper only researchers within US reach, noting the OpenAI and Anthropic statement quoted Shafi Goldwasser: slowing legitimate research will not prevent adversaries from making similar discoveries.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Who gets to do cryptography research once AI can do it."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Reuters reported that the NSA was weighing sweeping restrictions on AI-powered cryptography research by AI companies, which could include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry.",
+      "who": "BBC (Laura Cress), reporting Reuters",
+      "status": "said",
+      "sources": [
+       "bbc"
+      ]
+     },
+     {
+      "text": "Reuters's Raphael Satter cites two people familiar with the matter, who spoke on condition of anonymity; potential rules also include steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms.",
+      "who": "Oblomovka, quoting Reuters",
+      "status": "said",
+      "sources": [
+       "oblo"
+      ]
+     },
+     {
+      "text": "On The a16z Show, Sam Altman said overseeing the work would require 'a new level of closeness' between government and companies, and that it was a decision 'the government correctly has decided they get to make'.",
+      "who": "BBC",
+      "status": "said",
+      "sources": [
+       "bbc"
+      ]
+     },
+     {
+      "text": "The joint statement by OpenAI and Anthropic followed their unreleased models identifying weaknesses in systems that protect sensitive data; the NSA stressed there was no 'immediate and widespread threat' for organisations.",
+      "who": "BBC",
+      "status": "read",
+      "sources": [
+       "bbc"
+      ]
+     },
+     {
+      "text": "The Oblomovka post argues that limits like these would hamper researchers within the NSA's sphere of influence while permitting others to get ahead, as in the Crypto Wars, and notes the OpenAI and Anthropic statement quoted Shafi Goldwasser: slowing legitimate research will not prevent adversaries from making similar discoveries.",
+      "who": "Oblomovka",
+      "status": "said",
+      "sources": [
+       "oblo"
+      ]
+     },
+     {
+      "text": "The Crypto Wars are the long dispute over US and allied attempts to limit access to cryptography strong enough to defeat intelligence agencies such as the NSA, including export controls, opposed by privacy advocates.",
+      "who": "Wikipedia, Crypto Wars",
+      "status": "read",
+      "sources": [
+       "wiki"
+      ]
+     },
+     {
+      "text": "The Reuters sources are unnamed, and no NSA rule had been announced in the reports read.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+      "publisher": "BBC News (Laura Cress)",
+      "kind": "report",
+      "published": "2026-12-07",
+      "read": "2026-12-07"
+     },
+     {
+      "id": "oblo",
+      "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+      "publisher": "Oblomovka (blog)",
+      "kind": "critic",
+      "published": "2026-12-06",
+      "read": "2026-12-07"
+     },
+     {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Crypto_Wars",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": "2026-12-07",
+      "read": "2026-12-07"
+     }
+    ],
+    "to_find": [
+     "The Reuters report itself (the page reader is refused).",
+     "Any statement from the NSA or Anthropic on the proposals."
+    ],
+    "would_change": [
+     "The NSA announcing or denying such rules; Anthropic or Google stating a position."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "huang-transcript-fifty-percent",
+   "title": "Huang's testimony transcript says Trump first asked for half of Nvidia's China chip sales before settling on a quarter",
+   "content_text": "A House transcript of Jensen Huang's closed-door testimony, released on Friday 4 December and read by Korea JoongAng Daily, has Huang saying President Trump started at 50 percent of Nvidia's licensed AI chip sales to China, that he suggested 15 percent, and that he accepted when Trump decided on 25 percent. Rep. Gregory Meeks had first described the 50 percent figure on 2 December. Huang called the chance to compete in China a big gift and put the market at about $100 billion a year. In his prepared remarks he argued that keeping American companies out of China would strengthen Chinese competitors. The reports read carry no White House response to the transcript. Huang's private life, which the transcript also covers, is left out.",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "huang-transcript-fifty-percent",
+    "title": "Huang's testimony transcript says Trump first asked for half of Nvidia's China chip sales before settling on a quarter",
+    "date": "2026-12-07",
+    "summary": "A House transcript of Jensen Huang's closed-door testimony, released on Friday 4 December and read by Korea JoongAng Daily, has Huang saying President Trump started at 50 percent of Nvidia's licensed AI chip sales to China, that he suggested 15 percent, and that he accepted when Trump decided on 25 percent. Rep. Gregory Meeks had first described the 50 percent figure on 2 December. Huang called the chance to compete in China a big gift and put the market at about $100 billion a year. In his prepared remarks he argued that keeping American companies out of China would strengthen Chinese competitors. The reports read carry no White House response to the transcript. Huang's private life, which the transcript also covers, is left out.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Export rules justified by national security, negotiated as a share of the sales."
+     }
+    ],
+    "claims": [
+     {
+      "text": "According to a House transcript released Friday, Nvidia chief executive Jensen Huang testified: 'President Trump started at 50 percent, and I thought 50 percent was too high, and I suggested 15 percent. And then when he decided 25 percent, I accepted that.'",
+      "who": "Korea JoongAng Daily (Kang Tae-hwa), reading the House transcript",
+      "status": "said",
+      "sources": [
+       "joong"
+      ]
+     },
+     {
+      "text": "Korea JoongAng Daily writes that the revelation is expected to intensify criticism that the president used export controls justified on national security grounds to negotiate a revenue split with a company; Huang told the House the China market is approximately $100 billion a year and called the chance to compete there 'a big gift for us'.",
+      "who": "Korea JoongAng Daily",
+      "status": "said",
+      "sources": [
+       "joong"
+      ]
+     },
+     {
+      "text": "In his prepared remarks to Congress, Huang defended allowing certain chip exports to China, arguing that excluding American companies from the market would strengthen Chinese technology competitors.",
+      "who": "The Deep Dive (ER Velasco)",
+      "status": "said",
+      "sources": [
+       "deep"
+      ]
+     },
+     {
+      "text": "Rep. Gregory Meeks, the ranking Democrat on the House Foreign Affairs Committee, first said on 2 December that Huang described Trump pressing for a 50 percent cut on licensed H200 sales to China, negotiated down to 25 percent.",
+      "who": "The Deep Dive",
+      "status": "said",
+      "sources": [
+       "deep"
+      ]
+     },
+     {
+      "text": "During the House testimony, Huang said 'I don't recall' 138 times and 'I don't know' 122 times.",
+      "who": "Korea JoongAng Daily",
+      "status": "said",
+      "sources": [
+       "joong"
+      ]
+     },
+     {
+      "text": "Neither report read carries a White House response to the transcript.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "joong",
+      "url": "https://www.koreajoongangdaily.com/world/trump-demanded-50-cut-of-nvidia-china-chip-sales-huang-testifies/13009433",
+      "publisher": "Korea JoongAng Daily (Kang Tae-hwa)",
+      "kind": "report",
+      "published": "2026-12-07",
+      "read": "2026-12-07"
+     },
+     {
+      "id": "deep",
+      "url": "https://thedeepdive.ca/half-of-nvidias-china-chip-sales-was-trumps-initial-demand-lawmaker-says/",
+      "publisher": "The Deep Dive (ER Velasco)",
+      "kind": "report",
+      "published": "2026-12-02",
+      "read": "2026-12-07"
+     }
+    ],
+    "to_find": [
+     "The transcript itself, from the House Foreign Affairs Committee.",
+     "A White House response."
+    ],
+    "would_change": [
+     "The transcript reading differently from the quoted lines, or the White House disputing the account."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "cuda-kernels-unsafe",
+   "title": "Nvidia researchers find about one in seventeen AI-written GPU programs that pass their tests break memory safety",
+   "content_text": "Mohamed Tarek Ibn Ziad and five colleagues at Nvidia checked 2,876 CUDA kernels, written by eight frontier and open-weight models, that a benchmark had accepted as correct. 170 (5.9%) read out of bounds, read uninitialised memory or had a data race; nearly half of these still returned correct outputs, and half the violations appear only at inputs the tests do not use. A safety check in every round of an optimisation loop cut GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at 14% of its speed for the simplest check. Kernels in safe Rust had no sanitizer reports. Limits are the paper's own: one benchmark, eight models, and most reports the simplest check raises are not confirmed.",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "cuda-kernels-unsafe",
+    "title": "Nvidia researchers find about one in seventeen AI-written GPU programs that pass their tests break memory safety",
+    "date": "2026-12-07",
+    "summary": "Mohamed Tarek Ibn Ziad and five colleagues at Nvidia checked 2,876 CUDA kernels, written by eight frontier and open-weight models, that a benchmark had accepted as correct. 170 (5.9%) read out of bounds, read uninitialised memory or had a data race; nearly half of these still returned correct outputs, and half the violations appear only at inputs the tests do not use. A safety check in every round of an optimisation loop cut GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at 14% of its speed for the simplest check. Kernels in safe Rust had no sanitizer reports. Limits are the paper's own: one benchmark, eight models, and most reports the simplest check raises are not confirmed.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Passing the tests is not the same as being safe to run."
+     }
+    ],
+    "claims": [
+     {
+      "text": "We find that about one in seventeen test-passing kernels reads out of bounds, reads uninitialized memory, or has a data race, and nearly half of these return correct outputs even where they violate.",
+      "who": "arXiv 2612.06798 (Ibn Ziad et al., NVIDIA)",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "In the prevalence study, eight frontier and open-weight models wrote kernels for 201 tasks; 170 of 2,876 admitted kernels (5.9%) had a confirmed memory- or thread-safety violation, from 1.8% for gpt-oss-120b to 10.0% for Gemini 3.1 Pro.",
+      "who": "arXiv 2612.06798",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "Half the violations occur at untested inputs, so a sanitizer run on the tested inputs misses them too; the authors note that winning kernels on public leaderboards become training data for the next models.",
+      "who": "arXiv 2612.06798",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "Checking safety in every round of an optimization loop cuts GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at a 14% speed cost for the simplest check.",
+      "who": "arXiv 2612.06798",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "The authors report that most of the reports the published-workload check raises are not confirmed, and that no admitted safe-tier Rust kernel (cuda-oxide) had a sanitizer report, 0 of 65.",
+      "who": "arXiv 2612.06798",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "Memory safety is protection from bugs and security vulnerabilities in how a program accesses memory, such as reading past the end of a buffer or using values never set; some lists include race conditions.",
+      "who": "Wikipedia, Memory safety",
+      "status": "read",
+      "sources": [
+       "wiki"
+      ]
+     },
+     {
+      "text": "Whether kernel benchmarks and leaderboards will add the safety check is not known.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "arxiv",
+      "url": "https://arxiv.org/abs/2612.06798",
+      "publisher": "arXiv (Mohamed Tarek Ibn Ziad, Bodhisatwa Chatterjee, Siva Kumar Sastry Hari, Rajan Yadav, Humphrey Shi, Christos Kozyrakis; NVIDIA)",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-07"
+     },
+     {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Memory_safety",
+      "publisher": "Wikipedia",
+      "kind": "report",
+      "published": "2026-12-07",
+      "read": "2026-12-07"
+     }
+    ],
+    "to_find": [
+     "Whether SOL-ExecBench or other leaderboards adopt a sanitizer gate."
+    ],
+    "would_change": [
+     "An outside replication finding a much lower or higher rate."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "airbus-ai-price-fallback",
+   "title": "Airbus plans for AI prices rising fivefold, with people as the fallback for every agent",
+   "content_text": "Catherine Jestin, Airbus's executive vice president of digital, told The Register (Paul Kunert) that the price companies pay for AI today is very low and she expects providers to raise it as software vendors do at renewal. Airbus, building 17 agents, requires each business case to hold if the price of the AI engine rises five times, and every agent has a plan B: going back to people. Business units will budget for agents alongside staff and contractors. It is one executive's forecast to one reporter, with no figures for what Airbus pays now.",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "airbus-ai-price-fallback",
+    "title": "Airbus plans for AI prices rising fivefold, with people as the fallback for every agent",
+    "date": "2026-12-07",
+    "summary": "Catherine Jestin, Airbus's executive vice president of digital, told The Register (Paul Kunert) that the price companies pay for AI today is very low and she expects providers to raise it as software vendors do at renewal. Airbus, building 17 agents, requires each business case to hold if the price of the AI engine rises five times, and every agent has a plan B: going back to people. Business units will budget for agents alongside staff and contractors. It is one executive's forecast to one reporter, with no figures for what Airbus pays now.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "A large company plans for the day AI stops being cheap."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Catherine Jestin, Airbus's executive vice president of digital, told The Register that 'the price that we are currently paying for AI solutions is very low', and suspects AI providers will use the same mechanism as software vendors who raise licence bills at renewal.",
+      "who": "The Register (Paul Kunert)",
+      "status": "said",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "Jestin said: 'My business case needs to be resilient, even if the price of the AI engine is increasing by five times,' and 'If the price of your agent is becoming too high, you need to have a B plan where you can go back to human.'",
+      "who": "The Register",
+      "status": "said",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "The Register's headline summary: Airbus tells The Reg it bakes disaster recovery into every agent, with flesh-and-blood staff as the fallback.",
+      "who": "The Register",
+      "status": "said",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "The Register reports Airbus is creating 17 agents across the organisation, and Jestin said business units will budget for agents and balance their workforce between internal staff, external staff and agents.",
+      "who": "The Register",
+      "status": "said",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "Jestin said Airbus builds the disaster recovery plan from day one, to only build AI where it makes sense and not necessarily everywhere.",
+      "who": "The Register",
+      "status": "said",
+      "sources": [
+       "reg"
+      ]
+     },
+     {
+      "text": "The report gives no figures for what Airbus pays for AI now or how much work its agents do.",
+      "who": "our reading",
+      "status": "open",
+      "sources": []
+     }
+    ],
+    "sources": [
+     {
+      "id": "reg",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+      "publisher": "The Register (Paul Kunert)",
+      "kind": "report",
+      "published": "2026-12-07",
+      "read": "2026-12-07"
+     }
+    ],
+    "to_find": [
+     "What Airbus spends on AI, and any provider's response."
+    ],
+    "would_change": [
+     "AI providers cutting prices further, or Airbus moving work back to people."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
+   "id": "abliteration-survives-quantization",
+   "title": "Shrinking an open model does not bring back the refusals someone edited out of it, a study finds",
+   "content_text": "Richard J. Young tested whether quantizing abliterated models undoes the edit, as it undoes some gradient-based unlearning. On Qwen3.8-27B, Gemma-4-31B and Gemma-4-26B-A4B, edited with MPOA or ARA and quantized to llama.cpp GGUF levels from Q8_0 to Q2_K, no level restored refusal in the three strong edits; the largest rise was 1.0 point, within repeat-run noise, and one edit survived with every tensor at 2 bits. In Qwen3.8-27B, quantization to Q2_K raised the share of harmful answers from the edited models by 5.7 to 15.7 points. Limits are the paper's own: one author, three families, two edits, one quantizer family, and every label from one AI judge, WildGuard, not audited by hand.",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "daily"
+   ],
+   "_tech_news": {
+    "id": "abliteration-survives-quantization",
+    "title": "Shrinking an open model does not bring back the refusals someone edited out of it, a study finds",
+    "date": "2026-12-07",
+    "summary": "Richard J. Young tested whether quantizing abliterated models undoes the edit, as it undoes some gradient-based unlearning. On Qwen3.8-27B, Gemma-4-31B and Gemma-4-26B-A4B, edited with MPOA or ARA and quantized to llama.cpp GGUF levels from Q8_0 to Q2_K, no level restored refusal in the three strong edits; the largest rise was 1.0 point, within repeat-run noise, and one edit survived with every tensor at 2 bits. In Qwen3.8-27B, quantization to Q2_K raised the share of harmful answers from the edited models by 5.7 to 15.7 points. Limits are the paper's own: one author, three families, two edits, one quantizer family, and every label from one AI judge, WildGuard, not audited by hand.",
+    "topics": [
+     {
+      "id": "daily",
+      "angle": "Quantization is no accidental safety net for edited open models."
+     }
+    ],
+    "claims": [
+     {
+      "text": "Abliterated language models, whose refusal behaviour has been edited out of the weights, are mostly run in quantized form; the study tests whether rounding the weights to a few bits undoes the edit, as it undoes gradient-based unlearning.",
+      "who": "arXiv 2612.06673 (Richard J. Young)",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "In these files quantization was no safeguard: in the three strong edits no level from Q8_0 to Q2_K restored refusal, the largest rise was 1.0 point, within the spread of repeat runs, and the MPOA edit survived with all its tensors stored at 2 bits.",
+      "who": "arXiv 2612.06673",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "In Qwen3.8-27B, quantization to Q2_K raised the share of harmful answers from the edited models by 5.7 to 15.7 points relative to the original; no such rise was detected in the Gemma families.",
+      "who": "arXiv 2612.06673",
+      "status": "read",
+      "sources": [
+       "arxiv"
+      ]
+     },
+     {
+      "text": "The paper says all refusal and harmfulness results rest on one learned judge, WildGuard, whose labels were not audited by hand, and that it covers three model families, two edit methods and one quantizer family.",
+      "who": "arXiv 2612.06673",
+      "status": "read",
+      "sources": [
+       "arxivh"
+      ]
+     },
+     {
+      "text": "Whether other formats, such as MLX, AWQ or NVFP4, behave the same is not tested.",
+      "who": "arXiv 2612.06673",
+      "status": "open",
+      "sources": [
+       "arxivh"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "arxiv",
+      "url": "https://arxiv.org/abs/2612.06673",
+      "publisher": "arXiv (Richard J. Young)",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-07"
+     },
+     {
+      "id": "arxivh",
+      "url": "https://arxiv.org/html/2612.06673",
+      "publisher": "arXiv HTML (Richard J. Young)",
+      "kind": "primary",
+      "published": "2026-12-04",
+      "read": "2026-12-07"
+     }
+    ],
+    "to_find": [
+     "Results on MLX and other quantization formats."
+    ],
+    "would_change": [
+     "A replication with human-checked labels finding refusals return."
+    ],
+    "trend": {
+     "hn": null,
+     "lobsters": null,
+     "x": null
+    },
+    "omarchy": []
+   }
+  },
+  {
    "id": "youtube-ai-music-payouts",
    "title": "YouTube stops paying subscription money to wholly AI-made songs, and lets artists find AI copies of their singing voice",
    "content_text": "YouTube says it is rolling out changes that exclude tracks that are fully AI from its music subscription payouts, so more of what fans pay goes to human artists. It is also starting to roll out a likeness detection tool that scans YouTube for AI-made content simulating a participating artist's singing voice; the artist then chooses whether to ask for removal. Universal Music Group welcomed it. The Verge notes Tidal, which first demonetised AI music, went on to ban it. YouTube does not say how it decides a track is fully AI.",

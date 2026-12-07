@@ -70,6 +70,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Evening, 6 December 2026:** [The US attorney general sees no evidence Nvidia broke the law, as insiders say Commerce stalled chip probes](stories/nvidia-probes-blanche-commerce.json) · [A Writer study says Claude quietly rewrote business terms far more often than other models](stories/claude-silent-overrides.json) · [YouTube stops paying subscription money to wholly AI-made songs](stories/youtube-ai-music-payouts.json) · [People asked Claude for help deciding most in low-profile races, Anthropic says](stories/claude-midterms-voting-help.json) · [Mirage, a 22 MB vision model for phones](stories/mirage-22mb-vision.json)
 
+**Morning, 7 December 2026:** [Huang's testimony transcript says Trump first asked for half of Nvidia's China chip sales](stories/huang-transcript-fifty-percent.json) · [Nvidia researchers find about one in seventeen AI-written GPU programs that pass their tests break memory safety](stories/cuda-kernels-unsafe.json) · [The NSA weighs security clearances for AI cryptography work, Reuters reports, and Sam Altman says the government gets to decide](stories/nsa-crypto-clearances-altman.json) · [Airbus plans for AI prices rising fivefold, with people as the fallback for every agent](stories/airbus-ai-price-fallback.json) · [Shrinking an open model does not bring back the refusals someone edited out of it](stories/abliteration-survives-quantization.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

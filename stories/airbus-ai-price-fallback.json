@@ -1,0 +1,82 @@
+{
+ "id": "airbus-ai-price-fallback",
+ "title": "Airbus plans for AI prices rising fivefold, with people as the fallback for every agent",
+ "date": "2026-12-07",
+ "summary": "Catherine Jestin, Airbus's executive vice president of digital, told The Register (Paul Kunert) that the price companies pay for AI today is very low and she expects providers to raise it as software vendors do at renewal. Airbus, building 17 agents, requires each business case to hold if the price of the AI engine rises five times, and every agent has a plan B: going back to people. Business units will budget for agents alongside staff and contractors. It is one executive's forecast to one reporter, with no figures for what Airbus pays now.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "A large company plans for the day AI stops being cheap."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Catherine Jestin, Airbus's executive vice president of digital, told The Register that 'the price that we are currently paying for AI solutions is very low', and suspects AI providers will use the same mechanism as software vendors who raise licence bills at renewal.",
+   "who": "The Register (Paul Kunert)",
+   "status": "said",
+   "sources": [
+    "reg"
+   ]
+  },
+  {
+   "text": "Jestin said: 'My business case needs to be resilient, even if the price of the AI engine is increasing by five times,' and 'If the price of your agent is becoming too high, you need to have a B plan where you can go back to human.'",
+   "who": "The Register",
+   "status": "said",
+   "sources": [
+    "reg"
+   ]
+  },
+  {
+   "text": "The Register's headline summary: Airbus tells The Reg it bakes disaster recovery into every agent, with flesh-and-blood staff as the fallback.",
+   "who": "The Register",
+   "status": "said",
+   "sources": [
+    "reg"
+   ]
+  },
+  {
+   "text": "The Register reports Airbus is creating 17 agents across the organisation, and Jestin said business units will budget for agents and balance their workforce between internal staff, external staff and agents.",
+   "who": "The Register",
+   "status": "said",
+   "sources": [
+    "reg"
+   ]
+  },
+  {
+   "text": "Jestin said Airbus builds the disaster recovery plan from day one, to only build AI where it makes sense and not necessarily everywhere.",
+   "who": "The Register",
+   "status": "said",
+   "sources": [
+    "reg"
+   ]
+  },
+  {
+   "text": "The report gives no figures for what Airbus pays for AI now or how much work its agents do.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "reg",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+   "publisher": "The Register (Paul Kunert)",
+   "kind": "report",
+   "published": "2026-12-07",
+   "read": "2026-12-07"
+  }
+ ],
+ "to_find": [
+  "What Airbus spends on AI, and any provider's response."
+ ],
+ "would_change": [
+  "AI providers cutting prices further, or Airbus moving work back to people."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

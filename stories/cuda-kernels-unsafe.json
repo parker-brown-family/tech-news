@@ -1,0 +1,98 @@
+{
+ "id": "cuda-kernels-unsafe",
+ "title": "Nvidia researchers find about one in seventeen AI-written GPU programs that pass their tests break memory safety",
+ "date": "2026-12-07",
+ "summary": "Mohamed Tarek Ibn Ziad and five colleagues at Nvidia checked 2,876 CUDA kernels, written by eight frontier and open-weight models, that a benchmark had accepted as correct. 170 (5.9%) read out of bounds, read uninitialised memory or had a data race; nearly half of these still returned correct outputs, and half the violations appear only at inputs the tests do not use. A safety check in every round of an optimisation loop cut GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at 14% of its speed for the simplest check. Kernels in safe Rust had no sanitizer reports. Limits are the paper's own: one benchmark, eight models, and most reports the simplest check raises are not confirmed.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Passing the tests is not the same as being safe to run."
+  }
+ ],
+ "claims": [
+  {
+   "text": "We find that about one in seventeen test-passing kernels reads out of bounds, reads uninitialized memory, or has a data race, and nearly half of these return correct outputs even where they violate.",
+   "who": "arXiv 2612.06798 (Ibn Ziad et al., NVIDIA)",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "In the prevalence study, eight frontier and open-weight models wrote kernels for 201 tasks; 170 of 2,876 admitted kernels (5.9%) had a confirmed memory- or thread-safety violation, from 1.8% for gpt-oss-120b to 10.0% for Gemini 3.1 Pro.",
+   "who": "arXiv 2612.06798",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "Half the violations occur at untested inputs, so a sanitizer run on the tested inputs misses them too; the authors note that winning kernels on public leaderboards become training data for the next models.",
+   "who": "arXiv 2612.06798",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "Checking safety in every round of an optimization loop cuts GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at a 14% speed cost for the simplest check.",
+   "who": "arXiv 2612.06798",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "The authors report that most of the reports the published-workload check raises are not confirmed, and that no admitted safe-tier Rust kernel (cuda-oxide) had a sanitizer report, 0 of 65.",
+   "who": "arXiv 2612.06798",
+   "status": "read",
+   "sources": [
+    "arxiv"
+   ]
+  },
+  {
+   "text": "Memory safety is protection from bugs and security vulnerabilities in how a program accesses memory, such as reading past the end of a buffer or using values never set; some lists include race conditions.",
+   "who": "Wikipedia, Memory safety",
+   "status": "read",
+   "sources": [
+    "wiki"
+   ]
+  },
+  {
+   "text": "Whether kernel benchmarks and leaderboards will add the safety check is not known.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "arxiv",
+   "url": "https://arxiv.org/abs/2612.06798",
+   "publisher": "arXiv (Mohamed Tarek Ibn Ziad, Bodhisatwa Chatterjee, Siva Kumar Sastry Hari, Rajan Yadav, Humphrey Shi, Christos Kozyrakis; NVIDIA)",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-07"
+  },
+  {
+   "id": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Memory_safety",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": "2026-12-07",
+   "read": "2026-12-07"
+  }
+ ],
+ "to_find": [
+  "Whether SOL-ExecBench or other leaderboards adopt a sanitizer gate."
+ ],
+ "would_change": [
+  "An outside replication finding a much lower or higher rate."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

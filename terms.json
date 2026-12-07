@@ -197,7 +197,7 @@
    "not": "Not compression you can always undo: some detail is lost, and how much depends on the method and the model.",
    "source": {"title": "Quantization concept guide (Hugging Face Optimum)", "url": "https://huggingface.co/docs/optimum/en/concept_guides/quantization"},
    "see": [],
-   "used_in": ["llama-cpp-fp8-scales", "mirage-22mb-vision"]
+   "used_in": ["llama-cpp-fp8-scales", "mirage-22mb-vision", "abliteration-survives-quantization"]
   },
   {
    "id": "abliteration",
@@ -208,7 +208,7 @@
    "not": "Not a jailbreak: a jailbreak tricks a model with words each time, while abliteration changes the model file itself.",
    "source": {"title": "Heretic README: directional ablation, aka abliteration", "url": "https://github.com/p-e-w/heretic"},
    "see": [],
-   "used_in": ["heretic-archived", "gguf-hidden-malware"]
+   "used_in": ["heretic-archived", "gguf-hidden-malware", "abliteration-survives-quantization"]
   },
   {
    "id": "public-key-cryptography",
@@ -650,7 +650,29 @@
    "not": "Not a ban on a company's whole trade, and not a criminal finding: a breach must be investigated and proved.",
    "source": {"title": "Export control (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Export_control"},
    "see": ["entity-list", "dual-use"],
-   "used_in": ["nvidia-probes-blanche-commerce"]
+   "used_in": ["nvidia-probes-blanche-commerce", "huang-transcript-fifty-percent"]
+  },
+  {
+   "id": "memory-safety",
+   "term": "Memory safety",
+   "aka": ["memory-safe", "memory-safety violation"],
+   "says": "Protection from mistakes in how a program reads and writes a computer's memory: reading past the end of the space it was given, using values nobody set, or two parts of the program changing the same memory at once. Such mistakes cause crashes, wrong answers and security holes, and a program can pass its tests while making them.",
+   "use_when": "A story is about code, often written by AI, that works in tests but touches memory it should not.",
+   "not": "Not a bug in the answer: a memory-unsafe program can still give the right output, which is why tests miss it.",
+   "source": {"title": "Memory safety (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Memory_safety"},
+   "see": [],
+   "used_in": ["cuda-kernels-unsafe"]
+  },
+  {
+   "id": "crypto-wars",
+   "term": "Crypto Wars",
+   "aka": ["the Crypto Wars"],
+   "says": "The long dispute over attempts by the US and its allies to limit who may use or study cryptography strong enough to defeat intelligence agencies such as the NSA, through export controls and other rules, opposed by privacy advocates and researchers.",
+   "use_when": "A government proposes limiting cryptography research or tools on security grounds, and critics point to how earlier limits went.",
+   "not": "Not a single event or law: a name for a recurring argument, from the Cold War export rules to the 1990s and after.",
+   "source": {"title": "Crypto Wars (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Crypto_Wars"},
+   "see": ["export-controls", "dual-use", "public-key-cryptography"],
+   "used_in": ["nsa-crypto-clearances-altman"]
   }
 ]
 }

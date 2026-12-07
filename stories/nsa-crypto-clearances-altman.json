@@ -1,0 +1,107 @@
+{
+ "id": "nsa-crypto-clearances-altman",
+ "title": "The NSA weighs security clearances for AI cryptography work, Reuters reports, and Sam Altman says the government gets to decide",
+ "date": "2026-12-07",
+ "summary": "Reuters reported on Sunday, from two unnamed people, that the NSA is weighing restrictions on AI-powered cryptography research, which could include US government security clearances for sensitive cryptography work by people in the AI industry and limits on commercial users finding weaknesses in algorithms. Reuters refused the page reader; it is cited through the BBC and the Oblomovka blog, which both read it. On The a16z Show the same day, Sam Altman said the government correctly decided it gets to make these decisions and will set the rules of engagement. The NSA had said there was no immediate and widespread threat. The Oblomovka post recalls the Crypto Wars and argues limits would hamper only researchers within US reach, noting the OpenAI and Anthropic statement quoted Shafi Goldwasser: slowing legitimate research will not prevent adversaries from making similar discoveries.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Who gets to do cryptography research once AI can do it."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Reuters reported that the NSA was weighing sweeping restrictions on AI-powered cryptography research by AI companies, which could include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry.",
+   "who": "BBC (Laura Cress), reporting Reuters",
+   "status": "said",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "Reuters's Raphael Satter cites two people familiar with the matter, who spoke on condition of anonymity; potential rules also include steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms.",
+   "who": "Oblomovka, quoting Reuters",
+   "status": "said",
+   "sources": [
+    "oblo"
+   ]
+  },
+  {
+   "text": "On The a16z Show, Sam Altman said overseeing the work would require 'a new level of closeness' between government and companies, and that it was a decision 'the government correctly has decided they get to make'.",
+   "who": "BBC",
+   "status": "said",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "The joint statement by OpenAI and Anthropic followed their unreleased models identifying weaknesses in systems that protect sensitive data; the NSA stressed there was no 'immediate and widespread threat' for organisations.",
+   "who": "BBC",
+   "status": "read",
+   "sources": [
+    "bbc"
+   ]
+  },
+  {
+   "text": "The Oblomovka post argues that limits like these would hamper researchers within the NSA's sphere of influence while permitting others to get ahead, as in the Crypto Wars, and notes the OpenAI and Anthropic statement quoted Shafi Goldwasser: slowing legitimate research will not prevent adversaries from making similar discoveries.",
+   "who": "Oblomovka",
+   "status": "said",
+   "sources": [
+    "oblo"
+   ]
+  },
+  {
+   "text": "The Crypto Wars are the long dispute over US and allied attempts to limit access to cryptography strong enough to defeat intelligence agencies such as the NSA, including export controls, opposed by privacy advocates.",
+   "who": "Wikipedia, Crypto Wars",
+   "status": "read",
+   "sources": [
+    "wiki"
+   ]
+  },
+  {
+   "text": "The Reuters sources are unnamed, and no NSA rule had been announced in the reports read.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+   "publisher": "BBC News (Laura Cress)",
+   "kind": "report",
+   "published": "2026-12-07",
+   "read": "2026-12-07"
+  },
+  {
+   "id": "oblo",
+   "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+   "publisher": "Oblomovka (blog)",
+   "kind": "critic",
+   "published": "2026-12-06",
+   "read": "2026-12-07"
+  },
+  {
+   "id": "wiki",
+   "url": "https://en.wikipedia.org/wiki/Crypto_Wars",
+   "publisher": "Wikipedia",
+   "kind": "report",
+   "published": "2026-12-07",
+   "read": "2026-12-07"
+  }
+ ],
+ "to_find": [
+  "The Reuters report itself (the page reader is refused).",
+  "Any statement from the NSA or Anthropic on the proposals."
+ ],
+ "would_change": [
+  "The NSA announcing or denying such rules; Anthropic or Google stating a position."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

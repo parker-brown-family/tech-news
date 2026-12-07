@@ -1,0 +1,91 @@
+{
+ "id": "huang-transcript-fifty-percent",
+ "title": "Huang's testimony transcript says Trump first asked for half of Nvidia's China chip sales before settling on a quarter",
+ "date": "2026-12-07",
+ "summary": "A House transcript of Jensen Huang's closed-door testimony, released on Friday 4 December and read by Korea JoongAng Daily, has Huang saying President Trump started at 50 percent of Nvidia's licensed AI chip sales to China, that he suggested 15 percent, and that he accepted when Trump decided on 25 percent. Rep. Gregory Meeks had first described the 50 percent figure on 2 December. Huang called the chance to compete in China a big gift and put the market at about $100 billion a year. In his prepared remarks he argued that keeping American companies out of China would strengthen Chinese competitors. The reports read carry no White House response to the transcript. Huang's private life, which the transcript also covers, is left out.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Export rules justified by national security, negotiated as a share of the sales."
+  }
+ ],
+ "claims": [
+  {
+   "text": "According to a House transcript released Friday, Nvidia chief executive Jensen Huang testified: 'President Trump started at 50 percent, and I thought 50 percent was too high, and I suggested 15 percent. And then when he decided 25 percent, I accepted that.'",
+   "who": "Korea JoongAng Daily (Kang Tae-hwa), reading the House transcript",
+   "status": "said",
+   "sources": [
+    "joong"
+   ]
+  },
+  {
+   "text": "Korea JoongAng Daily writes that the revelation is expected to intensify criticism that the president used export controls justified on national security grounds to negotiate a revenue split with a company; Huang told the House the China market is approximately $100 billion a year and called the chance to compete there 'a big gift for us'.",
+   "who": "Korea JoongAng Daily",
+   "status": "said",
+   "sources": [
+    "joong"
+   ]
+  },
+  {
+   "text": "In his prepared remarks to Congress, Huang defended allowing certain chip exports to China, arguing that excluding American companies from the market would strengthen Chinese technology competitors.",
+   "who": "The Deep Dive (ER Velasco)",
+   "status": "said",
+   "sources": [
+    "deep"
+   ]
+  },
+  {
+   "text": "Rep. Gregory Meeks, the ranking Democrat on the House Foreign Affairs Committee, first said on 2 December that Huang described Trump pressing for a 50 percent cut on licensed H200 sales to China, negotiated down to 25 percent.",
+   "who": "The Deep Dive",
+   "status": "said",
+   "sources": [
+    "deep"
+   ]
+  },
+  {
+   "text": "During the House testimony, Huang said 'I don't recall' 138 times and 'I don't know' 122 times.",
+   "who": "Korea JoongAng Daily",
+   "status": "said",
+   "sources": [
+    "joong"
+   ]
+  },
+  {
+   "text": "Neither report read carries a White House response to the transcript.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "joong",
+   "url": "https://www.koreajoongangdaily.com/world/trump-demanded-50-cut-of-nvidia-china-chip-sales-huang-testifies/13009433",
+   "publisher": "Korea JoongAng Daily (Kang Tae-hwa)",
+   "kind": "report",
+   "published": "2026-12-07",
+   "read": "2026-12-07"
+  },
+  {
+   "id": "deep",
+   "url": "https://thedeepdive.ca/half-of-nvidias-china-chip-sales-was-trumps-initial-demand-lawmaker-says/",
+   "publisher": "The Deep Dive (ER Velasco)",
+   "kind": "report",
+   "published": "2026-12-02",
+   "read": "2026-12-07"
+  }
+ ],
+ "to_find": [
+  "The transcript itself, from the House Foreign Affairs Committee.",
+  "A White House response."
+ ],
+ "would_change": [
+  "The transcript reading differently from the quoted lines, or the White House disputing the account."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
