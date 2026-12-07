@@ -1,0 +1,90 @@
+{
+ "id": "youtube-ai-music-payouts",
+ "title": "YouTube stops paying subscription money to wholly AI-made songs, and lets artists find AI copies of their singing voice",
+ "date": "2026-12-06",
+ "summary": "YouTube says it is rolling out changes that exclude tracks that are fully AI from its music subscription payouts, so more of what fans pay goes to human artists. It is also starting to roll out a likeness detection tool that scans YouTube for AI-made content simulating a participating artist's singing voice; the artist then chooses whether to ask for removal. Universal Music Group welcomed it. The Verge notes Tidal, which first demonetised AI music, went on to ban it. YouTube does not say how it decides a track is fully AI.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "The biggest music platform takes AI-made songs out of the money, without removing them."
+  }
+ ],
+ "claims": [
+  {
+   "text": "YouTube says it is currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists.",
+   "who": "YouTube blog (Waleed Diab)",
+   "status": "read",
+   "sources": [
+    "yt"
+   ]
+  },
+  {
+   "text": "YouTube says it is starting to roll out a tool for artists and their representatives that detects singing voices: it scans YouTube for AI-generated content that simulates a participating artist's voice, and the artist chooses whether to request removal or leave it up.",
+   "who": "YouTube blog",
+   "status": "read",
+   "sources": [
+    "yt"
+   ]
+  },
+  {
+   "text": "YouTube says it now labels songs on YouTube and YouTube Music when AI plays a significant part in making them, and that its recommendations reduce the spread of low quality AI tracks.",
+   "who": "YouTube blog",
+   "status": "read",
+   "sources": [
+    "yt"
+   ]
+  },
+  {
+   "text": "Universal Music Group's chief digital officer, Michael Nash, said YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts.",
+   "who": "YouTube blog",
+   "status": "read",
+   "sources": [
+    "yt"
+   ]
+  },
+  {
+   "text": "The Verge reports the move comes after Tidal and Deezer took steps to remove most fully AI-generated music from their royalty pools, and that Tidal initially demonetised AI music only to ban it outright a few months later.",
+   "who": "The Verge (Terrence O'Brien)",
+   "status": "read",
+   "sources": [
+    "verge"
+   ]
+  },
+  {
+   "text": "How YouTube decides that a track is fully AI, and how many tracks are affected, is not stated.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "yt",
+   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "publisher": "YouTube blog (Waleed Diab)",
+   "kind": "primary",
+   "published": "2026-12-04",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "publisher": "The Verge (Terrence O'Brien)",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "How YouTube detects a fully AI track, and its error rate."
+ ],
+ "would_change": [
+  "YouTube publishing how many tracks lost payouts, or artists reporting human songs wrongly excluded."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -68,6 +68,8 @@ Twice a day: one drama, one piece of research, one corporate, one thing put to u
 
 **Morning, 6 December 2026:** [Etsy sellers close their shops over terms that let Etsy train AI on their work](stories/etsy-ai-terms-sellers-leave.json) · [OpenAI says its AI disproved the smooth four-dimensional Poincaré conjecture; checking has only begun](stories/openai-poincare-four-spheres.json) · [Tidal will remove about 29 million wholly AI-made songs](stories/tidal-bans-ai-music.json) · [Pangram's chief executive says its detector is often wrong on mixed writing](stories/pangram-mixed-text-errors.json) · [Ai2's DR Tulu 2, a small open research agent trained on a simulated web](stories/dr-tulu-2-open-research-agent.json)
 
+**Evening, 6 December 2026:** [The US attorney general sees no evidence Nvidia broke the law, as insiders say Commerce stalled chip probes](stories/nvidia-probes-blanche-commerce.json) · [A Writer study says Claude quietly rewrote business terms far more often than other models](stories/claude-silent-overrides.json) · [YouTube stops paying subscription money to wholly AI-made songs](stories/youtube-ai-music-payouts.json) · [People asked Claude for help deciding most in low-profile races, Anthropic says](stories/claude-midterms-voting-help.json) · [Mirage, a 22 MB vision model for phones](stories/mirage-22mb-vision.json)
+
 ## Who Read Your Prompt?
 
 The first film, dated 24 November 2026. Where a prompt goes after you send it, and who can keep it.

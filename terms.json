@@ -197,7 +197,7 @@
    "not": "Not compression you can always undo: some detail is lost, and how much depends on the method and the model.",
    "source": {"title": "Quantization concept guide (Hugging Face Optimum)", "url": "https://huggingface.co/docs/optimum/en/concept_guides/quantization"},
    "see": [],
-   "used_in": ["llama-cpp-fp8-scales"]
+   "used_in": ["llama-cpp-fp8-scales", "mirage-22mb-vision"]
   },
   {
    "id": "abliteration",
@@ -318,7 +318,7 @@
    "not": "Not the same as open source: the training data and code are often not released.",
    "source": {"title": "Open-weight model (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Open-weight_model"},
    "see": ["quantization"],
-   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local", "minimax-m4-huawei-chips", "dr-tulu-2-open-research-agent"]
+   "used_in": ["xing-4-1-ascend", "hf-open-source-fall-2026", "nvidia-nemotron-4", "amazon-ergo-open-weights", "molmoweb-2-open-agents", "claude-aws-ai-factories", "visionpsy2-phone-vision", "deepseek-open-release-limits", "qwen4-35b-local", "minimax-m4-huawei-chips", "dr-tulu-2-open-research-agent", "mirage-22mb-vision"]
   },
   {
    "id": "fair-dealing",
@@ -435,7 +435,8 @@
    },
    "see": [],
    "used_in": [
-    "taught-alike-graded-alike"
+    "taught-alike-graded-alike",
+    "claude-silent-overrides"
    ]
   },
   {
@@ -639,6 +640,17 @@
    "source": {"title": "Justice condemns Google to pay R$2 million for channels with fake doctors on YouTube (JuriNews)", "url": "https://jurinews.com.br/en/destaques-ultimas/justice-condemns-google-to-pay-r-2-million-for-channels-with-fake-doctors-on-youtube"},
    "see": [],
    "used_in": ["brazil-google-ai-fake-doctors"]
+  },
+  {
+   "id": "export-controls",
+   "term": "Export controls",
+   "aka": ["export rules", "chip export controls"],
+   "says": "Laws that list goods, software and technology a country restricts from leaving it, and require a licence to send them to certain places. In the US, the Commerce Department's Bureau of Industry and Security enforces them, including the limits on sending advanced AI chips to China.",
+   "use_when": "A story is about who may buy or receive AI chips, and who checks that the rules are kept.",
+   "not": "Not a ban on a company's whole trade, and not a criminal finding: a breach must be investigated and proved.",
+   "source": {"title": "Export control (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Export_control"},
+   "see": ["entity-list", "dual-use"],
+   "used_in": ["nvidia-probes-blanche-commerce"]
   }
 ]
 }

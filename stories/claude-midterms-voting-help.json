@@ -1,0 +1,114 @@
+{
+ "id": "claude-midterms-voting-help",
+ "title": "Anthropic says people asked Claude to help them weigh their choice far more often in low-profile races, such as judges and ballot measures",
+ "date": "2026-12-06",
+ "summary": "Anthropic studied samples of US Claude.ai conversations around the 2026 midterms. On Election Day about 10% touched on politics and more than 5% on elections. Most sought information, but people asked Claude to help weigh their options in about 11% of conversations about Senate races, against 52% for ballot measures, 53% for local offices and 73% for judicial contests, which get less news coverage. Direct requests about whom to vote for rose from about 0.05% to 0.2% of conversations. Anthropic says Claude is meant to give balanced information; its figures describe what people asked, not how Claude answered. The Decoder notes most studies find AI models lean left.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Where the news is thinnest, people ask an AI how to vote."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Anthropic says that on Election Day about 10% of US Claude.ai conversations touched on politics and more than 5% were specifically about elections or voting, more than in any previous US election.",
+   "who": "Anthropic",
+   "status": "said",
+   "sources": [
+    "anth"
+   ]
+  },
+  {
+   "text": "Anthropic says people asked Claude to help weigh their options more often in lower-profile contests, which tend to get less media attention: in about 11% of conversations about Senate races, about 52% about ballot measures, 53% about local offices and 73% about judicial contests.",
+   "who": "Anthropic",
+   "status": "said",
+   "sources": [
+    "anth"
+   ]
+  },
+  {
+   "text": "Anthropic says requests about whom or what to vote for rose from about 0.05% of conversations in the week before the election to about 0.2% on Election Day.",
+   "who": "Anthropic",
+   "status": "said",
+   "sources": [
+    "anth"
+   ]
+  },
+  {
+   "text": "Anthropic says about 4 in 5 requests for help with voting asked for facts, such as how to register or whether the user needed an ID, or for a side-by-side look at their options.",
+   "who": "Anthropic",
+   "status": "said",
+   "sources": [
+    "anth"
+   ]
+  },
+  {
+   "text": "Anthropic says Claude classified the sampled conversations and that it looked only at aggregated results; the shares reflect what people asked for, not how Claude responded.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "anth"
+   ]
+  },
+  {
+   "text": "Anthropic says Claude's constitution asks it by default to offer balanced information on contested questions and not to volunteer its own opinions on hot-button issues.",
+   "who": "Anthropic",
+   "status": "read",
+   "sources": [
+    "anth"
+   ]
+  },
+  {
+   "text": "The Decoder reports that most studies of political balance in AI models have found a persistent lean to the left, and that a June 2026 Washington Post investigation found most major chatbots still leaned left.",
+   "who": "The Decoder (Manuel Uth)",
+   "status": "read",
+   "sources": [
+    "decoder"
+   ]
+  },
+  {
+   "text": "How Claude answered the people who asked for help deciding is not reported.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  },
+  {
+   "text": "This report was researched and written by Claude, made by Anthropic, whose study it reports.",
+   "who": "our disclosure",
+   "status": "read",
+   "sources": [
+    "anth"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "anth",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "publisher": "Anthropic (Ruth Appel, Andrew Hall and others)",
+   "kind": "primary",
+   "published": "2026-12-03",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "decoder",
+   "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+   "publisher": "The Decoder (Manuel Uth)",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "A measure of how Claude answered requests for voting help."
+ ],
+ "would_change": [
+  "An outside audit of Claude's answers in low-profile races."
+ ],
+ "trend": {
+  "hn": null,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

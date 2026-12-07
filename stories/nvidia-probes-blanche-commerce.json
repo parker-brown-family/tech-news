@@ -1,0 +1,147 @@
+{
+ "id": "nvidia-probes-blanche-commerce",
+ "title": "The US attorney general says he has no evidence Nvidia broke criminal law, after insiders told CBS that Commerce stopped dozens of chip-smuggling probes",
+ "date": "2026-12-06",
+ "summary": "On Sunday 6 December the US Attorney General, Todd Blanche, said on Meet the Press that the Justice Department has no evidence Nvidia is violating criminal laws and views it as a good corporate citizen, while saying the department is running several investigations into how servers reach China. Three days earlier CBS News reported, from four unnamed insiders, that Commerce Department investigators sent Nvidia chip-export cases to the FBI because Secretary Howard Lutnick and his deputy Jeffrey Kessler had stalled 50 or 60 of them. Lutnick's spokesman called the allegations completely false.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Who enforces the rules on where AI chips may go, when the people meant to enforce them disagree."
+  }
+ ],
+ "claims": [
+  {
+   "text": "US Attorney General Todd Blanche said on Meet the Press: 'We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen.'",
+   "who": "TechCrunch (Anthony Ha)",
+   "status": "read",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "Blanche said 'based on watching the hearing' he did not believe Nvidia or Jensen Huang had broken any laws, and that the Justice Department is conducting multiple investigations into how these companies are getting the servers to China; in his view 'they have to lie to Nvidia.'",
+   "who": "TechCrunch (Anthony Ha)",
+   "status": "read",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "Blanche's comments came after Huang appeared before the House and the Senate that week; committee chairmen in the House criticised him for 'willful blindness', and Senator Elizabeth Warren suggested Huang lied to Congress and should be prosecuted.",
+   "who": "TechCrunch (Anthony Ha)",
+   "status": "read",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "TechCrunch notes Blanche was previously a defence lawyer for Donald Trump.",
+   "who": "TechCrunch (Anthony Ha)",
+   "status": "read",
+   "sources": [
+    "tc"
+   ]
+  },
+  {
+   "text": "CBS reports that the Commerce Department's enforcement arm, the Bureau of Industry and Security, has the authority to police exports so sensitive technology does not reach US adversaries, and can bring administrative cases or make criminal referrals.",
+   "who": "CBS News",
+   "status": "read",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "CBS News reported on 3 December, from four unnamed people familiar with the Commerce Department's enforcement arm, that investigators grew so frustrated by interference from Secretary Howard Lutnick and others that they began channelling Nvidia chip-export probes to the FBI, an unusual step.",
+   "who": "CBS News (Josh Boswell, Isabel Vincent)",
+   "status": "said",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "A source told CBS there were 50 or 60 investigations involving Nvidia chips and third-party companies, 'macheted down' after repeated meetings with Nvidia executives; a former official said 'Cases died inside Commerce.'",
+   "who": "CBS News, unnamed sources",
+   "status": "said",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "The sources claimed Lutnick and Undersecretary Jeffrey Kessler, who runs the Bureau of Industry and Security, regularly stymied investigations of foreign companies suspected of selling chips to China.",
+   "who": "CBS News, unnamed sources",
+   "status": "said",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "A spokesman for Lutnick told CBS News that any allegations he interfered in cases are 'completely false'; Nvidia did not respond to CBS's request for comment.",
+   "who": "CBS News",
+   "status": "read",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "CBS reports that one case began as a Commerce export case and became the Justice Department's charge against Super Micro's co-founder of smuggling $2.5 billion of Nvidia chips, which he denies.",
+   "who": "CBS News",
+   "status": "said",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "CBS reports Lutnick is to give Senate testimony about Nvidia on 17 December.",
+   "who": "CBS News",
+   "status": "read",
+   "sources": [
+    "cbs"
+   ]
+  },
+  {
+   "text": "Whether Commerce stalled the probes, and why, is not settled: the account rests on unnamed sources and Lutnick denies it.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "tc",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "publisher": "TechCrunch (Anthony Ha)",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "cbs",
+   "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
+   "publisher": "CBS News (Josh Boswell, Isabel Vincent)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "tnr",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "publisher": "The New Republic (Hafiz Rashid)",
+   "kind": "report",
+   "published": "2026-12-03",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "Lutnick's own account, under oath, on 17 December.",
+  "Any record of the 50 or 60 cases other than unnamed sources."
+ ],
+ "would_change": [
+  "A named Commerce official on record, or documents showing why the cases closed."
+ ],
+ "trend": {
+  "hn": 526,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": "mirage-22mb-vision",
+ "title": "Cactus Compute's Mirage, a 22 MB vision model, describes, finds, reads and outlines what is in a picture on a phone",
+ "date": "2026-12-06",
+ "summary": "Cactus Compute released Mirage, a vision model of 51.3 million parameters that fits in about 22 MB using 2-bit quantization. In one pass it describes a scene, finds objects, reads text, draws outlines of objects and picks from a set of choices, in 74 ms on a Samsung Galaxy S26's AI chip, by its makers' figures. Its weights are on Hugging Face under Apache 2.0. Its text reader handles Latin script only, and people trying it on Hacker News called its results poor outside simple cases. It was released on 6 November and reached the top of Hacker News on 6 December.",
+ "topics": [
+  {
+   "id": "daily",
+   "angle": "Seeing, reading and deciding in a file smaller than a song."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Cactus Compute says Mirage describes scenes, detects objects, reads text, generates segmentation masks, identifies spatial relations and makes decisions in a single pass, taking 74 ms on a Samsung Galaxy S26 NPU or 107 ms on its CPU.",
+   "who": "Cactus Compute",
+   "status": "said",
+   "sources": [
+    "cactus"
+   ]
+  },
+  {
+   "text": "Cactus Compute says Mirage has 51.3 million parameters and fits in about 22 MB using its 2-bit Cactus Quants.",
+   "who": "Cactus Compute",
+   "status": "said",
+   "sources": [
+    "cactus"
+   ]
+  },
+  {
+   "text": "Mirage's weights and config are on Hugging Face under the Apache 2.0 licence; its package downloads the weights on first use and runs them on the user's device.",
+   "who": "Hugging Face",
+   "status": "read",
+   "sources": [
+    "hf",
+    "cactus"
+   ]
+  },
+  {
+   "text": "Mirage's text reader reads Latin script only.",
+   "who": "Cactus Compute",
+   "status": "read",
+   "sources": [
+    "cactus"
+   ]
+  },
+  {
+   "text": "Cactus Compute reports that a small text model reading Mirage's output scored 31.3 out of 100 on 256 VQAv2 questions, and 33.1 when Mirage's trace was left out.",
+   "who": "Cactus Compute",
+   "status": "said",
+   "sources": [
+    "cactus"
+   ]
+  },
+  {
+   "text": "On Hacker News, one commenter called its generalisation quite poor, another said its OCR was frankly awful next to dedicated OCR models under 20 MB, and a third said results in the browser on x86 were poor.",
+   "who": "Hacker News commenters",
+   "status": "read",
+   "sources": [
+    "hn"
+   ]
+  },
+  {
+   "text": "Mirage was announced on 6 November 2026.",
+   "who": "Cactus Compute",
+   "status": "read",
+   "sources": [
+    "cactus"
+   ]
+  },
+  {
+   "text": "No outside benchmark of Mirage was found when this was written.",
+   "who": "our reading",
+   "status": "open",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "cactus",
+   "url": "https://cactuscompute.com/blog/mirage",
+   "publisher": "Cactus Compute (Henry Ndubuaku and others)",
+   "kind": "primary",
+   "published": "2026-11-06",
+   "read": "2026-12-06"
+  },
+  {
+   "id": "hf",
+   "url": "https://huggingface.co/Cactus-Compute/mirage",
+   "publisher": "Hugging Face (Cactus-Compute)",
+   "kind": "primary",
+   "published": null,
+   "read": "2026-12-06"
+  },
+  {
+   "id": "hn",
+   "url": "https://news.ycombinator.com/item?id=50785139",
+   "publisher": "Hacker News",
+   "kind": "report",
+   "published": "2026-12-06",
+   "read": "2026-12-06"
+  }
+ ],
+ "to_find": [
+  "An outside benchmark of Mirage against other small vision models."
+ ],
+ "would_change": [
+  "An independent test showing its OCR and detection hold up beyond simple scenes."
+ ],
+ "trend": {
+  "hn": 69,
+  "lobsters": null,
+  "x": null
+ },
+ "omarchy": []
+}
