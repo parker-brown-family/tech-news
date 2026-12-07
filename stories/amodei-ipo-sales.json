@@ -1,0 +1,185 @@
+{
+ "id": "amodei-ipo-sales",
+ "title": "Dario and Daniela Amodei each sold $280 million of stock in Anthropic’s IPO",
+ "date": "2026-11-23",
+ "summary": "The viral $560 million is two equal sales of about $280 million, made to the underwriters at the IPO price. Reports say the prospectus listed the same sale for all seven co-founders before trading began.",
+ "topics": [
+  {
+   "id": "ai-money",
+   "angle": "A headline number, and the two sales it adds together."
+  }
+ ],
+ "claims": [
+  {
+   "text": "Dario and Daniela Amodei sold $560 million of Anthropic stock in the IPO, according to new filings.",
+   "who": "Polymarket Money on X; the post links no filing",
+   "status": "said",
+   "sources": [
+    "post"
+   ]
+  },
+  {
+   "text": "Each sold 3,378,378 Class A shares on November 20 at $83.00.",
+   "who": "24/7 Wall St. on Yahoo Finance, reporting the Form 4s; Quartz reports the same",
+   "status": "said",
+   "sources": [
+    "yahoo",
+    "qz"
+   ]
+  },
+  {
+   "text": "3,378,378 shares at $83 is $280,405,374 each and $560,810,748 for the two.",
+   "who": "our arithmetic on the reported shares and price",
+   "status": "counted",
+   "sources": [
+    "yahoo"
+   ]
+  },
+  {
+   "text": "The shares went to the underwriters at the IPO price; the $83 is what the underwriters paid.",
+   "who": "Quartz, citing Dario Amodei’s Form 4",
+   "status": "said",
+   "sources": [
+    "qz"
+   ]
+  },
+  {
+   "text": "The prospectus lists all seven co-founders selling 3,378,378 shares each, and set the sales before the stock traded.",
+   "who": "24/7 Wall St. on Yahoo Finance, reporting the prospectus",
+   "status": "said",
+   "sources": [
+    "yahoo"
+   ]
+  },
+  {
+   "text": "Seven such sales come to $1,962,837,618.",
+   "who": "our arithmetic; Quartz gives $1.96 billion, citing Benzinga",
+   "status": "counted",
+   "sources": [
+    "yahoo",
+    "qz"
+   ]
+  },
+  {
+   "text": "Each sold about 1.4% of what they held before the offering: 240,637,980 shares for Dario and 241,408,940 for Daniela.",
+   "who": "24/7 Wall St. on Yahoo Finance",
+   "status": "said",
+   "sources": [
+    "yahoo"
+   ]
+  },
+  {
+   "text": "Each also had 345,011 shares withheld for taxes on vesting stock, separate from the sale.",
+   "who": "24/7 Wall St. on Yahoo Finance",
+   "status": "said",
+   "sources": [
+    "yahoo"
+   ]
+  },
+  {
+   "text": "Neither sale ran through a 10b5-1 plan.",
+   "who": "24/7 Wall St. on Yahoo Finance",
+   "status": "said",
+   "sources": [
+    "yahoo"
+   ]
+  },
+  {
+   "text": "Each co-founder pledged 80% of personal Anthropic equity to charity. The prospectus calls the pledge voluntary and revocable, with no set timing.",
+   "who": "24/7 Wall St. on Yahoo Finance, reporting the prospectus",
+   "status": "said",
+   "sources": [
+    "yahoo"
+   ]
+  },
+  {
+   "text": "Co-founders are locked out of selling most of the rest for up to 12 months; up to 29% can be sold after 180 days or first-quarter 2027 results, whichever is first.",
+   "who": "Quartz, partly citing Forbes",
+   "status": "said",
+   "sources": [
+    "qz"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "post",
+   "url": "https://x.com/PolymarketMoney/status/2125002030833979757",
+   "publisher": "Polymarket Money on X",
+   "kind": "post",
+   "published": "2026-11-23",
+   "read": "2026-11-24"
+  },
+  {
+   "id": "yahoo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dario-daniela-amodei-sold-280-125759121.html",
+   "publisher": "24/7 Wall St. on Yahoo Finance",
+   "kind": "report",
+   "published": "2026-11-24",
+   "read": "2026-11-24"
+  },
+  {
+   "id": "qz",
+   "url": "https://qz.com/anthropic-ceo-president-stock-sales-ipo-112426",
+   "publisher": "Quartz",
+   "kind": "report",
+   "published": "2026-11-24",
+   "read": "2026-11-24"
+  },
+  {
+   "id": "form4a",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000215794726000004/form4-11232026_101129.xml",
+   "publisher": "SEC, Anthropic Form 4",
+   "kind": "primary",
+   "published": null,
+   "read": null
+  },
+  {
+   "id": "form4b",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000215812026000003/form4-11232026_101148.xml",
+   "publisher": "SEC, Anthropic Form 4",
+   "kind": "primary",
+   "published": null,
+   "read": null
+  },
+  {
+   "id": "s1a",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "publisher": "SEC, Anthropic S-1/A",
+   "kind": "primary",
+   "published": null,
+   "read": null
+  }
+ ],
+ "to_find": [
+  "Both Form 4s, read, and which sibling each belongs to: SEC refused our script and nobody has opened them",
+  "The final prospectus: the selling-stockholder table, the lock-up and the charity pledge, in its own words",
+  "Whether the other five co-founders’ filings show the same sale",
+  "The stock against the $83 IPO price: a November 24 Hacker News thread is titled “Anthropic is below its IPO price”, and nobody has read its source",
+  "Any statement from Anthropic or either Amodei",
+  "A person’s check of this file: Claude, Anthropic’s model, compiled it"
+ ],
+ "would_change": "A filing with a different count or price, or a prospectus that did not list these sales in advance.",
+ "trend": {
+  "hn": {
+   "points": 8,
+   "comments": 0,
+   "threads": [
+    "50625205"
+   ],
+   "read": "2026-11-24"
+  },
+  "lobsters": null,
+  "x": [
+   {
+    "id": "2125002030833979757",
+    "handle": "PolymarketMoney",
+    "likes": 4684,
+    "views": 579810,
+    "measured_at": "2026-11-24T19:13:22+00:00",
+    "url": "https://x.com/PolymarketMoney/status/2125002030833979757"
+   }
+  ]
+ },
+ "omarchy": []
+}
